@@ -1,0 +1,401 @@
+@charset "utf-8";
+.mainVisual{width:100%;height:100vh;*height:calc( 100vh - 50px )*/;100vh;min-height:800px; position:relative}
+.mainVisual .swiper-slide{position:relative; width:100%; height:100%; overflow:hidden; /* padding-top:17%; */}
+.mainVisual .swiper-slide .bg{width:100%; height:100%; position:absolute; left:0; top:0; z-index:0;}
+.mainVisual .swiper-slide.one .bg{background:url(../images/mainV_img1.jpg) no-repeat center center; background-size:cover}
+.mainVisual .swiper-slide.two .bg{background:url(../images/mainV_img2.jpg) no-repeat center center; background-size:cover}
+.mainVisual .swiper-slide.thr .bg{background:url(../images/mainV_img3.jpg) no-repeat center center; background-size:cover}
+
+.mainVisual .swiper-slide-active{left:0; right:0; transition:all 300ms ease}
+.mainVisual .swiper-slide-prev{right:0; transition:all 300ms ease; z-index:1}
+.mainVisual .swiper-slide-next{left:0; transition:all 300ms ease}
+
+.mainVisual .txtArea{position:absolute; left:50%; top:50%; -webkit-transform:translate(-50%, -50%); transform:translate(-50%, -50%); margin:0 auto; /* padding-bottom:75px;  */width:1024px; text-align:center; color:#fff; z-index:1}
+.mainVisual .txtArea p{position:relative; transition:top 0.4s, opacity 0.4s}
+.mainVisual .txtArea .txt1{font-family:'Montserrat-Bold'; font-size:30px; top:60px; opacity:0; transition-delay:0.8s}
+.mainVisual .txtArea .txt2{font-family:'NotoSans-Bold'; color:#fff;font-size:60px;line-height:70px;  top:60px; opacity:0; transition-delay:0.65s; letter-spacing:-1.2px;}
+.mainVisual .txtArea .txt3{font-size:30px; line-height:50px; margin-top:30px; top:60px; opacity:0; transition-delay:0.8s;color:#fff;}
+.mainVisual .swiper-slide-active .txtArea .txt1{top:0; opacity:1;}
+.mainVisual .swiper-slide-active .txtArea .txt2{top:0; opacity:1;}
+.mainVisual .swiper-slide-active .txtArea .txt3{top:0; opacity:1;}
+.mainVisual.swiper-container .swiper-pagination{ top:75%!important;  bottom:auto; width:auto; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%)}
+/*.mainVisual .swiper-pagination .swiper-pagination-bullet{width:30px; height:30px; opacity:1; background:url(/w/common/images/mainRoll_indi.png) no-repeat; margin:0}*/
+.mainVisual .swiper-pagination .swiper-pagination-bullet{width:10px; height:10px;border-radius: 10px;margin-right: 7px; -webkit-transition: width 400ms ease;transition: width 400ms ease;opacity:1;background:#fff; /*opacity:1; background:url(/w/common/images/mainRoll_indi.png) no-repeat; margin:0*/}
+   
+    
+/*.mainVisual .swiper-pagination .swiper-pagination-bullet-active{background:url(/w/common/images/mainRoll_indi_on.png) no-repeat}*/
+.mainVisual .swiper-pagination .swiper-pagination-bullet-active{width:30px;/*background:url(/w/common/images/mainRoll_indi_on.png) no-repeat*/}
+/*.mainVisual .swiper-pagination .playBtn{display:inline-block; width:30px; height:30px; background:url(/w/common/images/btn_pause.png) center center no-repeat;}
+.mainVisual .swiper-pagination .playBtn.on{background:url(/w/common/images/btn_play.png) center center no-repeat;}*/
+.mainVisual .swiper-pagination .playBtn{display:none;}
+.mainVisual .swiper-pagination .playBtn.on{display:none;}
+.mainVisual .swiper-button-prev, .mainVisual .swiper-button-next{width:40px; height:79px; margin-top:-20px}
+.mainVisual .swiper-button-prev{left:40px; background:url(../images/white_rollBtn_prev.png) no-repeat; background-size:cover}
+.mainVisual .swiper-button-next{right:40px; background:url(../images/white_rollBtn_next.png) no-repeat; background-size:cover}
+.mainVisual .scrollTxt{font-size:14px; color:#fff; font-family:'Montserrat-Regular'; padding-bottom:55px; position:absolute; bottom:0; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); display:block; z-index:1}
+.mainVisual .scrollTxt:after{content:''; display:block; position:absolute; bottom:0; left:50%; margin-left:-1px; width:1px; height:50px; background:#ffffff}
+.mainVisual.video video{position:absolute; top:50%; left:50%; min-width:100%; min-height:100%; -webkit-transform:translate(-50%,-50%); transform:translate(-50%,-50%);}
+.mainVisual.video .txtArea{transform:translate(-50%, -40%);}
+.mainVisual.video .txtArea .txt1{opacity:1; top:0;}
+.mainVisual.video .txtArea .txt2{opacity:1; top:0; margin-top:30px;}
+.mainVisual.video .txtArea .pauseBtn{width:150px; height:150px; background:url('../images/main_video_pause.png') 0 0 no-repeat;}
+.mainVisual.video .txtArea .pauseBtn.paused{background:url(../images/main_video_play.png) 0 0 no-repeat;}
+.mainVisual.video .muteBtn{position:absolute; left:40px; bottom:55px; width:20px; height:18px; background:url(../images/main_video_mute.png) 0 0 no-repeat;}
+.mainVisual.video .muteBtn.muted{background:url(../images/main_video_mute_false.png) 0 0 no-repeat;}
+.mainVisual.video .videoDimd{position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.3);}
+.mainCon{position:relative; width:100%; padding:150px 0 0; background:#d80c18;}
+.mainCon .fixArea{position:absolute; width:100%; top:150px; z-index:1}
+/*.mainCon .fixArea.on{position:fixed;}*/
+.mainCon .fixArea.on{}
+/*.mainCon .fixArea .title{font-size:240px; line-height:170px; font-family:'Montserrat-Bold'; text-align:center; width:100%; position:relative; letter-spacing:-8px; top:50px; opacity:0}*/
+.mainCon .fixArea .title{font-size:72px; line-height:72px;font-family:"Graphik", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif; text-align:center; width:100%; position:relative; top:50px; opacity:0;font-weight:900;color:#fff;}
+.mainCon .fixArea .text{font-size:18px; position:relative; width:100%; text-align:center; top:50px; opacity:0;color:#fff;font-family:'NotoSans-Light', '¸¼Àº °íµñ', 'Malgun Gothic', sans-serif;font-weight:100;}
+.mainCon .content{position:relative; z-index:2}
+.mainCon.one .fixArea{color:#999}
+.mainCon.one .fixArea .text{margin-top:40px}
+.mainCon.two .fixArea{color:#fff}
+.mainCon.two .fixArea .text{margin-top:40px}
+.mainCon.thr .fixArea .title{color:#fff}
+.mainCon.thr .fixArea .text{color:#fff; margin-top:40px}
+.mainCon.one .bgDiv{position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden;background:url(../../image/main/main-abtus-bg.jpg) no-repeat center center; background-size:cover;}
+.mainCon.one .bgDiv .bg{position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(28,28,28,0.5);}
+.mainCon.one .content{width:100%; margin-top:235px;}
+.mainCon.one .content .listDiv{width:1024px; margin:0 auto/* 240px*/;padding-bottom:160px;}
+.mainCon.one .content .listDiv:after{content:''; display:block; clear:both}
+.mainCon.one .content .listDiv .list{float:left; width:calc(33.33333% - 20px); width:-webkit-calc(32.68% - 30px); height:300px; position:relative; background:#ddd; margin-left:40px; padding:60px; opacity:0}
+.mainCon.one .content .listDiv .list:nth-child(1){clear:both; margin-left:0}
+.mainCon.one .content .listDiv .list:nth-child(1){background:url(../../image/main/aboutus-1.png) no-repeat center center; background-size:cover; top:5px}
+.mainCon.one .content .listDiv .list:nth-child(2){background:url(../../image/main/aboutus-2.png) no-repeat center center; background-size:cover; top:5px}
+.mainCon.one .content .listDiv .list:nth-child(3){background:url(../../image/main/aboutus-3.png) no-repeat center center; background-size:cover; top:5px}
+<!--.mainCon.one .content .listDiv .list:nth-child(4){background:url(../../image/main/aboutus-1.png) no-repeat center center; background-size:cover; top:190px}-->
+.mainCon.one .content .listDiv .list .type{margin-top:200px;font-size:30px; color:#fff}
+.mainCon.one .content .listDiv .list .con{color:#fff; font-family:'NotoSans-Medium'; font-size:20px; line-height:1; margin-top:30px}
+.mainCon.one .content .listDiv .list .con span{font-size:120px; font-family:'Montserrat-Bold'; line-height:86px; display:inline-block; letter-spacing:-1px}
+.mainCon.one .content .newsList{height:81px; margin:0 auto; position:relative; border-top:1px solid #ddd}
+.mainCon.one .content .newsList .newsD{width:1024px; margin:0 auto; position:relative; overflow:hidden}
+.mainCon.one .content .newsList .leftA{float:left; overflow:hidden; width:160px}
+.mainCon.one .content .newsList .leftA .tit{width:106px; line-height:80px; font-family:'NotoSans-Bold'; font-size:18px; color:#333; float:left}
+.mainCon.one .content .newsList .leftA .btnA{float:left}
+.mainCon.one .content .newsList .leftA .btnA a{display:block; text-align:center; width:54px; height:40px}
+.mainCon.one .content .newsList .leftA .btnA a:first-child{background:url(../images/mainCon1_news_up.png) no-repeat 20px 18px}
+.mainCon.one .content .newsList .leftA .btnA a:last-child{background:url(../images/mainCon1_news_down.png) no-repeat 20px 14px}
+.mainCon.one .content .newsList .leftA .btnA a:first-child{padding:16px 20px 8px}
+.mainCon.one .content .newsList .leftA .btnA a:last-child{padding:8px 20px 16px}
+.mainCon.one .content .newsList .rightA{float:left; position:relative; width:calc(100% - 324px); width:-webkit-calc(100% - 324px); height:80px; overflow:hidden}
+.mainCon.one .content .newsList .rightA .list:first-child{top:0;}
+.mainCon.one .content .newsList .rightA .list{overflow:hidden; position:absolute; top:100%; left:0; height:80px; width:100%}
+.mainCon.one .content .newsList .rightA .list .txt{padding-left:10px; display:block; width:100%; font-size:18px; line-height:80px; color:#666;white-space:nowrap; overflow:hidden; text-overflow:ellipsis; float:left}
+.mainCon.one .content .newsList .rightA .list .date{float:left; width:80px; margin-left:40px; font-family:'Montserrat-Light'; font-size:16px; line-height:80px; color:#666; text-align:right}
+.mainCon.one .content .newsList .endA{float:left; width:134px; margin-left:30px}
+.mainCon.one .content .newsList .endA a{display:inline-block; width:134px; height:40px; line-height:40px; margin:20px 0; border-radius:20px; color:#fff; background:#333; font-size:16px; text-align:center; font-family:'NotoSans-Regular'}
+
+.mainCon.two .bgDiv{position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden;background:url(../../image/main/main-prdt-bg.jpg) no-repeat center center; background-size:cover;}
+.mainCon.two .bgDiv #video{position:absolute; top:50%; left:50%; -webkit-transform:translate(-50%,-50%); transform:translate(-50%,-50%); min-width:100%; min-height:100%;}
+.mainCon.two .bgDiv .bg{position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(216,12,24,0.2);}
+.mainCon.two .content{width:100%; margin:180px auto 0}
+.mainCon.two .content .tabConDiv{width:1280px; margin:0 auto; position:relative; overflow:hidden; z-index:1; padding:0}
+.mainCon.two .content .tabConDiv .box{width:1024px; margin:0 auto;margin-bottom:150px; background:#fff; position:relative; padding:60px; background:#fff; height:470px; top:50px; opacity:0}
+.mainCon.two .content .tabConDiv .box-txt{width:40%;}
+.mainCon.two .content .tabConDiv .tit{font-family:'NotoSans'; font-size:30px; color:#555;opacity:0; top:50px; position:relative; z-index:1}
+.mainCon.two .content .tabConDiv .name{font-family:'NotoSans'; font-size:50px; color:#333; margin-bottom:30px;font-weight:900; opacity:0; top:50px; position:relative; z-index:1}
+.mainCon.two .content .tabConDiv .name-p{font-size:18px;line-height:28px;font-weight:300;}
+.mainCon.two .content .tabConDiv .txt{font-size:18px; line-height:28px; margin-top:35px; color:#666; opacity:0; position:relative}
+.mainCon.two .content .tabConDiv .btnA{position:absolute; bottom:60px; left:60px; overflow:hidden; opacity:0}
+.mainCon.two .content .tabConDiv .btnA a{display:block; float:left; width:180px; height:60px; line-height:60px; text-align:center; color:#fff; background:#d80c18; font-family:'NotoSans-Regular'; border-radius:0px; margin-right:10px; font-size:20px}
+.mainCon.two .content .tabConDiv .img{position:absolute; opacity:0; top:-13px; right:0;}
+.mainCon.two .content .tabConDiv .tabContent:nth-child(3) .img1{z-index:1}
+.mainCon.two .content .tabConDiv .tabContent:nth-child(5) .img1{z-index:1}
+.mainCon.two .content .tabConDiv .tabContent:nth-child(6) .img1{z-index:1}
+.mainCon.two .content .tabConDiv .tabContent:nth-child(8) .img1{z-index:1}
+.mainCon.two .content .tabConDiv .tabContent .img3{right:0; bottom:-50px; display:none; opacity:1; width:215px; height:175px; top:auto}
+.mainCon.two .content .tabConDiv .tabContent .img3 img{width:100%}
+.mainCon.two .content .tabAreaD{width:100%; margin:30px auto 0; position:relative; padding-bottom:50px}
+/*.mainCon.two .content .tabAreaD:after{content:''; display:block; position:absolute; width:100%; height:1px; background:rgba(255, 255, 255, 0.5); left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); top:5px}*/
+.mainCon.two .content .tabAreaD .tabs{width:1024px; margin:0 auto; position:relative}
+.mainCon.two .content .tabAreaD .tabs:after{content:''; display:block; clear:both}
+.mainCon.two .content .tabAreaD .tabs .dot{position:absolute; width:10px; height:10px; background:#fff; border-radius:100%; top:0; left:40px; transition:all 0.3s}
+.mainCon.two .content .tabAreaD .tabs .leftD{overflow:hidden}
+.mainCon.two .content .tabAreaD .tabs .leftD a{float:left; display:inline-block; text-align:center;/*padding:36px 0 20px; margin-right:36px; width:auto !important; */padding:15px 0;font-size:17px; color:rgba(255, 255, 255, 0.7);}
+.mainCon.two .content .tabAreaD .tabs .leftD a:last-child{margin-right:0}
+.mainCon.two .content .tabAreaD .tabs .leftD a:nth-child(1){/*background:url(/w/image/main/productab-1.png) no-repeat;*/}
+.mainCon.two .content .tabAreaD .tabs .leftD a:nth-child(2){/*background:url(/w/image/main/productab-1.png) no-repeat;*/}
+.mainCon.two .content .tabAreaD .tabs .leftD a:nth-child(3){/*background:url(/w/image/main/productab-1.png) no-repeat;*/}
+.mainCon.two .content .tabAreaD .tabs .leftD a.on{font-family:'NotoSans-Medium'; color:#fff;background:#a7000a;}
+.mainCon.two .content .tabAreaD .tabs .brandView{display:block; margin:10px auto 0; width:145px; height:40px; line-height:40px; font-size:16px; color:#333; text-align:center; border-radius:50px; background:#fff; font-family:'NotoSans-Regular'}
+
+.mainCon.thr .fixArea{position: absolute;width: 100%; top: 100px; z-index: 1;}
+.mainCon.thr .bgDiv{position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden;background:url(../../image/main/main-ordr-bg.jpg) no-repeat center center; background-size:cover;}
+.mainCon.thr .bgDiv .bg{position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(216,12,24,0.7);}
+.mainCon.thr .content{margin:100px auto 0}
+.mainCon.thr .content .recruitRollD{width:1024px; margin:0 auto; position:relative; height:440px}
+.mainCon.thr .content .recruitRollD:after{content:''; display:block; width:200%; height:380px; position:absolute; left:0; top:60px; background:#f4f4f4}
+.mainCon.thr .content .recruitRollD .swiper-container{height:440px}
+.mainCon.thr .content .recruitRollD .swiper-slide{padding-top:60px}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea{padding:55px 60px}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .type{font-family:'NotoSans-Bold'; font-size:16px; color:#666}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .tit{margin-top:25px; padding-right:400px; font-family:'NotoSans-Bold'; font-size:40px; color:#333;  line-height:44px; letter-spacing:-2px}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .tit span{font-family:'NotoSans-Bold'}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .txt{font-size:22px; color:#333; margin-top:20px}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .info{margin-top:25px; font-size:18px; color:#666}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .info span{font-family:'NotoSans-Bold'}
+.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .btn{margin-top:25px; display:block; width:110px; height:40px; line-height:40px; text-align:center; font-size:16px; color:#fff; background:#333; border-radius:20px; font-family:'NotoSans-Regular';}
+.mainCon.thr .content .recruitRollD .swiper-slide .img{position:absolute; right:0; bottom:0}
+.mainCon.thr .content .recruitRollD .swiper-pagination{bottom:auto; top:0; left:0; width:auto;}
+.mainCon.thr .content .recruitRollD .swiper-pagination .swiper-pagination-bullet{width:30px; height:30px; opacity:1; background:url(../images/recruitRollD_indi.png) no-repeat; margin:0}
+.mainCon.thr .content .recruitRollD .swiper-pagination .swiper-pagination-bullet-active{background:url(../images/recruitRollD_indi_on.png) no-repeat}
+.mainCon.thr .content .linkArea{overflow:hidden; width:1024px; margin:60px auto 0}
+.mainCon.thr .content .linkArea a{display:block; float:left; width:255px; margin-right:1px; height:80px; padding:24px 30px; background:#5e5e5e;}
+.mainCon.thr .content .linkArea a:last-child{margin-right:0}
+.mainCon.thr .content .linkArea a:hover{background:#149f5c;}
+.mainCon.thr .content .linkArea a span{font-size:22px; color:#fff; line-height:32px; display:block; padding-left:48px}
+.mainCon.thr .content .linkArea a:nth-child(1) span{background:url(../images/mainCon3_btn_icon1.png) no-repeat left center}
+.mainCon.thr .content .linkArea a:nth-child(2) span{background:url(../images/mainCon3_btn_icon2.png) no-repeat left center}
+.mainCon.thr .content .linkArea a:nth-child(3) span{background:url(../images/mainCon3_btn_icon3.png) no-repeat left center}
+.mainCon.thr .content .linkArea a:nth-child(4) span{background:url(../images/mainCon3_btn_icon4.png) no-repeat left center}
+.mainCon.thr .content .ingRecruitD{width:1024px; margin:100px auto 0; position:relative}
+.mainCon.thr .content .ingRecruitD .title{font-family:'NotoSans-Bold'; font-size:30px; color:#333}
+.mainCon.thr .content .ingRecruitD .listDiv{border-top:2px solid #333; margin-top:30px}
+.mainCon.thr .content .ingRecruitD .listDiv .list{border-bottom:1px solid #ddd; padding:30px; overflow:hidden}
+.mainCon.thr .content .ingRecruitD .listDiv .list .dDay{float:left; width:60px; height:60px}
+.mainCon.thr .content .ingRecruitD .listDiv .list .dDay span{display:block; line-height:60px; background:#149f5c; font-size:18px; color:#fff; font-family:'Montserrat-Bold'; text-align:center; border-radius:100%}
+.mainCon.thr .content .ingRecruitD .listDiv .list .dDay.on span{background:#149f5c}
+.mainCon.thr .content .ingRecruitD .listDiv .list .tCell{float:left; overflow:hidden; width:calc(100% - 60px); width:-webkit-calc(100% - 60px)}
+.mainCon.thr .content .ingRecruitD .listDiv .list .date{float:left; margin:0 20px; font-family:'Montserrat-Light'; font-size:20px; color:#666; line-height:60px; width:170px}
+.mainCon.thr .content .ingRecruitD .listDiv .list .tit{float:left; width:calc(100% - 210px); width:-webkit-calc(100% - 210px); display:block; text-overflow:ellipsis; overflow:hidden; white-space:nowrap; font-size:26px; line-height:60px; color:#333}
+.mainCon.thr .content .ingRecruitD .allViewBt{position:absolute; top:12px; right:0; font-size:16px; color:#888; padding-right:15px; background:url(../images/allView_bt.png) no-repeat right center}
+.mainCon.thr .content .innovBanner{width:100%; margin:100px auto 0;height:200px;}
+.mainCon.thr .content .innovBanner:after{content:''; display:block; position:absolute; z-index:0; width:100%;left:50%; transform:translateX(-50%); -webkit-transform:translateX(-50%); bottom:0; background: rgb(222,242,235,1); /* Old browsers */ background: -moz-linear-gradient(-45deg, rgba(222,242,235,1) 0%, rgba(173,222,214,1) 100%); /* FF3.6-15 */ background: -webkit-linear-gradient(-45deg, rgba(222,242,235,1) 0%,rgba(173,222,214,1) 100%); /* Chrome10-25,Safari5.1-6 */ background: linear-gradient(135deg, rgba(222,242,235,1) 0%,rgba(173,222,214,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#def2eb', endColorstr='#added6',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */}
+.mainCon.thr .content .innovBanner .conArea{width:1024px; margin:0 auto; position:relative; z-index:1}
+.mainCon.thr .content .innovBanner .conArea .txtArea{/*padding-bottom:30px*/padding-bottom:60px;text-align:center;}
+.mainCon.thr .content .innovBanner .conArea .txtArea .tit{font-family:'NotoSans-Bold'; font-size:28px; color:#333}
+.mainCon.thr .content .innovBanner .conArea .txtArea .txt1{font-family:'NotoSans-Thin'; font-size:50px; color:#333; margin-top:30px; }
+.mainCon.thr .content .innovBanner .conArea .txtArea .txt2{font-size:18px; line-height:28px; color:#fff; margin-top:35px}
+.mainCon.thr .content .innovBanner .conArea .txtArea .btn{margin-top:50px; display:inline-block; width:180px; height:60px; line-height:60px; color:#fff; text-align:center; font-size:20px; background:#333; font-family:'NotoSans-Regular'}
+/*.mainCon.thr .content .innovBanner .conArea .txtArea .btn{margin-top:40px; display:block; width:50px}*/
+.mainCon.thr .content .innovBanner .conArea .img{position:absolute; bottom:0; right:-20%;}
+
+.mainPop{position:fixed; top:0; left:0; width:100%; height:100vh; background:rgba(0,0,0,0.5); z-index:1000;}
+.mainPop .popBox{width:1000px; position:absolute; left:50%; top:50%; -webkit-transform:translate(-50%, -50%); transform:translate(-50%, -50%); background:#fff;}
+.mainPop .popBox .popBody{width:100%; padding-bottom:60px; background:#222;}
+.mainPop .popBox .popBody .swiper-slide .viewDetail{position:absolute; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); bottom:50px; width:195px; height:60px; padding:0 50px; font-family:'NotoSans-Bold'; font-size:20px; color:#222; text-align:center; line-height:60px; border:1px solid #797979; background:#fff; border-radius:30px;}
+.mainPop .popBox .popBody .swiper-button-prev{width:50px; height:97px; top:calc(50% - 60px); background:url(../images/main_pop_prev_btn.png) 0 0 no-repeat;}
+.mainPop .popBox .popBody .swiper-button-next{width:50px; height:97px; top:calc(50% - 60px); background:url(../images/main_pop_next_btn.png) 0 0 no-repeat;}
+.mainPop .popBox .popBody .swiper-button-prev.swiper-button-disabled{opacity:0}
+.mainPop .popBox .popBody .swiper-button-next.swiper-button-disabled{opacity:0}
+.mainPop .popBox .popBody .swiper-pagination{left:30px; bottom:23px; width:30px; color:#fff; font-family:'NotoSans-Light';}
+.mainPop .popBox .popBody .swiper-pagination .swiper-pagination-current{font-family:'NotoSans-Bold';}
+.mainPop .popBox .popBottom{position:absolute; bottom:0; left:0; width:100%; height:60px; padding:18px 140px 18px 30px; text-align:right; z-index:1;}
+.mainPop .popBox .popBottom .chkDiv{position:relative;}
+.mainPop .popBox .popBottom .chkDiv:after{content:''; display:block; width:1px; height:16px; background:rgba(255,255,255,0.4); position:absolute; right:-30px; top:4px;}
+.mainPop .popBox .popBottom .chkDiv label{margin-left:10px; font-family:'NotoSans-Regular'; color:#fff; font-size:16px; line-height:25px;}
+.mainPop .popBox .popBottom .xBt{position:absolute; right:30px; bottom:23px; padding-right:20px; font-family:'NotoSans-Regular'; color:#fff; font-size:16px; background:url(../images/main_pop_close_btn.png) right center no-repeat;}
+
+@media (max-width:1600px) {
+	
+}
+
+@media (max-width:1280px) {
+	.mainVisual{height:800px}
+	.mainVisual .swiper-slide{height:800px; /* padding-top:250px */}
+	.mainVisual .txtArea{/* padding:0 5%; */ margin:0 auto; width:80%;}
+	.mainVisual .txtArea .txt1{font-size:25px}
+	.mainVisual .txtArea .txt2{font-size:50px; line-height:60px}
+	.mainVisual .txtArea .txt2 img{max-width:100%;}
+	.mainVisual .swiper-button-next, .mainVisual .swiper-button-prev{top:360px; margin-top:0}
+
+	.mainCon{padding:100px 0 0}
+	.mainCon .fixArea{top:100px; width:100%; padding:0 5%}
+	.mainCon .fixArea .title{font-size:65px; line-height:65px}
+	.mainCon .fixArea .text{font-size:16px}
+	.mainCon.one .fixArea .text{margin-top:60px}
+	.mainCon.one .content{margin-top:200px}
+	.mainCon.one .content .listDiv{width:900px}
+	.mainCon.one .content .newsList .newsD{width:900px}
+	.mainCon.two .content{margin:180px auto 0}
+	.mainCon.two .content .tabConDiv{width:auto; padding:80px 5% 0}
+	.mainCon.two .content .tabConDiv .box{width:900px}
+	.mainCon.two .content .tabAreaD{margin:40px auto 0}
+	.mainCon.two .content .tabAreaD .tabs{width:900px}
+	.mainCon.two .content .tabAreaD .tabs .dot{display:none}
+	.mainCon.two .content .tabAreaD .tabs .leftD a{position:relative}
+	.mainCon.two .content .tabAreaD .tabs .leftD a.on:after{content:''; display:block; position:absolute;background:#fff; border-radius:100%; top:0; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%)}
+	.mainCon.thr .content{margin-top:250px}
+	.mainCon.thr .content .recruitRollD{width:900px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .tit{padding-right:45%;}
+	.mainCon.thr .content .recruitRollD:after{width:100%}
+	.mainCon.thr .content .linkArea{width:900px; margin:40px auto 0}
+	.mainCon.thr .content .linkArea a{width:calc(25% - 1px); width:-webkit-calc(25% - 1px); padding:24px 25px}
+	.mainCon.thr .content .ingRecruitD{width:900px}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .date{width:120px}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .tit{width:calc(100% - 160px); width:-webkit-calc(100% - 160px)}
+	.mainCon.thr .content .innovBanner{margin:75px auto 0}
+	.mainCon.thr .content .innovBanner .conArea{width:900px}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .txt1{letter-spacing:-3px}
+}
+
+@media (max-width:1040px) {
+	.mainPop .popBox{width:90%; margin:0 5%; left:auto; top:50%; -webkit-transform:translate(0, -50%); transform:translate(0, -50%)}
+	.mainPop .popBox .popBody .swiper-slide{width:100%;}
+}
+
+@media (max-width:981px) {
+	.mainVisual{min-height:500px}
+	.mainVisual .swiper-slide{min-height:568px; padding-top:200px}
+	.mainVisual .swiper-slide.one .bg{background:url(../images/m_mainV_img1.jpg) no-repeat center center; background-size:cover}
+	.mainVisual .swiper-slide.two .bg{background:url(../images/m_mainV_img2.jpg) no-repeat center center; background-size:cover}
+	.mainVisual .swiper-slide.thr .bg{background:url(../images/m_mainV_img3.jpg) no-repeat center center; background-size:cover}
+	.mainVisual .txtArea{padding:0 0 30px 0; margin:0 5%; width:90%; left:0; top:45%; -webkit-transform:translate(0, -50%); transform:translate(0, -50%);}
+	.mainVisual .txtArea .txt1{font-size:20px}
+	.mainVisual .txtArea .txt2{font-size:30px; line-height:40px; word-break:keep-all;}
+	.mainVisual .txtArea .txt2 br{display:none;}
+	.mainVisual .txtArea .txt3{font-size:13px; line-height:18px; word-break:keep-all; margin-top:20px}
+	.mainVisual.video .txtArea{-webkit-transform:translate(0, -40%); transform:translate(0, -40%)}
+	.mainVisual .swiper-pagination .swiper-pagination-bullet{width:10px; height:10px;}
+	.mainVisual .swiper-pagination .swiper-pagination-bullet-active{width:30px;}
+	.mainVisual .swiper-pagination .playBtn{width:20px; height:20px; background-size:auto 7px;}
+	.mainVisual .swiper-pagination .playBtn.on{background-size:auto 7px;}
+	.mainVisual .scrollTxt{font-size:11px; font-family:'Montserrat-Bold'; padding-bottom:50px}
+	.mainVisual .scrollTxt:after{height:35px; background:#e6e6e6}
+	.mainVisual.swiper-container-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet{margin:0 2px}
+	.mainVisual.swiper-container .swiper-button-prev, .mainVisual.swiper-container .swiper-button-next{display:none}
+	
+	.mainCon{padding:75px 0 0}
+	.mainCon .fixArea{width:100%; padding:0 5%}
+	.mainCon .fixArea .title{font-size:60px; line-height:45px; letter-spacing:-3px}
+	.mainCon .fixArea .text{font-size:14px; line-height:18px}
+	.mainCon.one .fixArea .text{margin-top:25px}
+	.mainCon.one .content{width:100%; margin:160px auto 0}
+	.mainCon.one .content .listDiv{width:100%; padding:0 5%; margin-bottom:140px}
+	.mainCon.one .content .listDiv .list{padding:30px; opacity:1; height:280px; width:49%; margin-left:2%}
+	.mainCon.one .content .listDiv .list:nth-child(2n-1){margin-left:0}
+	.mainCon.one .content .listDiv .list:nth-child(1){top:0}
+	.mainCon.one .content .listDiv .list:nth-child(2){top:30px}
+	.mainCon.one .content .listDiv .list:nth-child(3){top:30px}
+	.mainCon.one .content .listDiv .list:nth-child(4){top:60px}
+	.mainCon.one .content .listDiv .list .type{font-size:13px}
+	.mainCon.one .content .listDiv .list .con{font-size:13px; margin-top:15px}
+	.mainCon.one .content .listDiv .list .con span{font-size:60px; line-height:45px}
+	.mainCon.one .content .newsList{height:auto}
+	.mainCon.one .content .newsList .newsD{width:100%; margin:0; padding:20px 5%; height:auto}
+	.mainCon.one .content .newsList .leftA{width:100%; position:relative}
+	.mainCon.one .content .newsList .leftA .tit{font-size:17px; line-height:20px; width:auto; float:left}
+	.mainCon.one .content .newsList .leftA .btnA{width:40px; float:right; overflow:hidden}
+	.mainCon.one .content .newsList .leftA .btnA a{width:10px; height:20px; float:left}
+	.mainCon.one .content .newsList .leftA .btnA a:first-child{background:url(../images/mainCon1_news_prev.png) no-repeat left center; background-size:10px auto; padding:0; margin-right:18px}
+	.mainCon.one .content .newsList .leftA .btnA a:last-child{background:url(../images/mainCon1_news_next.png) no-repeat left center; background-size:10px auto; padding:0}
+	.mainCon.one .content .newsList .rightA{width:calc(100% - 50px); width:-webkit-calc(100% - 50px); height:80px}
+	.mainCon.one .content .newsList .rightA .list{height:auto}
+	.mainCon.one .content .newsList .rightA .list .txt{word-break:keep-all; font-size:13px; line-height:19px; margin-top:20px; white-space:normal; text-overflow:inherit; overflow:visible; padding-left:0; float:none}
+	.mainCon.one .content .newsList .rightA .list .date{display:block; float:none; width:100%; margin-left:0; font-size:13px; line-height:1; margin-top:6px; text-align:left}
+	.mainCon.one .content .newsList .endA{float:none; position:absolute; top:24px; left:calc(5% + 90px); left:-webkit-calc(5% + 100px); margin-left:0; width:12px; height:12px}
+	.mainCon.one .content .newsList .endA a{width:12px; height:12px; text-indent:-9999px; background:url(../images/mainCon1_news_more.png) no-repeat 0 0; background-size:12px; margin:0; line-height:1}
+	.mainCon.one .fixArea .text{margin-top:25px}
+	.mainCon.two .bgDiv #video{display:none}
+	.mainCon.two .bgDiv .bg{background:url(../images/video_mobile_bg.jpg) no-repeat center center; background-size:cover}
+	.mainCon.two .content{width:100%; margin:200px auto 0}
+	.mainCon.two .content .tabConDiv{padding:0 5%}
+	.mainCon.two .content .tabConDiv .box{top:0; opacity:1; width:100%; padding:30px 30px; height:300px; background:#fff; word-break:keep-all}
+	.mainCon.two .content .tabConDiv .txtArea{letter-spacing:-1.2px}
+	.mainCon.two .content .tabConDiv .tit{opacity:1; top:0; font-size:15px; line-height:20px; letter-spacing:-0.6px; z-index:2}
+	.mainCon.two .content .tabConDiv .name{opacity:1; top:0; font-size:40px; margin-top:6px; z-index:2}
+	.mainCon.two .content .tabConDiv .txt{opacity:1; top:0; font-size:12px; line-height:15px; margin-top:18px; z-index:2}
+	.mainCon.two .content .tabConDiv .txt br{display:none}
+	.mainCon.two .content .tabConDiv .btnA{opacity:1; position:relative; bottom:auto; left:auto; margin-top:20px; z-index:2}
+	.mainCon.two .content .tabConDiv .btnA a{width:90px; height:30px; line-height:30px; font-size:11px}
+	.mainCon.two .content .tabConDiv .img{z-index:0; display:unset}
+	.mainCon.two .content .tabConDiv .tabContent .img3{display:block}
+	.mainCon.two .content .tabAreaD{margin:40px auto 0; padding-bottom:30px}
+	.mainCon.two .content .tabAreaD .tabs{width:100%}
+	.mainCon.two .content .tabAreaD .tabs .leftD{padding:0 3%}
+	.mainCon.two .content .tabAreaD .tabs .leftD a{font-size:13px; margin-right:30px; padding-top:16px 0 10px}
+	.mainCon.two .content .tabAreaD .tabs .brandView{margin:10px auto 0; width:102px; height:30px; line-height:30px; font-size:12px}
+	.mainCon.thr .fixArea .text{margin-top:13px}
+	.mainCon.thr .content{margin-top:135px}
+	.mainCon.thr .content .recruitRollD{width:90%; margin:0 auto; height:auto}
+	.mainCon.thr .content .recruitRollD .swiper-container{height:320px}
+	.mainCon.thr .content .recruitRollD:after{top:30px; width:100%; height:calc(100% - 30px); height:-webkit-calc(100% - 30px)}
+	.mainCon.thr .content .recruitRollD .swiper-slide{padding-top:30px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .img img{width:270px}
+	.mainCon.thr .content .recruitRollD .swiper-pagination .swiper-pagination-bullet{width:20px; height:20px; background-size:cover !important;}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea{height:100%; padding:30px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .type{font-size:13px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .tit{font-size:25px; line-height:30px; margin-top:20px; padding-right:35%;}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .txt{font-size:15px; margin-top:13px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .info{font-size:13px; line-height:18px; margin-top:25px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .info span{display:block}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .btn{margin-top:25px; width:100px; height:30px; line-height:30px; font-size:13px}
+	.mainCon.thr .content .linkArea{margin:30px auto 0; width:90%;}
+	.mainCon.thr .content .linkArea a{height:40px; padding:10px 15px}
+	.mainCon.thr .content .linkArea a span{font-size:13px; background-size:auto 20px !important; line-height:20px; padding-left:34px}
+	.mainCon.thr .content .ingRecruitD{width:90%; margin:50px auto 0}
+	.mainCon.thr .content .ingRecruitD .title{font-size:17px; line-height:18px}
+	.mainCon.thr .content .ingRecruitD .allViewBt{left:135px; right:auto; top:0; text-indent:-9999px; padding:0; background:url(../images/mainCon1_news_more.png) no-repeat; background-size:cover; width:12px; height:12px; top:3px}
+	.mainCon.thr .content .ingRecruitD .listDiv{margin-top:15px}
+	.mainCon.thr .content .ingRecruitD .listDiv .list{padding:20px 15px; display:table; width:100%}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .dDay{vertical-align:middle; display:table-cell; float:none}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .dDay span{width:40px; height:40px; font-size:11px; line-height:40px}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .tCell{vertical-align:middle; display:table-cell; float:none; padding-left:10px}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .date{display:block; float:none; width:100%; margin-left:0; font-size:13px; line-height:1}
+	.mainCon.thr .content .ingRecruitD .listDiv .list .tit{display:block; float:none; width:100%; white-space:normal; text-overflow:initial; overflow:visible; font-size:15px; line-height:20px; margin-top:6px}
+	.mainCon.thr .content .innovBanner{margin:50px auto 0}
+	.mainCon.thr .content .innovBanner:after{height:160px}
+	.mainCon.thr .content .innovBanner .conArea{width:90%; margin:0 5%}
+	.mainCon.thr .content .innovBanner .conArea .txtArea{letter-spacing:-1.3px; padding-bottom:50px; /*padding-bottom:75px*/}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .tit{font-size:17px}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .txt1{font-size:25px; letter-spacing:-1.7px; margin-top:12px}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .txt2{font-size:13px; line-height:18px; margin-top:12px}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .btn{margin-top:20px; width:100px; height:30px; line-height:30px; font-size:13px; font-family:'NotoSans-Bold'; letter-spacing:0.5px}
+	/*.mainCon.thr .content .innovBanner .conArea .txtArea .btn{margin-top:12px}*/
+	.mainCon.thr .content .innovBanner .conArea .txtArea .btn img{width:29px}
+	.mainCon.thr .content .innovBanner .conArea .img img{width:173px}
+
+	.mainPop .popBox .popBody{padding-bottom:50px;}
+	.mainPop .popBox .popBody .swiper-pagination{left:20px; bottom:18px; font-size:14px;}
+	.mainPop .popBox .popBody .swiper-slide .titArea{padding:25px 0; font-size:22px;}
+	.mainPop .popBox .popBody .swiper-slide .txtArea{padding:30px 5%; font-size:14px; line-height:23px;}
+	.mainPop .popBox .popBody .swiper-slide .txtArea .conTit1{font-size:17px; line-height:25px;}
+	.mainPop .popBox .popBody .swiper-slide .txtArea .conTit2{margin:15px 0 30px; font-size:15px;}
+	.mainPop .popBox .popBody .swiper-slide .viewDetail{bottom:20px; padding:0 34px; width:139px; height:40px; line-height:40px; font-size:15px; border-radius:20px;}
+	.mainPop .popBox .popBody .swiper-slide img{width:100%;}
+	.mainPop .popBox .popBottom{height:50px; padding:13px 90px 13px 20px}
+	.mainPop .popBox .popBottom .chkDiv label{font-size:13px; margin-left:5px;}
+	.mainPop .popBox .popBottom .chkDiv:after{right:-15px; height:14px; top:7px;}
+	.mainPop .popBox .popBottom .xBt{right:20px; bottom:18px; padding-right:18px; font-size:13px; background-size:11px;}
+}
+
+@media all and (max-width:758px) {
+	.mainVisual .swiper-slide .txtArea .txt2{white-space:normal;}
+	.mainVisual .swiper-slide .txtArea .txt3{white-space:normal;}
+	.mainVisual.video .txtArea .txt2{margin-top:20px;}
+	.mainVisual.video .txtArea .pauseBtn{width:100px; height:100px; background-size:cover;}
+	.mainVisual.video .txtArea .pauseBtn.paused{background-size:cover;}
+
+	.mainCon.thr .content .linkArea{margin:0 auto}
+	.mainCon.thr .content .linkArea a{width:100%; float:none; margin:5px auto 0}
+	.mainCon.thr .content .recruitRollD .swiper-container{height:380px}
+	.mainCon.thr .content .recruitRollD .swiper-slide{overflow:hidden}
+	.mainCon.thr .content .recruitRollD .swiper-slide .txtArea .tit{padding-right:0; font-size:23px}
+	.mainCon.thr .content .recruitRollD .swiper-slide .img{right:0; bottom:0}
+	.mainCon.thr .content .recruitRollD .swiper-slide .img img{width:240px}
+	.mainPop .popBox .popBody .swiper-button-next{width:30px; height:59px; top:calc(50% - 30px); background-size:cover;}
+	.mainPop .popBox .popBody .swiper-button-prev{width:30px; height:59px; top:calc(50% - 30px); background-size:cover;}
+
+	.mainPop .popBox .popBody .swiper-slide .viewDetail{bottom:15px; width:116px; height:35px; line-height:35px; padding:0 25px; font-size:14px;}
+	.mainPop .popBox .popBody{padding-bottom:35px;}
+	.mainPop .popBox .popBody .swiper-pagination{left:10px; bottom:12px;}
+	.mainPop .popBox .popBottom{height:35px; padding:4px 75px 13px 20px;}
+	.mainPop .popBox .popBottom .xBt{right:10px; bottom:12px;}
+}
+
+@media all and (max-width:450px) {
+	.mainCon.one .content .listDiv{height:900px; margin-bottom:35px; width:100%; padding:0 5%; position:relative}
+	.mainCon.one .content .listDiv .list{float:none; position:absolute; width:246px; height:246px !important; padding:30px; opacity:1}
+	.mainCon.one .content .listDiv .list:nth-child(1){top:0; left:5%}
+	.mainCon.one .content .listDiv .list:nth-child(2){top:220px; right:0}
+	.mainCon.one .content .listDiv .list:nth-child(3){top:450px; left:0}
+	.mainCon.one .content .listDiv .list:nth-child(4){top:650px; right:5%}
+	.mainCon.thr .content .recruitRollD .swiper-slide .img{width:190px; overflow:hidden}
+	.mainCon.thr .content .recruitRollD .swiper-slide .img img{width:210px;}
+	.mainCon.thr .content .innovBanner:after{height:175px}
+	.mainCon.thr .content .innovBanner .conArea .txtArea .txt2 span{display:block}
+}

@@ -1,0 +1,598 @@
+/* 제품소개 */
+.subVisual.product{height:900px}
+.subVisual.product.list{height:800px;}
+.subVisual.product .bgDiv{position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden;}
+.subVisual.product .bgDiv #video{position:absolute; top:50%; left:50%; -webkit-transform:translate(-50%,-50%); transform:translate(-50%,-50%); min-width:100%; min-height:100%;}
+.subVisual.product .bgDiv .bg{position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(20,159,92,0.4);}
+.productDiv{width:100%; margin:0 auto}
+.productDiv .pdListD{width:1184px; overflow:hidden; position:relative; margin:0 auto}
+.productDiv .pdListD .list{float:left; width:380px; height:514px; padding-top:55px; overflow:hidden; margin-right:21px; background:#f4f4f4; text-align:center; position:relative}
+.productDiv .pdListD .list:nth-child(3n){margin-right:0}
+.productDiv .pdListD .list:nth-child(n+4){margin-top:40px}
+.productDiv .pdListD .list .tit{font-family:'NotoSans-Bold'; font-size:20px; line-height:30px; color:#222; position:relative; z-index:2}
+.productDiv .pdListD .list .txt{font-size:16px; line-height:26px; padding:0 60px; color:rgba(255, 255, 255, 0.8); word-break:keep-all; opacity:0; margin-top:40px; transition:all 0.3s ease; position:relative; z-index:2}
+.productDiv .pdListD .list .btn{opacity:0; display:inline-block; position:relative; z-index:2; margin-top:40px; height:40px; padding:0 33px; text-align:center; font-family:'NotoSans-Bold'; color:#fff; font-size:15px; line-height:38px; border:1px solid #fff; border-radius:20px;}
+.productDiv .pdListD .list .img{position:absolute; width:100%; top:160px; transition:all 0.3s ease; z-index:2}
+.productDiv .pdListD .list .bg{position:absolute; top:0; left:0; width:100%; height:100%; opacity:0;}
+.productDiv .pdListD .list:hover .tit{color:#fff}
+.productDiv .pdListD .list:hover .txt{margin-top:20px; opacity:1}
+.productDiv .pdListD .list:hover .btn{opacity:1; margin-top:20px;}
+.productDiv .pdListD .list:hover .img{position:absolute; width:100%; top:255px}
+.productDiv .brandList{width:1184px; margin:0 auto}
+.productDiv .brandList .list{position:relative; width:1184px; margin:0 auto; padding:90px 100px 0 100px; height:365px; transition:background 0.3s}
+.productDiv .brandList .list:after{content:''; display:block; position:absolute; top:0; width:100%; height:365px; transition:background 0.3s}
+.productDiv .brandList .list .txtArea{display:inline-block; position:relative; z-index:1}
+.productDiv .brandList .list .txtArea .tit{font-size:40px; color:rgba(0, 0, 0, 0.9); font-family:'NotoSans-Black'}
+.productDiv .brandList .list .txtArea .txt{font-size:30px; color:#737373; margin-top:20px}
+.productDiv .brandList .list .txtArea .btn{display:inline-block; width:130px; height:40px; line-height:38px; text-align:center; margin-top:40px; border:1px solid #797979; border-radius:20px; font-family:'NotoSans-Bold'; font-size:15px; color:#222}
+.productDiv .brandList .list .img{position:absolute; bottom:0; z-index:1}
+.productDiv .brandList .list .img img:first-child{display:block}
+.productDiv .brandList .list .img img:last-child{display:none}
+.productDiv .brandList .list:nth-child(2n-1) .img{right:0}
+.productDiv .brandList .list:nth-child(2n) .img{left:0}
+.productDiv .brandList .list:nth-child(2n-1){background:#fff; text-align:left}
+.productDiv .brandList .list:nth-child(2n){background:#f8f8f8; text-align:right}
+.productDiv .brandList .list:nth-child(2n-1):after{left:1184px; background:#fff}
+.productDiv .brandList .list:nth-child(2n):after{right:1184px; background:#f8f8f8}
+.productDiv .brandList .list:hover .tit{color:rgba(255, 255, 255, 0.9)}
+.productDiv .brandList .list:hover .txt{color:#fff}
+.productDiv .brandList .list:hover .btn{color:#fff; border:1px solid #fff}
+.productDiv .brandList.type1 .list:nth-child(1):hover{background:#d80c18}
+.productDiv .brandList.type1 .list:nth-child(1):hover:after{background:#d80c18}
+.productDiv .brandList.type1 .list:nth-child(2):hover{background:#0f62ca}
+.productDiv .brandList.type1 .list:nth-child(2):hover:after{background:#0f62ca}
+.productDiv .brandList.type1 .list:nth-child(3):hover{background:#f08300}
+.productDiv .brandList.type1 .list:nth-child(3):hover:after{background:#f08300}
+.productDiv .brandList.type1 .list:nth-child(4):hover{background:#234092}
+.productDiv .brandList.type1 .list:nth-child(4):hover:after{background:#234092}
+.productDiv .brandList.type1 .list:nth-child(5):hover{background:#433f3e}
+.productDiv .brandList.type1 .list:nth-child(5):hover:after{background:#433f3e}
+.productDiv .brandList.type1 .list:nth-child(6):hover{background:#bc0801}
+.productDiv .brandList.type1 .list:nth-child(6):hover:after{background:#bc0801}
+.productDiv .brandList.type1 .list:nth-child(7):hover{background:#00511c}
+.productDiv .brandList.type1 .list:nth-child(7):hover:after{background:#00511c}
+.productDiv .brandList.type1 .list:nth-child(8):hover{background:#e15b9e}
+.productDiv .brandList.type1 .list:nth-child(8):hover:after{background:#e15b9e}
+.productDiv .brandList.type1 .list:nth-child(9):hover{background:#3887c9}
+.productDiv .brandList.type1 .list:nth-child(9):hover:after{background:#3887c9}
+/* .productDiv .brandList.type1 .list:nth-child(10):hover{background:#d2083d}
+.productDiv .brandList.type1 .list:nth-child(10):hover:after{background:#d2083d} */
+.productDiv .brandList.type1 .list:nth-child(10):hover{background:#e9686e}
+.productDiv .brandList.type1 .list:nth-child(10):hover:after{background:#e9686e}
+.productDiv .brandList.type2 .list:nth-child(1):hover{background:#57913a}
+.productDiv .brandList.type2 .list:nth-child(1):hover:after{background:#57913a}
+.productDiv .brandList.type2 .list:nth-child(2):hover{background:#765b44}
+.productDiv .brandList.type2 .list:nth-child(2):hover:after{background:#765b44}
+.productDiv .brandList.type2 .list:nth-child(3):hover{background:#ef4d5e}
+.productDiv .brandList.type2 .list:nth-child(3):hover:after{background:#ef4d5e}
+.productDiv .brandList.type2 .list:nth-child(4):hover{background:#024a5d}
+.productDiv .brandList.type2 .list:nth-child(4):hover:after{background:#024a5d}
+.productDiv .brandList.type2 .list:nth-child(5):hover{background:#7a0025}
+.productDiv .brandList.type2 .list:nth-child(5):hover:after{background:#7a0025}
+.productDiv .brandList.type2 .list:nth-child(6):hover{background:#474702}
+.productDiv .brandList.type2 .list:nth-child(6):hover:after{background:#474702}
+.subVisual.product.view{text-align:left}
+.subVisual.product.view .listBtn{display:block; width:100%; text-align:right; padding-bottom:10px; border-bottom:5px solid #fff; opacity:0.5; position:absolute; top:0; right:1146px; font-family:'Montserrat-Bold'; color:#fff; transition:opacity 0.3s}
+.subVisual.product.view .listBtn:hover{opacity:1}
+.subVisual.product.view .viewTit{font-family:'NotoSans-Bold'; font-size:85px; color:#fff; padding-top:145px}
+.subVisual.product.view .viewTit span{font-family:'NotoSans-Thin'; font-size:50px; display:block; margin-bottom:25px}
+.subVisual.product.view.view0101{background:url(../images/subVisual_product_view0101.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0102{background:url(../images/subVisual_product_view0102.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0103{background:url(../images/subVisual_product_view0103.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0104{background:url(../images/subVisual_product_view0104.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0105{background:url(../images/subVisual_product_view0105.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0106{background:url(../images/subVisual_product_view0106.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0107{background:url(../images/subVisual_product_view0107.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0108{background:url(../images/subVisual_product_view0108.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0109{background:url(../images/subVisual_product_view0109.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0110{background:url(../images/subVisual_product_view0110.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0111{background:url(../images/subVisual_product_view0111.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0201{background:url(../images/subVisual_product_view0201.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0202{background:url(../images/subVisual_product_view0202.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0203{background:url(../images/subVisual_product_view0203.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0204{background:url(../images/subVisual_product_view0204.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0205{background:url(../images/subVisual_product_view0205.jpgg%27/index.html) no-repeat center center}
+.subVisual.product.view.view0206{background:url(../images/subVisual_product_view0206.jpgg%27/index.html) no-repeat center center}
+.productDiv .brandView{width:100%;}
+.productDiv .brandView .bannerD{height:400px; position:relative; margin:0 auto}
+.productDiv .brandView .bannerD .banner{position:absolute; top:0; left:0; width:100%; height:400px; background-size:cover !important}
+.productDiv .brandView .bannerD .banner.view0101{background:url(../images/product_view0101_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0102{background:url(../images/product_view0102_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0103{background:url(../images/product_view0103_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0104{background:url(../images/product_view0104_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0105{background:url(../images/product_view0105_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0106{background:url(../images/product_view0106_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0107{background:url(../images/product_view0107_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0108{background:url(../images/product_view0108_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0109{background:url(../images/product_view0109_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0110{background:url(../images/product_view0110_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0111{background:url(../images/product_view0111_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0201{background:url(../images/product_view0201_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0202{background:url(../images/product_view0202_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0203{background:url(../images/product_view0203_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0204{background:url(../images/product_view0204_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0205{background:url(../images/product_view0205_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerD .banner.view0206{background:url(../images/product_view0206_banner.jpgg%27/index.html) no-repeat; background-position:50% 0}
+.productDiv .brandView .bannerTxt{font-size:20px; line-height:30px; color:#555; width:1184px; margin:75px auto 150px}
+.productDiv .brandView .infoDiv{margin:0 auto; padding:150px 0}
+.productDiv .brandView .infoDiv .lineTxt{margin-top:30px; font-size:20px; color:#555; text-align:left}
+.productDiv .brandView .lineTit{font-family:'NotoSans-Black'; font-size:40px; color:#000; position:relative; text-align:left}
+.productDiv .brandView .lineTit:before{content:''; display:block; position:absolute; left:-140px; top:0; width:100px; height:5px; background:#000}
+.productDiv .brandView .bHistory{position:relative}
+.productDiv .brandView .bHistory .swiper-container{margin-top:60px; padding-bottom:40px; padding-right:200px}
+.productDiv .brandView .bHistory .swiper-slide{width:500px}
+.productDiv .brandView .bHistory .swiper-slide .thumb{width:500px; height:500px; position:relative;}
+.productDiv .brandView .bHistory .swiper-slide .thumb img{width:100%}
+.productDiv .brandView .bHistory .swiper-slide .txtArea{position:relative; top:-20px; text-align:left}
+.productDiv .brandView .bHistory .swiper-slide .txtArea .year{font-family:'Montserrat-Bold', 'NotoSans-Black'; font-size:70px; color:#888; line-height:50px; margin-bottom:25px}
+.productDiv .brandView .bHistory .swiper-slide .txtArea .tit{margin-bottom:15px; font-size:18px; color:#555}
+.productDiv .brandView .bHistory .swiper-slide .txtArea .txt{font-size:18px; line-height:28px}
+.productDiv .brandView .bHistory .swiper-scrollbar{left:0; width:1184px; border-radius:20px; background:rgba(150, 150, 150, 0.2); height:6px; bottom:5px}
+.productDiv .brandView .bHistory .swiper-scrollbar-drag{height:16px; background:#bdbdbd; top:-5px}
+.productDiv .brandView .awardD{width:100%}
+.productDiv .brandView .awardList{background:url(../images/product_view_awardBg.jpgg%27/index.html) no-repeat center top; background-size:cover; padding:145px 0; margin-top:60px}
+.productDiv .brandView .awardList .list{width:100%; overflow:hidden; margin-bottom:55px}
+.productDiv .brandView .awardList .list:last-child{margin-bottom:0}
+.productDiv .brandView .awardList .list .year{float:left; font-family:'Montserrat-Bold'; font-size:30px; line-height:28px; color:#fff; width:110px}
+.productDiv .brandView .awardList .list .txt{float:left; font-size:18px; line-height:28px; color:#fff; width:calc(100% - 110px); width:-webkit-calc(100% - 110px)}
+.productDiv .brandView .kindD{width:1184px; text-align:center}
+.productDiv .brandView .kindD .listDiv{overflow:hidden; margin:60px auto 0; display:inline-block}
+.productDiv .brandView .kindD .listDiv .list{float:left; width:330px; margin:0 30px; text-align:center}
+.productDiv .brandView .kindD .listDiv .list .thumb{margin-bottom:45px}
+.productDiv .brandView .kindD .listDiv .list .thumb img{width:100%}
+.productDiv .brandView .kindD .listDiv .list .tit{font-family:'Montserrat-Bold'; font-size:28px; color:#333; line-height:20px; position:relative; padding-bottom:65px}
+.productDiv .brandView .kindD .listDiv .list .tit:after{content:''; display:block; position:absolute; top:45px; left:50%; width:1px; height:40px; background:#000}
+.productDiv .brandView .kindD .listDiv .list ul{margin-top:20px}
+.productDiv .brandView .kindD .listDiv .list ul li{font-family:'Montserrat-Medium'; font-size:18px; line-height:30px; color:#333; word-break:keep-all}
+.productDiv .brandView .kindD .listDiv .list ul li.margin{margin-top:20px}
+.productDiv .brandView .kindD .listDiv .list ul li.txt{font-family:'NotoSans-Light'; font-size:16px; line-height:26px; color:#555}
+.productDiv .brandView .kindD.view0206 .listDiv .list .tit{font-family:'NotoSans-Black'; color:#000; font-size:26px;}
+.productDiv .brandView .tvcfD{background:#f2f2f2}
+.productDiv .brandView .tvcfD .cfDiv{margin:60px auto 0; width:100%}
+.productDiv .brandView .tvcfD .cfDiv .selectArea{background:#fff; padding:60px 140px; position:relative}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .tit{font-family:'NotoSans-Bold'; font-size:35px; color:#000}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .tag{margin-top:30px; font-family:'NotoSans-Bold'; font-size:14px; color:#666; letter-spacing:1.5px}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .tag span{margin-right:15px; font-family:'Montserrat-Bold'; font-size:15px; color:#000; line-height:14px; letter-spacing:-0.6px}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea{width:100%; margin:50px auto 0; position:relative}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea{position:relative; margin:50px 0 30px; width:100%; height:509px;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea iframe{width:100%; height:100%}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea .beforePlay{position:absolute; left:0; top:0; width:100%; height:100%; background-size:cover;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea .beforePlay button{z-index:10; width:76px; height:76px; position:absolute; left:50%; top:50%; -webkit-transform:translate(-50%, -50%); -moz-transform:translate(-50%, -50%); -o-transform:translate(-50%, -50%); -ms-transform:translate(-50%, -50%); transform:translate(-50%, -50%);}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea .beforePlay:after{content:''; display:block; position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.2);}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox{border:1px solid #ddd; overflow-y:auto; height:100px}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .tit{margin-bottom:10px; font-family:'NotoSans-Bold'; color:#222; font-size:16px;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .txt{color:#555; font-size:15px; line-height:25px;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCustomScrollBox{padding:0 20px 15px 20px}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCSB_scrollTools{opacity:1 !important; width:9px;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCSB_scrollTools .mCSB_draggerRail{width:100%; border-radius:0; background:#f0f0f0;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar{width:9px; background:#9d9d9d; border-radius:0;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCSB_scrollTools .mCSB_dragger:hover .mCSB_dragger_bar{background:#d9d9d9;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCSB_container{padding-top:15px;}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA{position:absolute; width:100%; top:420px; left:0}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA .prev{position:absolute; left:60px}
+.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA .next{position:absolute; right:60px}
+.productDiv .brandView .tvcfD .cfDiv .otherList{margin:60px auto 0; padding-bottom:75px}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .img{position:relative; margin:0 0 24px 0}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .img img{width:100%}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .img span{position:absolute; bottom:0; right:0; background:url(../images/time_icon.pngg%27/index.html) no-repeat 10px center rgba(0, 0, 0, 0.5); padding-left:20px; font-family:'Montserrat-Light'; font-size:13px; color:#fff; width:70px; height:25px; line-height:25px; letter-spacing:0}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .hoverIcon{opacity:0; position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(20,159,92,0.7) url(../images/list_hover_icon2.pngg%27/index.html) center center no-repeat; transition:all .3s; z-index:1;}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .txtArea .tit{color:#222; font-size:20px; line-height:30px; word-break:keep-all;}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .txtArea .tagTxt{margin:14px 0 27px; color:#777; font-size:14px;}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .txtArea .txt{margin-top:20px; color:#666; font-size:16px; line-height:26px;}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide:hover .hoverIcon{opacity:1;}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide:hover .txtArea .tit{font-family:'NotoSans-Bold';}
+.productDiv .brandView .tvcfD .cfDiv .otherList .listDate{font-family:'Montserrat-Light'; color:#666; font-size:15px; line-height:15px}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-scrollbar{left:0; width:1184px; border-radius:20px; background:rgba(150, 150, 150, 0.2); height:6px; bottom:5px}
+.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-scrollbar-drag{height:16px; background:#bdbdbd; top:-5px}
+.productDiv .brandView .newsD{width:1184px; margin:0 auto}
+.productDiv .brandView .newsD .listDiv{margin:60px 0 auto; overflow:hidden;}
+.productDiv .brandView .newsD .listDiv .list{position:relative; float:left; margin:80px 20px 0 0; width:281px}
+.productDiv .brandView .newsD .listDiv .list .img{position:relative; margin:0 0 24px 0; overflow:hidden;}
+.productDiv .brandView .newsD .listDiv .list .img .hoverIcon{opacity:0; position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(20,159,92,0.7) url(../images/list_hover_icon.pngg%27/index.html) center center no-repeat; transition:all .3s; z-index:1;}
+.productDiv .brandView .newsD .listDiv .list:last-child{margin-right:0;}
+.productDiv .brandView .newsD .listDiv .list:nth-child(-n+4){margin-top:0;}
+.productDiv .brandView .newsD .listDiv .list:nth-child(4n){margin-right:0;}
+.productDiv .brandView .newsD .listDiv .list:nth-child(4n+1){clear:both;}
+.productDiv .brandView .newsD .listDiv .list .img{height:281px;}
+.productDiv .brandView .newsD .listDiv .list .txtArea .tit{color:#222; font-size:20px; line-height:30px; word-break:keep-all;}
+.productDiv .brandView .newsD .listDiv .list .txtArea .tagTxt{margin:14px 0 27px; color:#777; font-size:14px;}
+.productDiv .brandView .newsD .listDiv .list .txtArea .txt{margin-top:20px; color:#666; font-size:16px; line-height:26px;}
+.productDiv .brandView .newsD .listDiv .list .txtArea .listDate{margin-top:24px;}
+.productDiv .brandView .newsD .listDiv .list:hover .hoverIcon{opacity:1;}
+.productDiv .brandView .newsD .listDiv .list:hover .txtArea .tit{font-family:'NotoSans-Bold';}
+.productDiv .brandView .newsD .typeList{margin:60px auto 0; overflow:hidden}
+.productDiv .brandView .newsD .typeList .list{float:left; width:380px; margin-right:22px; padding:60px; height:514px; color:#fff; text-align:center; position:relative; overflow:hidden}
+.productDiv .brandView .newsD .typeList .list.type1{background:#666}
+.productDiv .brandView .newsD .typeList .list.type2{background:#eaa232}
+.productDiv .brandView .newsD .typeList .list.type3{background:#4e8c8d}
+.productDiv .brandView .newsD .typeList .list:last-child{margin-right:0}
+.productDiv .brandView .newsD .typeList .list .tit{font-family:'NotoSans-Bold'; font-size:20px}
+.productDiv .brandView .newsD .typeList .list .txt{font-size:16px; line-height:26px; margin-top:25px}
+.productDiv .brandView .newsD .typeList .list .btn{display:block; width:130px; height:40px; line-height:38px; border:1px solid #fff; border-radius:20px; font-size:15px; margin:25px auto 0; color:#fff; position:relative; z-index:1; font-family:'NotoSans-Bold'}
+.productDiv .brandView .newsD .typeList .list .img{position:absolute; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); bottom:0; width:100%}
+.productDiv .brandView .newsD .typeList .list .img img{position:absolute; left:50%; bottom:0; -webkit-transform:translateX(-50%); transform:translateX(-50%); width:100%;}
+.productDiv .brandView .newsD.leftAlign .typeList .list{width:582px; height:280px; margin-right:20px; text-align:left;}
+.productDiv .brandView .newsD.leftAlign .typeList .list:last-child{margin-right:0;}
+.productDiv .brandView .newsD.leftAlign .typeList .list .img{left:auto; right:0; -webkit-transform:translate(0,0); transform:translate(0,0); width:100%; height:100%;}
+.productDiv .brandView .newsD.leftAlign .typeList .list .img img{width:auto; left:auto; right:0; -webkit-transform:translate(0,0); transform:translate(0,0)}
+.productDiv .brandView .newsD.leftAlign .typeList .list .btn{margin:25px 0 0; text-align:center;}
+.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .btn{float:left; width:auto; padding:0 30px;}
+.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .btn:nth-child(3){margin-right:10px;}
+.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .img{top:40px; bottom:initial; right:40px; width:74px; height:74px !important;}
+.productDiv .brandView .newsD.leftAlign.view0205 .typeList .list.type1{background:#7a0025;}
+.productDiv .brandView .newsD.leftAlign.view0205 .typeList .list.type2{background:#4e8c8d;}
+.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list.type1{background:#153273;}
+.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list.type2{
+	background: rgb(194,64,101);
+	background: -moz-linear-gradient(22deg, rgba(242,185,100,1) 0%, rgba(196,67,99,1) 50%, rgba(145,56,129,1) 100%);
+	background: -webkit-linear-gradient(22deg, rgba(242,185,100,1) 0%, rgba(196,67,99,1) 50%, rgba(145,56,129,1) 100%);
+	background: linear-gradient(22deg, rgba(242,185,100,1) 0%, rgba(196,67,99,1) 50%, rgba(145,56,129,1) 100%);
+}
+
+/* .productDiv .brandView .newsD.leftAlign.view0206 .typeList .list.type2{
+	background:linear-gradient(to right, #c4d7e6 0, #c4d7e6 33%, #66a5ad 33%, #66a5ad 66%, #ff0000 66%, #ff0000 100%);
+ } */
+
+/* 
+*/
+
+.productDiv .brandView .proofD{height:710px}
+.productDiv .brandView .proofD.view0201{background:url(../images/proofD_view0201.jpgg%27/index.html) no-repeat center 250px; color:#30780b}
+.productDiv .brandView .proofD.view0202{background:url(../images/proofD_view0202.jpgg%27/index.html) no-repeat center 250px; color:#bc542b}
+.productDiv .brandView .proofD.view0203{background:url(../images/proofD_view0203.jpgg%27/index.html) no-repeat center 250px; color:#bc542b}
+.productDiv .brandView .proofD.view0204{background:url(../images/proofD_view0204.jpgg%27/index.html) no-repeat center 250px; color:#0b5b7c}
+.productDiv .brandView .proofD.view0205{background:url(../images/proofD_view0205.jpgg%27/index.html) no-repeat center 250px; color:#962647}
+.productDiv .brandView .proofD.view0206{background:url(../images/proofD_view0206.jpgg%27/index.html) no-repeat center 250px; color:#ba6802}
+.productDiv .brandView .proofD .proofTxt{font-family:'NotoSans-Bold'; font-size:20px; text-align:center; padding-top:260px}
+.productDiv .brandView .proofD .proofTxt span{display:inline-block; font-family:'Montserrat-Bold'; font-size:60px; line-height:42px;}
+.productDiv .brandView .proofD.view0206 .proofTxt span{font-size:56px;}
+.productDiv .brandView .introD{background:#ffefef; text-align:center}
+.productDiv .brandView .introD .contD{margin:60px auto 0}
+.productDiv .brandView .introD .title{padding-top:65px; background:url(../images/product_view0110_intro_titleBg.pngg%27/index.html) no-repeat center top; font-family:'NotoSans-Black'; font-size:28px; color:#f4b5ca; letter-spacing:15px}
+.productDiv .brandView .introD .slogan{font-family:'Montserrat-ExtraLight'; color:#555; font-size:90px; line-height:65px; margin-top:25px; padding-bottom:42px; position:relative}
+.productDiv .brandView .introD .slogan:after{content:''; display:block; position:absolute; left:50%; bottom:0; -webkit-transform:translateX(-50%); transform:translateX(-50%); width:90px; height:2px; background:#e3124b}
+.productDiv .brandView .introD .txt{font-size:22px; line-height:34px; margin-top:35px}
+.productDiv .brandView .introD .map{margin:60px auto 0}
+.pageBtn{width:100%; position:absolute; bottom:0; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); overflow:hidden}
+.pageBtn > div{width:50%; float:left}
+.pageBtn > div .innerD{width:592px; padding:60px 0; position:relative}
+.pageBtn > div .innerD .txtArea{color:#fff}
+.pageBtn > div .innerD .txtArea .tit{font-family:'NotoSans-Bold'; font-size:40px}
+.pageBtn > div .innerD .txtArea .txt{font-size:16px; margin-top:16px}
+.pageBtn > div .innerD .txtArea .btn{display:block; width:130px; height:40px; line-height:38px; text-align:center; margin-top:40px; border:1px solid #fff; border-radius:20px; font-family:'NotoSans-Bold'; font-size:15px; color:#fff}
+.pageBtn > div .innerD .img{position:absolute; bottom:0; transition:all 0.5s}
+.pageBtn > div .innerD .mImg{position:absolute; bottom:0; transition:all 0.5s; display:none}
+.pageBtn .left .innerD, .pageBtn .left .innerD .txtArea .btn{margin-right:0; margin-left:auto}
+.pageBtn .left .innerD .txtArea{padding-right:60px; text-align:right; position:relative; z-index:1}
+.pageBtn .right .innerD, .pageBtn .right .innerD .txtArea .btn{margin-left:0; margin-right:auto}
+.pageBtn .right .txtArea{padding-left:60px; text-align:left; position:relative; z-index:1}
+.pageBtn .left .innerD .img{left:-48px}
+.pageBtn .left .innerD .img img:first-child{display:block}
+.pageBtn .left .innerD .img img:last-child{display:none}
+.pageBtn .left:hover .innerD .img{left:-118px;}
+.pageBtn .right .innerD .img{right:-48px}
+.pageBtn .right .innerD .img img:first-child{display:none}
+.pageBtn .right .innerD .img img:last-child{display:block}
+.pageBtn .right:hover .innerD .img{right:-118px}
+.pageBtn .view0101{background:#d80c18}
+.pageBtn .view0102{background:#0f62ca}
+.pageBtn .view0103{background:#f08300}
+.pageBtn .view0104{background:#234092}
+.pageBtn .view0105{background:#433f3e}
+.pageBtn .view0106{background:#bc0801}
+.pageBtn .view0107{background:#00511c}
+.pageBtn .view0108{background:#e15b9e}
+.pageBtn .view0109{background:#3887c9}
+/* .pageBtn .view0110{background:#d2083d} */
+.pageBtn .view0111{background:#e9686e}
+.pageBtn .view0201{background:#57913a}
+.pageBtn .view0202{background:#765b44}
+.pageBtn .view0203{background:#ef4d5e}
+.pageBtn .view0204{background:#024a5d}
+.pageBtn .view0205{background:#7a0025}
+.pageBtn .view0206{background:#474702}
+.productDiv .allPd{margin-top:-120px; text-align:center}
+.productDiv .allPd.t1{background:url(../images/allPd_t1_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t2{background:url(../images/allPd_t2_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t3{background:url(../images/allPd_t3_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t4{background:url(../images/allPd_t4_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t5{background:url(../images/allPd_t5_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t6{background:url(../images/allPd_t6_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t7{background:url(../images/allPd_t7_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd.t8{background:url(../images/allPd_t8_bg.jpgg%27/index.html) no-repeat center top #fff}
+.productDiv .allPd .tit{font-family:'NotoSans-Thin'; font-size:50px; line-height:62px; color:#000; padding-top:185px; position:relative}
+.productDiv .allPd .tit span{font-family:'NotoSans-Regular'}
+.productDiv .allPd .tit:before{content:''; display:block; position:absolute; height:150px; width:1px; left:50%; top:0; background:#222}
+.productDiv .allPd .txt{font-size:20px; line-height:32px; color:#555; margin-top:30px}
+.productDiv .allPd .txt span{display:block}
+.productDiv .allPd .txtArea{padding-top:190px; position:relative; width:1184px; margin:0 auto}
+.productDiv .allPd .txtArea:before{content:''; display:block; position:absolute; height:150px; width:1px; left:50%; top:0; background:#222}
+.productDiv .allPd .txtArea:after{content:''; display:block; clear:both}
+.productDiv .allPd .txtArea .list{float:left; width:340px; margin-right:82px}
+.productDiv .allPd .txtArea .list:last-child{margin-right:0}
+.productDiv .allPd .txtArea .list .tit2{font-family:'NotoSans-Regular'; font-size:30px; color:#000}
+.productDiv .allPd .txtArea .list .txt2{font-size:18px; line-height:30px; color:#555; margin-top:25px; word-break:keep-all}
+.productDiv .allPd .btn{margin:65px auto 0; display:block; width:300px; height:60px; line-height:58px; text-align:center; font-family:'NotoSans-Bold'; font-size:20px; color:#222; border-radius:50px; border:1px solid #797979}
+.productDiv .allPd .allPdViewDiv{margin:120px auto 0; width:1184px} 
+.productDiv .allPd .allPdViewDiv .list{position:relative; width:296px; display:block}
+.productDiv .allPd .allPdViewDiv .list:hover{z-index:1; box-shadow:10px 10px 30px 0 rgba(2, 2, 2, 0.4)}
+.productDiv .allPd .allPdViewDiv .list .txt{position:absolute; top:35px; left:0; right:0; padding:0 10%; margin:auto; font-family:"NotoSans-Bold"; font-size:20px; line-height:30px; text-align:center; color:#fff; word-break:keep-all}
+.productDiv .allPd .allPdViewDiv .list.blk .txt{color:#222}
+
+@media all and (max-width:1440px) {
+	.productDiv .brandView .lineTit:before{display:none}
+}
+
+@media all and (max-width:1280px) {
+	.subVisual.product{height:500px}
+	.subVisual.product .bgDiv #video{display:none}
+	.subVisual.product .bgDiv .bg{background:url(../images/video_mobile_bg.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.productDiv .pdListD{width:900px;}
+	.productDiv .pdListD .list{width:440px; margin-right:20px}
+	.productDiv .pdListD .list:nth-child(3n){margin-right:20px}
+	.productDiv .pdListD .list:nth-child(2n){margin-right:0}
+	.productDiv .pdListD .list:nth-child(n+3){margin-top:20px}
+	.productDiv .brandList{padding-top:60px}
+	.productDiv .brandList{width:90%; margin:0 5%}
+	.productDiv .brandList .list{width:100%; padding:80px 80px 0 80px}
+	.productDiv .brandList .list:nth-child(2n-1):after{left:100%}
+	.productDiv .brandList .list:nth-child(2n):after{right:100%}
+	.productDiv .brandList .list .txtArea{width:calc(100% - 400px); width:-webkit-calc(100% - 400px); word-break:keep-all}
+	.productDiv .brandList .list .txtArea .txt{line-height:36px; margin-top:17px}
+	.subVisual.product.view .listBtn{right:calc(100% - 26px); right:-webkit-calc(100% - 26px)}
+	.productDiv .brandView .bannerTxt{width:90%; margin:75px 5% 100px}
+	.productDiv .brandView .infoDiv{padding:100px 0}
+	.productDiv .brandView .bHistory .swiper-scrollbar{width:90%}
+	.productDiv .brandView .kindD{width:90%; margin:0 auto}
+	.productDiv .brandView .kindD .listDiv{width:100%}
+	.productDiv .brandView .kindD .listDiv .list{width:30%; display:inline-block; float:none; vertical-align:top; margin:0 1%}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-scrollbar{width:100%}
+	.productDiv .brandView .newsD{width:90%; margin:0 auto}
+	.productDiv .brandView .newsD .listDiv{margin-top:40px;}
+	.productDiv .brandView .newsD .listDiv .list{margin:0 3% 0 0; width:31%}
+	.productDiv .brandView .newsD .listDiv .list:last-child{margin-right:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(n+4){margin-top:80px;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(3n){margin-right:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(4n){margin-right:3%;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(3n+1){clear:both;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(4n+1){clear:none;}
+	.productDiv .brandView .newsD .listDiv .list .img{height:auto; overflow:hidden;}
+	.productDiv .brandView .newsD .listDiv .list .img img{width:100%;}
+	.productDiv .brandView .proofD{background-position:center 150px !important}
+	.productDiv .brandView .proofD .proofTxt{padding-top:200px}
+	.productDiv .brandView .newsD .typeList .list{width:31.33%; margin-right:2%; padding:40px 30px; height:470px}
+	.productDiv .brandView .newsD .typeList .list .img{width:100%}
+	.productDiv .brandView .newsD.leftAlign .typeList .list{width:49%; margin-right:2%;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .btn{padding:0 20px;}
+	.productDiv .brandView .introD .map img{width:100%}	
+	.pageBtn > div .innerD{width:auto}
+	.pageBtn > div .innerD .img{width:250px}
+	.pageBtn > div .innerD .img img{width:100%}
+	.pageBtn .left .innerD{margin-left:50px}
+	.pageBtn .left .innerD .img{left:-60px}
+	.pageBtn .left:hover .innerD .img{left:-110px}
+	.pageBtn .right .innerD{margin-right:50px}
+	.pageBtn .right .innerD .img{right:-60px}
+	.pageBtn .right:hover .innerD .img{right:-110px}
+	.productDiv .allPd .allPdViewDiv{width:888px}
+}
+
+@media all and (max-width:981px) {
+	.subVisual.product{height:500px}
+	.subVisual.product.list{height:500px}
+	.productDiv .pdListD{width:90%; margin:0 5%;}
+	.productDiv .pdListD .list{width:49%; margin-right:2%; padding-top:25px; height:360px}
+	.productDiv .pdListD .list:nth-child(3n){margin-right:2%}
+	.productDiv .pdListD .list:nth-child(2n){margin-right:0}
+	.productDiv .pdListD .list .tit{font-size:15px; line-height:22px}
+	.productDiv .pdListD .list .txt{font-size:14px; line-height:20px; padding:0 15px; margin-top:20px}
+	.productDiv .pdListD .list .img{top:90px; width:230px; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%)}
+	.productDiv .pdListD .list .img img{width:100%}
+	.productDiv .pdListD .list .btn{font-size:13px; line-height:28px; height:30px; padding:0 16px; margin-top:40px}
+	.productDiv .pdListD .list:hover .txt{margin-top:10px; opacity:1}
+	.productDiv .pdListD .list:hover .btn{opacity:1; margin-top:20px;}
+	.productDiv .pdListD .list:hover .img{position:absolute; top:220px; width:230px}
+	.productDiv .brandList{padding-top:0; width:100%; margin:0}
+	.productDiv .brandList .list{padding:28px 30px; height:182px; width:100%}
+	.productDiv .brandList .list:after{height:182px}
+	.productDiv .brandList .list .txtArea{height:126px; width:calc(100% - 175px); width:-webkit-calc(100% - 175px); word-break:keep-all; z-index:2}
+	.productDiv .brandList .list .txtArea .tit{font-size:25px}
+	.productDiv .brandList .list .txtArea .txt{font-size:15px; line-height:20px; margin-top:13px}
+	.productDiv .brandList .list .txtArea .btn{margin-top:0; width:100px; height:30px; line-height:28px; font-size:13px; position:absolute; bottom:0;}
+	.productDiv .brandList .list:nth-child(2n-1) .txtArea .btn{left:0}
+	.productDiv .brandList .list:nth-child(2n) .txtArea .btn{right:0}
+	.productDiv .brandList .list .img{height:182px}
+	.productDiv .brandList .list .img img{height:100%}
+	.productDiv .brandList .list .img img:first-child{display:none}
+	.productDiv .brandList .list .img img:last-child{display:block}
+	.subVisual.product.view .listBtn{width:100%; font-size:13px; border-bottom:2px solid #fff}
+	.subVisual.product.view .viewTit{font-size:45px; color:#fff; padding-top:70px}
+	.subVisual.product.view .viewTit span{font-size:20px;  margin-bottom:15px; line-height:26px; word-break:keep-all}
+	.subVisual.product.view.view0101{background:url(../images/subVisual_product_view0101_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0102{background:url(../images/subVisual_product_view0102_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0103{background:url(../images/subVisual_product_view0103_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0104{background:url(../images/subVisual_product_view0104_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0105{background:url(../images/subVisual_product_view0105_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0106{background:url(../images/subVisual_product_view0106_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0107{background:url(../images/subVisual_product_view0107_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0108{background:url(../images/subVisual_product_view0108_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0109{background:url(../images/subVisual_product_view0109_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0110{background:url(../images/subVisual_product_view0110_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0111{background:url(../images/subVisual_product_view0111_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0201{background:url(../images/subVisual_product_view0201_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0202{background:url(../images/subVisual_product_view0202_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0203{background:url(../images/subVisual_product_view0203_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0204{background:url(../images/subVisual_product_view0204_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0205{background:url(../images/subVisual_product_view0205_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.subVisual.product.view.view0206{background:url(../images/subVisual_product_view0206_m.jpgg%27/index.html) no-repeat center center; background-size:cover}
+	.productDiv .brandView .bannerD{height:250px}
+	.productDiv .brandView .bannerD .banner{height:250px}
+	.productDiv .brandView .bannerTxt{margin:25px 5% 50px; font-size:15px; line-height:20px; word-break:keep-all}
+	.productDiv .brandView .infoDiv{padding:50px 0}
+	.productDiv .brandView .lineTit{font-size:25px}
+	.productDiv .brandView .infoDiv .lineTxt{margin-top:15px; font-size:15px; line-height:20px}
+	.productDiv .brandView .bHistory .swiper-container{margin-top:30px; padding-bottom:20px}
+	.productDiv .brandView .bHistory .swiper-slide{width:250px}
+	.productDiv .brandView .bHistory .swiper-slide .thumb{width:250px; height:250px}
+	.productDiv .brandView .bHistory .swiper-slide .txtArea .year{font-size:40px; line-height:30px; margin-bottom:15px}
+	.productDiv .brandView .bHistory .swiper-slide .txtArea .txt{font-size:13px; line-height:18px}
+	.productDiv .brandView .bHistory .swiper-scrollbar{height:3px}
+	.productDiv .brandView .bHistory .swiper-scrollbar-drag{height:8px; top:-3px}
+	.productDiv .brandView .awardList{padding:70px 0; margin-top:30px}
+	.productDiv .brandView .awardList .list{margin-bottom:25px}
+	.productDiv .brandView .awardList .list .year{font-size:20px; line-height:22px; width:65px}
+	.productDiv .brandView .awardList .list .txt{font-size:14px; line-height:22px; width:calc(100% - 65px); width:-webkit-calc(100% - 65px); word-break:keep-all}
+	.productDiv .brandView .kindD .listDiv{margin:30px auto 0}
+	.productDiv .brandView .kindD .listDiv .list .tit{font-size:18px; line-height:16px; padding-bottom:30px}
+	.productDiv .brandView .kindD .listDiv .list .tit:after{top:25px; height:20px}	
+	.productDiv .brandView .kindD .listDiv .list ul{margin-top:10px}
+	.productDiv .brandView .kindD .listDiv .list ul li{font-size:13px; line-height:20px}
+	.productDiv .brandView .kindD .listDiv .list ul li.txt{font-size:13px; line-height:20px}
+	.productDiv .brandView .kindD .listDiv .list ul li.margin{margin-top:10px}
+	.productDiv .brandView .kindD.view0206 .listDiv .list .tit{font-size:16px;}
+	.productDiv .brandView .tvcfD .cfDiv{margin:30px auto 0}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea{padding:30px 40px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .tit{font-size:17px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .tag{margin-top:15px; font-size:12px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .tag span{margin-right:7px; font-size:12px; line-height:12px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea{margin:25px 0 15px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .tit{font-size:12px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox{height:70px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .scrollBox .mCustomScrollBox{padding:0 10px 8px 10px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoScript .txt{font-size:12px; line-height:16px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea .beforePlay button{width:40px; height:40px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .videoArea .beforePlay button img{width:100%}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA{top:50%; margin-top:-20px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA .prev{left:10px; width:20px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA .next{right:10px; width:20px}
+	.productDiv .brandView .tvcfD .cfDiv .selectArea .btnA > a img{width:100%}
+	.productDiv .brandView .tvcfD .cfDiv .otherList{padding-bottom:35px; margin:30px auto 0}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .img{margin:0 0 11px 0}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .txtArea .tit{font-size:15px; line-height:20px}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-slide .txtArea .tagTxt{margin:7px 0 14px; font-size:12px;}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-scrollbar{height:3px}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .swiper-scrollbar-drag{height:8px; top:-3px}
+	.productDiv .brandView .tvcfD .cfDiv .otherList .listDate{font-size:12px; line-height:12px}
+	.productDiv .brandView .newsD .listDiv{margin-top:30px;}
+	.productDiv .brandView .newsD .listDiv .list{margin:0 3% 0 0; width:48.5%}
+	.productDiv .brandView .newsD .listDiv .list:last-child{margin-right:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(n+3){margin-top:40px;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(-n+2){margin-top:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(3n){margin-right:3%; width:48.5%;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(4n){margin-right:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(2n){margin-right:0;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(4n+1){clear:none;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(3n+1){clear:none;}
+	.productDiv .brandView .newsD .listDiv .list:nth-child(2n+1){clear:both;}
+	.productDiv .brandView .newsD .listDiv .list .txtArea .listDate{margin-top:10px;}
+	.productDiv .brandView .newsD .listDiv .list .img{margin:0 0 11px 0;}
+	.productDiv .brandView .newsD .listDiv .list .txtArea .tit{font-size:15px; line-height:20px;}
+	.productDiv .brandView .newsD .listDiv .list .txtArea .txt{margin-top:10px; font-size:12px; line-height:20px;}
+	.productDiv .brandView .newsD .listDiv .list .hoverIcon{background-size:38px;}
+	.productDiv .brandView .newsD .listDiv .list:hover .hoverIcon{opacity:1;}
+	.productDiv .brandView .newsD .listDiv .list:hover .txtArea .tit{font-family:'NotoSans-Bold';}
+	.productDiv .brandView .newsD .listDiv .listDate{font-size:12px; line-height:12px;}
+	.productDiv .brandView .newsD .typeList{margin:30px auto 0}
+	.productDiv .brandView .newsD .typeList .list{padding:30px 20px; height:340px}
+	.productDiv .brandView .newsD .typeList .list .tit{font-size:15px}
+	.productDiv .brandView .newsD .typeList .list .txt{font-size:13px; line-height:18px; margin-top:13px}
+	.productDiv .brandView .newsD .typeList .list .btn{width:90px; height:30px; line-height:28px; font-size:14px; margin:15px auto 0}
+	.productDiv .brandView .newsD .typeList .list .img{width:100%}
+	.productDiv .brandView .newsD.leftAlign .typeList .list .img{height:140%;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list{height:220px;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .btn{float:none; width:170px;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .btn:nth-child(4){margin-top:10px;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .img{top:30px; right:20px; width:50px; height:50px !important;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .img img{width:100%; height:100%;}
+	.productDiv .brandView .proofD{height:350px; background-position:center 80px !important; background-size:auto 276px !important}
+	.productDiv .brandView .proofD.view0206 .proofTxt span{font-size:23px;}
+	.productDiv .brandView .proofD .proofTxt{font-size:15px; padding-top:110px}
+	.productDiv .brandView .proofD .proofTxt span{font-size:30px; line-height:35px}
+	.productDiv .brandView .introD .contD{margin:30px auto 0}
+	.productDiv .brandView .introD .title{padding-top:35px; background-size:70px auto; font-size:20px; letter-spacing:6px}
+	.productDiv .brandView .introD .slogan{margin-top:20px; padding-bottom:21px; font-size:50px; line-height:45px}
+	.productDiv .brandView .introD .slogan:after{width:60px; height:1px}
+	.productDiv .brandView .introD .txt{font-size:16px; line-height:24px; margin-top:20px}
+	.pageBtn > div .innerD{padding:28px 0}
+	.pageBtn .left .innerD{margin-left:0}
+	.pageBtn .right .innerD{margin-right:0}
+	.pageBtn > div .innerD .txtArea{height:126px}
+	.pageBtn .left .innerD .txtArea{padding-right:30px}
+	.pageBtn .right .innerD .txtArea{padding-left:30px}
+	.pageBtn > div .innerD .txtArea .tit{font-size:25px}
+	.pageBtn > div .innerD .txtArea .txt{font-size:15px; line-height:20px; margin-top:13px; display:inline-block; width:calc(100% - 175px); width:-webkit-calc(100% - 175px); word-break:keep-all}
+	.pageBtn > div .innerD .txtArea .btn{width:100px; height:30px; line-height:28px; position:absolute; bottom:0; margin-top:0; font-size:13px}
+	.pageBtn .left .innerD .txtArea .btn{right:30px}
+	.pageBtn .right .innerD .txtArea .btn{left:30px}
+	.pageBtn > div .innerD .img{display:none}
+	.pageBtn > div .innerD .mImg{display:block}
+	.pageBtn > div .innerD .mImg{height:182px}
+	.pageBtn > div .innerD .mImg img{height:100%}
+	.pageBtn .left .innerD .mImg{left:0}
+	.pageBtn .left .innerD .mImg img:first-child{display:block}
+	.pageBtn .left .innerD .mImg img:last-child{display:none}
+	.pageBtn .left:hover .innerD .mImg{left:-40px}
+	.pageBtn .right .innerD .mImg{right:0}
+	.pageBtn .right .innerD .mImg img:first-child{display:none}
+	.pageBtn .right .innerD .mImg img:last-child{display:block}
+	.pageBtn .right:hover .innerD .mImg{right:-40px}
+	.productDiv .allPd .tit{font-size:25px; line-height:35px; padding-top:95px; width:90%; margin:0 5%; word-break:keep-all}
+	.productDiv .allPd .tit br{display:none}
+	.productDiv .allPd .tit:before{height:85px}
+	.productDiv .allPd .txt{font-size:15px; line-height:22px; width:90%; margin:15px 5% 0; word-break:keep-all}
+	.productDiv .allPd .txt span{display:inline}
+	.productDiv .allPd .btn{width:180px; height:40px; line-height:38px; font-size:15px; margin:30px auto 0}
+	.productDiv .allPd .allPdViewDiv{width:680px; margin:60px auto 0}
+	.productDiv .allPd .allPdViewDiv .list{width:340px}
+	.productDiv .allPd .allPdViewDiv .list img{width:100%}
+	.productDiv .allPd .allPdViewDiv .list .txt{top:10px; font-size:14px; line-height:20px; padding:0;}
+
+}
+
+@media all and (max-width:758px) {
+	.productDiv .pdListD{}
+	.productDiv .pdListD .list{float:none; width:auto; height:340px; padding-top:40px; margin:20px 0 0 0; background:#f8f8f8;}
+	.productDiv .pdListD .list:nth-child(3n){margin-right:0}
+	.productDiv .pdListD .list:nth-child(n+4){margin-top:20px}
+	.productDiv .pdListD .list .tit{font-size:15px; line-height:25px;}
+	.productDiv .pdListD .list .txt{font-size:14px; line-height:20px; padding:0 20px; margin-top:20px;}
+	.productDiv .pdListD .list .img{top:110px; width:195px}
+	.productDiv .pdListD .list .img img{width:100%}
+	.productDiv .pdListD .list:hover .img{width:195px; top:200px}
+	.productDiv .brandList{width:100%; margin:0}
+	.productDiv .brandList .list{width:100%}
+	.productDiv .brandList .list:after{display:none}
+	.productDiv .brandList .list .txtArea{width:calc(100% - 80px); width:-webkit-calc(100% - 80px);}
+	.productDiv .brandView .newsD .typeList{margin:0}
+	.productDiv .brandView .newsD .typeList .list{float:none; width:390px; height:430px; margin:20px auto 0; padding:30px 0 0}
+	.productDiv .brandView .newsD .typeList .list:last-child{margin-right:auto}
+	.productDiv .brandView .newsD .typeList .list .img{width:100%} 
+	.productDiv .brandView .newsD.leftAlign .typeList .list{width:100%; margin-right:0; padding:30px;}
+	.productDiv .brandView .newsD.leftAlign .typeList .list .img img{height:80%;}
+	.productDiv .brandView .newsD.leftAlign.view0206 .typeList .list .img{right:30px;}
+	.productDiv .brandView .proofD{background-size:auto 330px !important}
+	.productDiv .brandView .proofD.view0201{background:url(../images/proofD_view0201_m.jpgg%27/index.html) no-repeat; color:#30780b}
+	.productDiv .brandView .proofD.view0202{background:url(../images/proofD_view0202_m.jpgg%27/index.html) no-repeat; color:#bc542b}
+	.productDiv .brandView .proofD.view0203{background:url(../images/proofD_view0203_m.jpgg%27/index.html) no-repeat; color:#bc542b}
+	.productDiv .brandView .proofD.view0204{background:url(../images/proofD_view0204_m.jpgg%27/index.html) no-repeat; color:#0b5b7c}
+	.productDiv .brandView .proofD.view0205{background:url(../images/proofD_view0205_m.jpgg%27/index.html) no-repeat; color:#962647}
+	.productDiv .brandView .proofD.view0206{background:url(../images/proofD_view0206_m.jpg.htmlg%27/index.html) no-repeat; color:#ba6802}
+	.productDiv .brandView .proofD .proofTxt{font-size:20px; padding-top:140px}
+	.pageBtn{left:0; -webkit-transform:translateX(0); transform:translateX(0)}
+	.pageBtn > div{width:100%}
+	.pageBtn > div .innerD .txtArea .txt{width:calc(100% - 115px); width:-webkit-calc(100% - 115px);}
+	.productDiv .allPd .allPdViewDiv{width:90%; margin:60px 5% 0}
+	.productDiv .allPd .allPdViewDiv .list{width:50%}
+}
+
+@media all and (max-width:450px) {
+	.productDiv .brandList .list .txtArea .txt span{display:block}
+	.productDiv .brandView .kindD .listDiv{margin-top:30px}
+	.productDiv .brandView .kindD .listDiv:first-child{margin-top:0}
+	.productDiv .brandView .kindD .listDiv .list{width:100% !important; margin-top:30px !important}
+	.productDiv .brandView .kindD .listDiv .list:fisrt-child{margin-top:0}
+	.productDiv .brandView .kindD .listDiv .list .thumb{margin:0 20% 25px}
+	.productDiv .brandView .newsD .typeList .list{width:100%; height:360px; margin:20px auto 0; padding:30px 0 0}
+	.productDiv .brandView .proofD{background-size:auto 200px !important}
+	.productDiv .brandView .proofD .proofTxt{font-size:16px; padding-top:75px}
+}

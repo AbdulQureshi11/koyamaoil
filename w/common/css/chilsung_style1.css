@@ -1,0 +1,906 @@
+/* 기업소개 */
+.companyD{width:100%; margin:0 auto; position:relative}
+.companyD .comIntroD{width:100%; margin:45px auto 0; position:relative}
+.companyD .comIntroD .intImg{position:absolute; top:0px; right:0;}
+/*.companyD .comIntroD:before{content:''; display:block; position:absolute; top:-120px; left:1071px; width:832px; height:950px; background:url(../images/comIntroD_bg.jpgg') no-repeat right top; z-index:0}*/
+.companyD .comIntroD .inner .introTxt{font-size:18px; line-height:30px; color:#555; position:relative; z-index:1; width:605px; word-break:keep-all}
+.companyD .comIntroD .inforDiv{padding-top:150px}
+.companyD .comIntroD .inforDiv .lineTit{font-family:'NotoSans-Black'; font-size:40px; color:#000; position:relative}
+.companyD .comIntroD .inforDiv .lineTit:before{content:''; display:block; position:absolute; left:-140px; top:0; width:100px; height:5px; background:#000}
+.companyD .comIntroD .inforDiv .lineTit.white{color:#fff}
+.companyD .comIntroD .inforDiv .lineTit.white:before{background:#fff}
+.companyD .comIntroD .inforDiv .lineTxt1{font-size:30px; font-family:'NotoSans-Thin'; color:#737373; margin-top:25px}
+.companyD .comIntroD .inforDiv .lineTxt2{font-size:20px; line-height:32px; color:#555; margin-top:25px}
+.companyD .comIntroD .inforDiv .lineTxt2 p{margin-bottom:14px;}
+.companyD .comIntroD .inforDiv .lineTxt2 p:last-child{margin-bottom:0;}
+.companyD .comIntroD .inforDiv .listDiv:after{content:''; display:block; clear:both}
+.companyD .comIntroD .inforDiv.one{margin-top:180px; background:url('../images/inforDiv_two_bg.jpgg/index.html') no-repeat center bottom; background-size:cover}
+.companyD .comIntroD .inforDiv.one .listDiv{margin:45px auto 0}
+.companyD .comIntroD .inforDiv.one .listDiv .list{float:left; width:240px; margin-right:40px; position:relative; top:60px; opacity:0}
+.companyD .comIntroD .inforDiv.one .listDiv .list:last-child{margin-right:0}
+/* .companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(2n+1){clear:both;} */
+/* .companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(n+3) .tit{margin-top:65px;} */
+.companyD .comIntroD .inforDiv.one .listDiv .list .thumb{overflow:hidden}
+.companyD .comIntroD .inforDiv.one .listDiv .list .thumb img{width:100%}
+.companyD .comIntroD .inforDiv.one .listDiv .list .tit{display:table; width:210px; height:210px; font-family:'NotoSans-Light'; font-size:30px; line-height:30px; color:#222; text-align:center; border-radius:50%;}
+.companyD .comIntroD .inforDiv.one .listDiv .list .tit span{display:table-cell; font-family:'NotoSans-Bold'; color:#fff; font-size:22px; line-height:32px; vertical-align:middle;}
+.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(1) .tit{background:#23aa69;}
+.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(2) .tit{background:#328fbd;}
+.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(3) .tit{background:#9a9685;}
+.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(4) .tit{background:#595750;}
+.companyD .comIntroD .inforDiv.one .listDiv .list ul{margin-top:20px; padding-right:25px}
+.companyD .comIntroD .inforDiv.one .listDiv .list ul li{font-size:16px; line-height:24px; text-indent:-10px; padding-left:10px; word-break:keep-all; margin-top:5px; color:#000;}
+.companyD .comIntroD .inforDiv.one .txtArea{position:relative; margin:45px auto 0; padding:40px 0 150px; width:100%; /* height:335px; */ border-top:1px solid rgba(0, 0, 0, 0.5)}
+.companyD .comIntroD .inforDiv.one .txtArea:after{content:''; display:block; position:absolute; width:100%; border-top:1px solid rgba(0, 0, 0, 0.5); top:0; left:1184px}
+.companyD .comIntroD .inforDiv.one .txtArea .tit{font-size:20px; line-height:30px; color:#333; position:relative; left:200px; opacity:0}
+.companyD .comIntroD .inforDiv.one .txtArea .txt{font-size:24px; line-height:40px; color:#000; font-family:'NotoSans-Black'; position:relative; left:200px; opacity:0}
+
+
+/* .companyD .comIntroD .inforDiv.two{padding-top:280px; background:url(../images/inforDiv_two_bg.jpgg/index.html') no-repeat center bottom; background-size:cover}
+.companyD .comIntroD .inforDiv.two .listDiv{margin:50px auto 0}
+.companyD .comIntroD .inforDiv.two .listDiv .list{float:left; width:240px; margin-right:40px; position:relative; top:60px; opacity:0}
+.companyD .comIntroD .inforDiv.two .listDiv .list:last-child{margin-right:0}
+.companyD .comIntroD .inforDiv.two .listDiv .list .circle{width:210px; height:210px; border-radius:100%; font-family:'NotoSans-Bold'; font-size:20px; line-height:30px; color:#fff; text-align:center; padding:75px 0}
+.companyD .comIntroD .inforDiv.two .listDiv .list:nth-child(1) .circle{background:#23aa69}
+.companyD .comIntroD .inforDiv.two .listDiv .list:nth-child(2) .circle{background:#328fbd}
+.companyD .comIntroD .inforDiv.two .listDiv .list:nth-child(3) .circle{background:#9a9685}
+.companyD .comIntroD .inforDiv.two .listDiv .list ul{margin-top:15px}
+.companyD .comIntroD .inforDiv.two .listDiv .list ul li{font-size:16px; line-height:24px; text-indent:-10px; padding-left:10px; word-break:keep-all; margin-top:5px; color:#000} */
+
+.companyD .comIntroD .inforDiv.thr{padding-top:170px; height:932px; background:url('../images/inforDiv_thr_bg.jpgg/index.html') no-repeat; background-position:center bottom; background-size:cover;}
+.companyD .comIntroD .inforDiv.thr .swiper-container{width:1184px; margin:40px auto 0; padding-bottom:150px}
+.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide{text-align:center; word-break:keep-all; color:#fff; padding:0 210px}
+.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .icon{text-align:center}
+.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .tit{font-size:50px; margin-top:30px}
+.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .txt{font-size:18px; line-height:30px; margin-top:35px}
+.companyD .comIntroD .inforDiv.thr.swiper-pagination-bullets{bottom:30px}
+.companyD .comIntroD .inforDiv.thr .swiper-pagination-bullets .swiper-pagination-bullet{width:15px; height:15px; opacity:1; border:2px solid #fff; background:none; box-shadow:0 2px 4px 4px rgba(0, 0, 0, 0.1); margin:0 3px}
+.companyD .comIntroD .inforDiv.thr .swiper-pagination-bullets .swiper-pagination-bullet-active{background:#fff}
+.companyD .comIntroD .inforDiv.thr .swiper-button-prev, .companyD .comIntroD .inforDiv.thr .swiper-button-next{width:40px; height:79px; margin-top:-20px; top:180px}
+.companyD .comIntroD .inforDiv.thr .swiper-button-prev{left:40px; background:url('../images/white_rollBtn_prev.pngg/index.html') no-repeat; background-size:cover}
+.companyD .comIntroD .inforDiv.thr .swiper-button-next{right:40px; background:url('../images/white_rollBtn_next.pngg/index.html') no-repeat; background-size:cover}
+.companyD .comIntroD .inforDiv.fou{}
+.companyD .comIntroD .inforDiv.fou .lineDiv{width:1184px; margin:110px auto 0}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line{margin-top:130px; position:relative}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:after{content:''; display:block; clear:both}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:first-child{margin-top:0}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .img{width:50%; position:relative; top:80px; opacity:0}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .img img{width:100%}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea{width:50%; padding-top:30px; position:relative; top:80px; opacity:0}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea .tit{font-size:40px; color:#000}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea .txt{font-size:18px; line-height:30px; color:#555; margin-top:25px}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul{margin-top:45px}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul li{padding-left:20px; border-left:2px solid #e5e5e5; font-family:'NotoSans-Bold'; font-size:16px; color:#333; padding-bottom:15px}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul li:last-child{padding-bottom:0}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul li span{font-family:'NotoSans-Light'; font-size:777}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n-1) .txtArea{float:left; padding-right:80px}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n-1) .img{float:right}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n) .txtArea{float:right; padding-left:80px}
+.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n) .img{float:left}
+.companyD .ceoImg{position:absolute; top:-105px; left:0; z-index:1; width:832px}
+.companyD .ceoImg img{width:100%}
+.companyD .ceoD{margin:210px auto 0; width:1184px; position:relative}
+.companyD .ceoD .greeting{position:relative; padding:95px 0 135px 580px}
+.companyD .ceoD.one .greeting:before{content:''; display:block; position:absolute; left:335px; top:0; width:200%; height:100%; background:url('../images/ceoD_bg1.jpgg/index.html') no-repeat left top; background-size:contain; z-index:0}
+.companyD .ceoD.two .greeting:before{content:''; display:block; position:absolute; left:335px; top:0; width:200%; height:100%; background:url('../images/ceoD_bg2.jpgg/index.html') no-repeat left top; background-size:contain; z-index:0;}
+.companyD .ceoD .greeting .tit{font-size:40px; line-height:50px; color:#000; text-indent:-25px; position:relative; z-index:1}
+.companyD .ceoD .greeting .txt{font-size:18px; line-height:30px; color:#555; margin-top:40px; position:relative; z-index:1}
+.companyD .ceoD .info{position:absolute; top:525px; left:0; font-size:20px; color:#000}
+.companyD .ceoD .info span{font-family:'NotoSans-Bold'; font-size:30px; margin-top:20px; display:block}
+.companyD.history{margin-top:-120px; width:100%; padding-top:200px}
+.companyD.history.scroll{}
+.companyD.history.scroll .scrollD{width:calc(100% + 20px); width:-webkit-calc(100% + 20px); overflow-y:auto; }
+.companyD .fixArea{position:absolute; top:0; width:100%; height:960px;}
+.companyD .fixArea p{position:absolute; width:100%; height:100%; top:0; left:0; display:none}
+.companyD .fixArea p:first-child{display:block}
+.companyD .fixArea p:nth-child(1){background:url('../images/history_fixArea_bg1.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .fixArea p:nth-child(2){background:url('../images/history_fixArea_bg2.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .fixArea p:nth-child(3){background:url('../images/history_fixArea_bg1.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .fixArea p:nth-child(4){background:url('../images/history_fixArea_bg2.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .fixArea p:nth-child(5){background:url('../images/history_fixArea_bg1.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .fixArea p:nth-child(6){background:url('../images/history_fixArea_bg2.jpgg/index.html') no-repeat center top; background-size:cover}
+.companyD .tabD{position:absolute; z-index:3; top:70px; width:100%; padding:0 calc(50% - 100px); padding:0 -webkit-calc(50% - 100px);}
+.companyD .tabD:after{content:''; display:block; position:absolute; width:100%; height:1px; background:#cecece; top:50%; left:0}
+.companyD .tabD a{font-family:'NotoSans-Bold'; font-size:50px; color:rgba(2, 2, 2, 0.2); position:relative; z-index:1; width:200px !important; height:50px; display:inline-block; letter-spacing:-1px; text-align:center; position:relative}
+.companyD .tabD a span{position:absolute; left:50%; -webkit-transform:translateX(-50%); transform:translateX(-50%); top:0; white-space:nowrap}
+.companyD .tabD .swiper-slide-active{color:#222}
+.companyD .tabD .swiper-pagination{bottom:auto; top:0;}
+.companyD .tabD .swiper-pagination span{position:absolute; top:0; height:50px; width:200px; border-radius:0; margin:0; z-index:2; opacity:0; cursor:pointer}
+
+.companyD .historyD{position:relative; width:100%}
+.companyD .historyD .fixImg{position:absolute; top:0; left:0; z-index:1; width:832px}
+.companyD .historyD .fixImg img{width:100%}
+.companyD .historyD .historyList{padding:130px 0 0 0; position:relative;}
+.companyD .historyD .historyList .inner{padding-left:592px}
+.companyD .historyD .historyList:first-child{margin-top:0}
+.companyD .historyD .historyList:last-child .list:last-child{margin-bottom:0}
+.companyD .historyD .historyList .bg{position:relative; z-index:-1;}
+.companyD .historyD .historyList .bg img {position:absolute; opacity:0;}
+.companyD .historyD .historyList.t1 .bg img:nth-of-type(1) {top:550px; right:0;}
+.companyD .historyD .historyList.t1 .bg img:nth-of-type(3) {top:630px; right:48%; -webkit-transform:translateX(-50%); transform:translateX(-50%);}
+.companyD .historyD .historyList.t1 .bg img:nth-of-type(2) {top:805px; right:0; z-index:1}
+.companyD .historyD .historyList.t1 .bg img:nth-of-type(4) {top:890px; right:0;}
+.companyD .historyD .historyList.t2 .bg img:nth-of-type(1) {top:810px; right:0;}
+.companyD .historyD .historyList.t2 .bg img:nth-of-type(2) {top:1070px; right:0;}
+.companyD .historyD .historyList.t3{padding:300px 0 270px 0;}
+.companyD .historyD .historyList.t3 .bg img:nth-of-type(1) {top:758px; right:0;}
+.companyD .historyD .historyList.t3 .bg img:nth-of-type(2) {top:953px; right:40px;}
+.companyD .historyD .historyList.t4{padding:130px 0 345px 0;}
+.companyD .historyD .historyList.t4 .bg img:nth-of-type(1) {top:-60px; right:0;}
+.companyD .historyD .historyList.t4 .bg img:nth-of-type(2) {top:802px; right:30%; -webkit-transform:translateX(-50%); transform:translateX(-50%)}
+.companyD .historyD .historyList.t6 .bg img:nth-of-type(1) {top:510px; right:0;}
+.companyD .historyD .historyList.t6 .bg img:nth-of-type(2) {top:620px; right:0}
+.companyD .historyD .historyList .list{margin-bottom:100px}
+.companyD .historyD .historyList .list dl{overflow:hidden; margin-top:35px}
+.companyD .historyD .historyList .list dl dt{float:left; width:80px; font-size:20px; font-family:'NotoSans-Bold'; line-height:28px; color:#333}
+.companyD .historyD .historyList .list dl dd{float:left; width:calc(100% - 80px); width:-webkit-calc(100% - 80px); font-size:18px; line-height:28px; color:#555}
+.companyD .historyD .historyList .list .year{font-family:'Montserrat-SemiBold'; font-size:46px; line-height:32px; color:#333}
+
+.introDiv.company1{padding:150px 0 120px 0; background:url('../images/company1_introDiv_bg.jpgg/index.html') no-repeat; background-position:50% 0}
+.introDiv.company1 .introD .txtArea .txt{line-height:26px; margin-top:20px;}
+.introDiv.company1 .introD .listWrap .mTit{font-size:22px; font-family:'NotoSans-Black'; color:#333; margin:60px 0 30px; position:relative}
+/*.introDiv.company1 .introD .listWrap .mTit:before{content:''; display:block; position:absolute; top:50%; left:100px; width:calc(100% - 100px); height:1px; background:rgba(255,255,255,0.5)}*/
+.introDiv.company1 .introD .listWrap .mTit:after{content:''; display:block; position:absolute; top:50%; left:1184px; width:100%; height:1px; background:rgba(255,255,255,0.5)}
+.introDiv.company1 .introD .listDiv:after{content:""; display:block; clear:both;}
+.introDiv.company1 .introD .listDiv:before{display:none;}
+.introDiv.company1 .introD .list:nth-child(n+3){margin-top:0}
+.introDiv.company1 .introD .list:nth-child(2n+1){clear:none;}
+.introDiv.company1 .introD .listDiv .list{float:left; width:374px; height:320px; margin-right:30px; padding:80px 60px; box-sizing:border-box; background:rgba(255,255,255,0.8); text-align:center;}
+.introDiv.company1 .introD .listDiv .list:last-child{margin-right:0}
+.introDiv.company1 .introD .listDiv .list .tit{font-size:20px; font-family:'NotoSans-Bold'; color:#000;}
+.introDiv.company1 .introD .listDiv .list .txt{line-height:24px; color:#333; margin-top:35px;}
+.introDiv.company2{height:700px; margin:70px auto 0; background:url('../images/company2_introDiv_bg.jpgg/index.html') no-repeat; background-position:50% 0}
+.introDiv.company2 .tit{font-size:60px; line-height:70px; color:#000; letter-spacing:-4px;}
+.introDiv.company2 .txt{font-size:18px; line-height:30px; color:#333; margin-top:35px;}
+.introDiv.company3{height:700px; margin:70px auto 0; background:url("../images/company3_introDiv_bg.jpgg/index.html") no-repeat; background-position:50% 0}
+.introDiv.company3 .tit{font-size:60px; line-height:70px; color:#fff; letter-spacing:-4px;}
+.introDiv.company3 .txt{font-size:18px; line-height:30px; color:#fff; margin-top:35px;}
+.visionD .introDiv.vision {height:570px; background:url("../images/vision_introDiv_bg.jpgg/index.html") no-repeat; background-position:50% 0;}
+.visionD .introDiv.vision .txtArea .tit{font-size:40px; line-height:56px; letter-spacing:-4px; color:rgba(0, 0, 0 ,0.9)}
+.visionD .introDiv.vision .txtArea .tit span{font-family:'NotoSans-Bold'}
+.visionD .listDiv{width:1184px; margin:-230px auto 0; position:relative}
+.visionD .listDiv:after{content:""; display:block; clear:both;}
+.visionD .listDiv .list{width:394px; margin-right:0; padding-left:0; position:relative; top:150px; opacity:0; float:left}
+.visionD .listDiv .list:nth-child(2){margin-top:100px}
+.visionD .listDiv .list:nth-child(3){margin-top:50px}
+.visionD .listDiv .list .tit{font-size:40px; padding-left:40px;position:relative; margin-top:60px; color:#000}
+.visionD .listDiv .list .txt1{font-size:18px; line-height:26px; font-family:'NotoSans-Medium'; color:#333; ; padding-left:40px; margin-top:15px; word-break:keep-all}
+.visionD .listDiv .list .txt2{font-size:16px; line-height:24px; color:#555; padding-left:40px; margin-top:35px; word-break:keep-all}
+.visionD .listDiv .list .img{width:394px; height:410px; overflow:hidden; box-shadow:0px 15px 35px rgba(0,0,0,0.2)}
+.visionD .listDiv .list .img img{transition:all 1s ease;}
+.visionD .listDiv .list:hover .img img{-webkit-transform:scale(1.1); transform:scale(1.1);}
+
+.localDiv{margin-top:150px;}
+.localDiv .txtArea{width:1184px; margin:0 auto;}
+.localDiv .txtArea .midTit{margin:100px 0 30px}
+.localDiv .txtArea:nth-of-type(1) .midTit{margin-top:0}
+.localDiv .txtArea .txt{line-height:26px;}
+.localDiv .txtArea .telTxt p{display:inline-block; margin-left:10px;}
+.localDiv .txtArea .telTxt p:first-child{margin-left:0;}
+.localDiv .txtArea .telTxt span{font-family:'NotoSans-Black'; }
+.localDiv .mapArea{width:1184px; margin:50px auto 0; overflow:hidden}
+.localDiv .mapArea > div{z-index:10;}
+.localDiv .mapArea img{max-width:100%;}
+
+.bizAcoWrap{width:1184px; margin:100px auto 0;}
+.bizAcoWrap .inner{width:100%;}
+.bizAcoWrap .txt{line-height:26px; margin-top:30px;}
+.bizAcoWrap .bizAco{margin-top:40px; border-bottom:1px solid #ededed}
+.bizAco .acoBtn{position:relative; display:block; padding:30px 80px 30px 0; border-top:1px solid #ededed;}
+.bizAco .acoBtn:after{content:""; display:block; clear:both;}
+.bizAco .acoBtn .thumb{float:left; width:240px; height:160px; overflow:hidden;}
+.bizAco .acoBtn .thumb img{width:100%; height:auto;}
+.bizAco .acoBtn .txtArea{float:left; width:823px; padding-left:40px;}
+.bizAco .acoBtn .txtArea .tit{font-size:25px; color:#222; margin-top:20px;}
+.bizAco .acoBtn .txtArea ul{margin-top:20px;}
+.bizAco .acoBtn .txtArea ul li{margin-top:15px;}
+.bizAco .acoBtn .txtArea ul li:first-child{margin-top:0}
+.bizAco .acoBtn .txtArea ul li span{font-family:'NotoSans-Black'; margin-left:10px;}
+.bizAco .acoBtn .txtArea ul li span:first-child{margin-left:0;}
+.bizAco .acoBtn .txtArea ul li p{display:inline-block;}
+.bizAco .acoBtn .arrowIcon{position:absolute; top:50%; right:30px; -webkit-transform:translateY(-50%); -moz-transform:translateY(-50%); -o-transform:translateY(-50%); -ms-transform:translateY(-50%); transform:translateY(-50%);}
+.bizAco .acoBtn:hover .txtArea .tit, .bizAco .acoBtn:focus .txtArea .tit, .bizAco .acoBtn.on .txtArea .tit{font-family:'NotoSans-Bold';}
+.bizAco .acoCon{display:none; border-top:1px solid #ededed; background:#f6f6f6; padding:40px;} 
+.bizAco .acoCon .tit{font-size:20px; font-family:'NotoSans-Bold'; color:#333; margin:60px 0 12px;}
+.bizAco .acoCon .tit:first-child{margin-top:0}
+.bizAco .acoCon .txt1{line-height:26px;}
+.bizAco .acoCon .txt2{font-family:'NotoSans-Black'; margin-top:23px; line-height:26px;}
+.bizAco .acoCon .mapArea{border:1px solid #ddd; overflow:hidden}
+.bizAco .acoCon .mapArea > div{z-index:10;}
+.bizWrap{margin-top:100px;}
+.bizWrap .globalDiv .grayBox{background:#efefef; margin-top:40px; padding:80px 0 50px;}
+.bizWrap .globalDiv .tab{text-align:center; margin-bottom:15px;}
+.bizWrap .globalDiv .tab a{display:inline-block; padding:20px 30px; border:1px solid #ddd; background:#fff; font-size:18px; color:#333;}
+.bizWrap .globalDiv .tab a.on{background:#d80c18; border-color:#d80c18; color:#fff;}
+.bizWrap .globalDiv .imgCon{position:relative; background:url("../images/globalDiv_map_bg.pngg/index.html") no-repeat center;}
+.bizWrap .globalDiv .imgCon .img{position:absolute; top:0; left:0; width:100%}
+.bizWrap .globalDiv .imgCon img{max-width:100%;}
+.bizWrap .inputTableW{margin-top:100px;}
+.bizWrap .inputForm .borderBox{border:1px solid #e2e2e2; border-left:0;}
+.bizWrap .inputForm .list{display:flex; padding:0; border-color:#e2e2e2; table-layout:fixed;}
+.bizWrap .inputForm .list:last-child{border-bottom:0}
+.bizWrap .inputForm .list > div{display:flex; width:50%; overflow:hidden;}
+.bizWrap .inputForm .list .tit{display:block; width:195px; padding:20px 30px; margin-bottom:0; background:#f7f7f7; border-right:1px solid #e2e2e2; border-left:1px solid #e2e2e2;}
+.bizWrap .inputForm .list .info{display:block; width:calc(100% - 195px); padding:20px 30px;}
+
+.awardDiv {margin-top:147px;} /* 수상 및 인증 */
+.awardDiv:first-child {margin-top:0;}
+.awardDiv .listDiv {margin-top:40px;}
+.awardDiv .listDiv:after {content:""; display:block; clear:both;}
+.awardDiv .listDiv .list {float:left; width:560px; margin-right:64px; margin-top:0}
+.awardDiv .listDiv .list:first-child {margin-top:0}
+.awardDiv .listDiv .list:nth-child(2n) {margin-right:0; }
+.awardDiv .listDiv .list:nth-child(2n+1){clear:both}
+.awardDiv .listDiv .list:nth-child(n+3) {margin-top:120px;}
+.awardDiv .listDiv .list .imgArea img {text-align:center; max-width:100%;}
+.awardDiv .listDiv .list .txtArea {padding:30px 0 0;}
+.awardDiv .listDiv .list .txtArea .tit {font-size:30px; line-height:40px; color:#222;}
+.awardDiv .listDiv .list .txtArea .date {font-size:15px; color:#666; font-family:'NotoSans-Bold'; margin-top:15px;}
+.awardDiv.agentAward{}
+.awardDiv.agentAward .midTit{margin-bottom:40px;}
+.awardDiv.agentAward .midSubTit{position:relative; margin-bottom:20px; padding-left:20px; font-family:'NotoSans-Black'; color:#333; font-size:20px;}
+.awardDiv.agentAward .midSubTit:after{content:''; display:block; position:absolute; left:0; top:2px; width:5px; height:15px; background:#333;}
+.awardDiv.agentAward .listDiv{margin:0 0 120px 0;}
+.awardDiv.agentAward .listDiv:last-child{margin-bottom:0;}
+.awardDiv.agentAward .listDiv .list{width:100%; margin-top:120px;}
+.awardDiv.agentAward .listDiv .list:first-child{margin-top:0;}
+.awardDiv.agentAward .listDiv .list .imgArea{float:left; width:47%;}
+.awardDiv.agentAward .listDiv .list .txtArea{position:relative; float:right; width:53%; padding:0 0 0 50px;}
+.awardDiv.agentAward .listDiv .list .txtArea .tit{margin-bottom:6px; line-height:34px;}
+.awardDiv.agentAward .listDiv .list .txtArea .tit span{display:block; font-size:24px;}
+.awardDiv.agentAward .listDiv .list .txtArea .txt1{font-size:16px; line-height:30px;}
+.awardDiv.agentAward .listDiv .list .txtArea .agent{position:absolute; bottom:0; left:50px;}
+.awardDiv.agentAward .listDiv .list .txtArea .agent .txt2{margin-bottom:20px; font-family:'NotoSans-Bold'; color:#666; font-size:15px;}
+
+.directionsDiv {margin-top:70px;} /* 오시는 길 */
+.directionsDiv .addressT {line-height:26px; margin-top:30px;}
+.directionsDiv .addressT span {font-family:'NotoSans-Black'; margin-left:10px;}
+.directionsDiv .addressT span:nth-of-type(1) {margin-left:0}
+.directionsDiv .mapArea {width:1184px; margin:40px auto 100px; text-align:center; overflow:hidden}
+.directionsDiv .mapArea > div{z-index:10;}
+.directionsDiv .mapArea img{width:100%; height:auto;}
+.directionsDiv .wayDiv .wayList {margin-top:50px;}
+.directionsDiv .wayDiv .wayList:after {content:""; display:block; clear:both;}
+.directionsDiv .wayDiv .wayList .tit {float:left; width:208px; font-size:20px; font-family:'NotoSans-Black'; color:#333;}
+.directionsDiv .wayDiv .wayList .tit:before {content:""; display:inline-block; width:5px; height:15px; background:#333; margin-right:15px;}
+.directionsDiv .wayDiv .wayList .rightDiv {float:left; font-size:16px;}
+.directionsDiv .wayDiv .wayList .rightDiv dl {margin-top:40px;}
+.directionsDiv .wayDiv .wayList .rightDiv dl:first-child {margin-top:0}
+.directionsDiv .wayDiv .wayList .rightDiv dl dt {font-family:'NotoSans-Bold'; margin-bottom:10px;}
+.directionsDiv .wayDiv .wayList .rightDiv dl dd {line-height:30px;}
+
+/* 인재채용 */
+.seniorD{width:1184px; margin:0 auto; position:relative}
+.seniorD .listDiv{}
+.seniorD .listDiv:after{content:''; display:block; clear:both}
+.seniorD .listDiv .list{width:582px; height:380px; display:block; float:left; padding:60px; background:#f6f6f6; position:relative; transition:background 0.3s ease; overflow:hidden;}
+.seniorD .listDiv .list:nth-child(2n-1){margin-right:20px}
+.seniorD .listDiv .list:nth-child(n+3){margin-top:40px}
+.seniorD .listDiv .list .team{font-family:'NotoSans-Bold'; font-size:15px; color:#666; transition:color 0.3s ease}
+.seniorD .listDiv .list .tit{font-family:'NotoSans-Thin'; font-size:42px; line-height:50px; color:#333; margin-top:50px; padding-right:145px; transition:color 0.3s ease; word-break:keep-all}
+.seniorD .listDiv .list .info{font-size:18px; color:#666; margin-top:20px; transition:color 0.3s ease}
+.seniorD .listDiv .list .info span{margin-left:5px; font-family:'NotoSans-Bold'}
+.seniorD .listDiv .list .img{position:absolute; right:0; bottom:0; }
+.seniorD .listDiv .list .img img{width:auto; height:100%;}
+.seniorD .listDiv .list:hover{background:#d80c18}
+.seniorD .listDiv .list:hover .team{color:#fff}
+.seniorD .listDiv .list:hover .tit{color:#fff}
+.seniorD .listDiv .list:hover .info{color:#fff}
+.seniorD .viewDiv{}
+.seniorD .viewDiv .thumb{width:100%; height:380px; padding:60px; background:#eaeaea; position:relative}
+.seniorD .viewDiv .thumb .team{font-family:'NotoSans-Bold'; font-size:15px; color:#666}
+.seniorD .viewDiv .thumb .tit{font-family:'NotoSans-Thin'; font-size:50px; line-height:60px; color:#333; margin-top:45px; padding-right:330px; word-break:keep-all;}
+.seniorD .viewDiv .thumb .info{font-size:18px; color:#666; margin-top:22px}
+.seniorD .viewDiv .thumb .info span{font-family:'NotoSans-Bold'}
+.seniorD .viewDiv .thumb .img{position:absolute; right:0; bottom:0}
+.seniorD .viewDiv .content{margin:100px auto 0; border-bottom:1px solid #eee}
+.seniorD .viewDiv .content .qna{margin-bottom:100px; overflow:hidden}
+.seniorD .viewDiv .content .qna .question{float:left; width:250px; margin-right:24px; padding-top:35px; position:relative}
+.seniorD .viewDiv .content .qna .question .icon{position:absolute; top:0; left:0}
+.seniorD .viewDiv .content .qna .question .icon:after{content:''; display:block; position:absolute; left:50px; top:50%; -webkit-transform:translateY(-50%); transform:translateY(-50%); width:200px; height:1px; background:#000}
+.seniorD .viewDiv .content .qna .question .txt{font-family:'NotoSans-Bold'; font-size:26px; line-height:36px; color:#333}
+.seniorD .viewDiv .content .qna .answer{float:left; width:910px; padding-top:35px; position:relative}
+.seniorD .viewDiv .content .qna .answer .icon{position:absolute; top:0; left:0}
+.seniorD .viewDiv .content .qna .answer .txt{font-size:16px; line-height:26px; color:#555}
+.seniorD .viewDiv .content .imgArea{margin-bottom:100px}
+.seniorD .viewDiv .content .imgArea img{width:100%}
+.seniorD .viewDiv .content .imgArea.two{overflow:hidden}
+.seniorD .viewDiv .content .imgArea.two > div{float:left; width:50%}
+.introDiv.type2.hireIntro{height:685px; background:url('../images/recruitDiv_introDiv_type2_bg.jpgg/index.html') no-repeat; background-position:50% 0;}
+.recruitTit{font-size:68px; line-height:68px; color:#000; font-family:'Montserrat-ExtraLight'; text-align:center; padding-bottom:180px; position:relative; width:1184px; margin:0 auto}
+.recruitTit:after{content:''; display:block; position:absolute; bottom:0; left:50%; width:1px; height:150px; background:#000}
+.recruitTit span{font-family:'Montserrat-Regular'}
+.recruitTxt{font-family:'NotoSans-Bold'; font-size:34px; color:#555; text-align:center; width:1184px; margin:40px auto 0}
+.recruitDiv .conceptD{width:1184px; margin:40px auto 0; background:url('../images/conceptD_bg.pngg/index.html') no-repeat center top; padding-top:120px; text-align:center}
+.recruitDiv .conceptD .listDiv{display:inline-block; margin:0 auto; overflow:hidden; text-align:center}
+.recruitDiv .conceptD .listDiv .listD{width:330px; float:left;}
+.recruitDiv .conceptD .listDiv .listD:nth-child(2){margin:0 60px}
+.recruitDiv .conceptD .listDiv .listD .list{width:330px; height:330px; font-size:28px; line-height:38px; padding-top:75px; color:#fff}
+.recruitDiv .conceptD .listDiv .listD .list span{font-family:'NotoSans-Bold'; font-size:34px}
+.recruitDiv .conceptD .listDiv .listD .list.eng{font-family:'Montserrat-Light'}
+.recruitDiv .conceptD .listDiv .listD .list.eng span{font-family:'Montserrat-Medium'}
+.recruitDiv .conceptD .listDiv .listD:nth-child(1) .list{background:url('../images/conceptD_thumb1.pngg/index.html') no-repeat center top; background-size:cover}
+.recruitDiv .conceptD .listDiv .listD:nth-child(2) .list{background:url('../images/conceptD_thumb2.pngg/index.html') no-repeat center top; background-size:cover}
+.recruitDiv .conceptD .listDiv .listD:nth-child(3) .list{background:url('../images/conceptD_thumb3.pngg/index.html') no-repeat center top; background-size:cover}
+.recruitDiv .conceptD .listDiv .listD .txt{font-family:'Montserrat-Medium', 'NotoSans-Medium'; font-size:24px; line-height:44px; color:#555; margin-top:40px; padding-top:55px; position:relative}
+.recruitDiv .conceptD .listDiv .listD .txt:before{content:''; display:block; position:absolute; top:0; left:50%; width:1px; height:40px; background:#000}
+.recruitDiv .systemD{}
+.recruitDiv .systemD .midTit{margin-bottom:20px;}
+.recruitDiv .systemD .txt1{font-size:18px; color:#666; line-height:24px}
+.recruitDiv .systemD .chapD{margin-top:40px}
+.recruitDiv .systemD .chapD .chapTit{font-family:'NotoSans-Black'; font-size:20px; color:#333; padding-left:20px; position:relative; margin:0 0 20px}
+.recruitDiv .systemD .chapD .chapTit:before{content:''; display:block; position:absolute; width:5px; height:15px; top:2px; left:0; background:#333}
+.recruitDiv .systemD .chapD .chapTit:first-child{margin-top:0}
+.recruitDiv .systemD .chapD .section1{width:1184px; margin:0 auto}
+.recruitDiv .systemD .chapD .section1  .listDiv{overflow:hidden}
+.recruitDiv .systemD .chapD .section1  .listDiv .list{float:left; width:50%; height:390px; text-align:center; position:relative}
+.recruitDiv .systemD .chapD .section1  .listDiv .list:nth-child(1){background:url('../images/chapD_section1_list1.jpgg/index.html') no-repeat center center; background-size:cover}
+.recruitDiv .systemD .chapD .section1  .listDiv .list:nth-child(2){background:url('../images/chapD_section1_list2.jpgg/index.html') no-repeat center center; background-size:cover}
+.recruitDiv .systemD .chapD .section1  .listDiv .list .txtArea{position:absolute; top:50%; left:50%; -webkit-transform:translate(-50%, -50%); transform:translate(-50%, -50%); width:185px; height:185px; background:url('../images/chapD_section1_bg.pngg/index.html') no-repeat center center; background-size:cover; display:table}
+.recruitDiv .systemD .chapD .section1  .listDiv .list .txtArea > div{display:table-cell; vertical-align:middle}
+.recruitDiv .systemD .chapD .section1  .listDiv .list .txtArea .tit{font-family:'NotoSans-Bold'; font-size:20px; color:#000}
+.recruitDiv .systemD .chapD .section1  .listDiv .list .txtArea .txt{font-size:16px; color:#555; margin-top:20px}
+.recruitDiv .systemD .chapD .section2{width:1184px; margin:60px auto 0}
+.recruitDiv .systemD .chapD .section2 .img{text-align:center}
+.recruitDiv .systemD .chapD .section2 .img .mobile{display:none}
+.recruitDiv .systemD .chapD .section2 .img img{max-width:100%}
+.recruitDiv .systemD .chapD .section3{width:100%; margin:60px auto 0}
+.recruitDiv .systemD .chapD .section3 .stepDiv{margin:0 auto; overflow:hidden}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner{background:url('../images/step_arrow_bg.pngg/index.html') no-repeat right 62px}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner:before{content:''; display:block; position:absolute; top:62px; width:100%; right:1184px; height:24px; background:url('../images/step_arrow_bg2.pngg/index.html') repeat-x left top}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step{float:left; width:145px; margin:0 50px; text-align:center;}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(1){width:145px; margin-left:0}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:last-child{margin-right:0}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle{width:145px; height:145px; border:1px solid #e1e0de; border-radius:100%; margin:0 auto; background:#fff; display:table}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle span{display:table-cell; vertical-align:middle; text-align:center; font-size:30px; line-height:24px; font-family:'Montserrat-Regular'}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle span b{display:inline-block; width:9px; height:22px; background:url('../images/chapD_step_circle_arrow.pngg/index.html') no-repeat center center}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .gTxt{margin-top:30px; font-family:'Montserrat-Medium'; font-size:16px; color:#d80c18}
+.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .tit{margin-top:12px; font-family:'Montserrat-SemiBold'; font-size:20px; color:#333; line-height:24px;}
+.recruitDiv .eduSystemD{margin-top:150px}
+.recruitDiv .eduSystemD .midTit{margin-bottom:20px;}
+.recruitDiv .eduSystemD .txt1{font-size:18px; color:#666; line-height:24px}
+.recruitDiv .eduSystemD .listDiv{margin-top:30px}
+.recruitDiv .eduSystemD .listDiv .list{margin-top:15px; width:1184px; height:350px; padding:60px; color:#fff}
+.recruitDiv .eduSystemD .listDiv .list:nth-child(1){background:url('../images/eduSystemD_list1.jpgg/index.html') no-repeat center center; background-size:cover; margin-top:0}
+.recruitDiv .eduSystemD .listDiv .list:nth-child(2){background:url('../images/eduSystemD_list2.jpgg/index.html') no-repeat center center; background-size:cover}
+.recruitDiv .eduSystemD .listDiv .list:nth-child(3){background:url('../images/eduSystemD_list3.jpg') no-repeat center center; background-size:cover}
+.recruitDiv .eduSystemD .listDiv .list .ovF .leftA{width:235px; float:left; margin-right:150px}
+.recruitDiv .eduSystemD .listDiv .list .ovF .leftA .tit{font-family:'NotoSans-Thin'; font-size:50px}
+.recruitDiv .eduSystemD .listDiv .list .ovF .leftA .txt{font-size:18px; line-height:26px; margin-top:25px; word-break:keep-all}
+.recruitDiv .eduSystemD .listDiv .list .ovF .rightA{width:480px; float:left; overflow:hidden; margin-top:75px}
+.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li{float:left; width:190px; margin-right:100px; font-size:16px}
+.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li:nth-child(2n){margin-right:0}
+.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li:nth-child(n+3){margin-top:30px}
+
+.recruitDiv{position:relative; width:100%; /*margin-top:74px;*/}
+.recruitDiv.hasMt{margin-top:74px;}
+.recruitDiv .subTxt1{margin-bottom:70px;}
+.recruitDiv .agreeStep{margin-top:74px;}
+.recruitDiv .agreeStep .mobileImg{display:none;}
+.recruitDiv .viewPage{width:1184px; margin:auto;}
+.recruitDiv .viewPage .hireInfo{margin-bottom:80px;}
+.recruitDiv .viewPage .hireInfo .list{overflow:hidden; margin-bottom:40px;}
+.recruitDiv .viewPage .hireInfo .list .tit{float:left; margin-right:40px; color:#000; font-size:26px;}
+.recruitDiv .viewPage .hireInfo .list .txt{float:left;}
+.recruitDiv .viewPage .hireInfo .list:last-child{margin-bottom:0;}
+.recruitDiv .viewPage .hireInfo .list:last-child .tit{float:none;}
+.recruitDiv .viewPage .hireInfo .list:last-child .txt{float:none; margin-top:30px;}
+.recruitDiv .iconDiv{margin-top:60px;}
+.recruitDiv .inputTable{}
+.recruitDiv .textList.recruitT{}
+.recruitDiv .textList.recruitT .list{padding:20px 30px;}
+.recruitDiv .textList.recruitT .list > div{display:table; width:100%; overflow:hidden;}
+.recruitDiv .textList.recruitT .list .leftArea{display:table-cell; position:static; left:0; top:initial; -webkit-transform:translateY(0); transform:translateY(0);}
+.recruitDiv .textList.recruitT .list .tit{display:table-cell; padding-left:20px; vertical-align:middle; line-height:25px;}
+.recruitDiv .textList.anyTimeHire .list .leftArea{left:30px; width:70px;}
+.recruitDiv .textList.anyTimeHire .list .leftArea span{display:block; width:100%; height:70px; color:#fff; font-size:16px; text-align:center; line-height:69px; background:#d80c18; border-radius:50%;}
+.recruitDiv .textList.anyTimeHire .list .tit span{display:block;}
+.recruitDiv .textList.hireResult .list .leftArea{width:80px;}
+.recruitDiv .textList.hireResult .list .leftArea span{display:block; width:100%; height:80px; padding-top:21px; font-family:'NotoSans-Bold'; color:#fff; font-size:15px; line-height:19px; text-align:center;}
+.recruitDiv .textList.hireResult .list .leftArea.step1 span{background:#c1c1c1;}/* step1 - 서류 검토중 */
+.recruitDiv .textList.hireResult .list .leftArea.step2 span{background:#1799c4;}/* step2 - 1차 합격 발표 */
+.recruitDiv .textList.hireResult .list .leftArea.step3 span{background:#2fc47c;}/* step3 - 서류 합격 발표 */
+.recruitDiv .textList.hireResult .list .leftArea.step4 span{background:#e5424e;}/* step4 - 최종 합격 발표 */
+.recruitDiv .applyKind{height:120px; margin:60px 0 80px; background:#f6f6f6;}
+.recruitDiv .applyKind .txtArea{width:1184px; margin:auto; padding-top:43px; font-family:'NotoSans-Regular'; color:#333; font-size:35px; text-align:center;}
+.recruitDiv .btnArea .floatBtn span{display:none; position:absolute; left:50%; top:-50px; font-family:'NotoSans-Light'; font-size:15px; -webkit-transform:translateX(-50%); transform:translateX(-50%);}
+.recruitDiv.view .viewPage .conArea .inputForm{text-align:center;}
+.recruitDiv.view .viewPage .conArea .inputForm img{max-width:100%;}
+.hireNotiArea{margin-top:95px;}
+.hireNotiArea p{padding-left:17px; font-size:15px; line-height:25px; text-indent:-17px;}
+.hireNotiArea p span{font-family:'NotoSans-Medium';}
+.welfare1{position:relative; margin-top:70px; padding-bottom:100px;}
+/* .welfare1:before{content:''; display:block; position:absolute; bottom:0; left:0; width:100%; height:50%; background:url('../images/law_welfare_bg.jpg') center bottom no-repeat; background-size:cover;} */
+.welfare1 .midTit{margin-bottom:20px;}
+.welfare1 .txt1{font-size:18px; color:#666; line-height:24px}
+.welfare1 .listD{margin-top:30px;}
+.welfare1 .listD .list{float:left; position:relative; width:290px; /* height:390px;*/ margin-right:8px;}
+.welfare1 .listD .list:nth-child(4){margin-right:0;}
+.welfare1 .listD .list .txt{display:table; position:absolute; left:50%; top:50%; width:140px; height:140px; background:url('../images/law_welfare_txt_bg.png') 0 0 no-repeat; -webkit-transform:translate(-50%, -50%); transform:translate(-50%, -50%);}
+.welfare1 .listD .list .txt span{display:table-cell; vertical-align:middle; text-align:center; font-family:'NotoSans-Bold'; color:#000; font-size:20px;}
+.welfare2{margin-top:150px;}
+.welfare2 .listD{margin-top:30px;}
+.welfare2 .listD .list{float:left; width:290px; height:280px; padding:35px 40px; margin-right:8px; text-align:center; border:1px solid #e8e8e8;}
+.welfare2 .listD .list:nth-child(4n){margin-right:0;}
+.welfare2 .listD .list:nth-child(n+5){margin-top:8px;}
+.welfare2 .listD .list .tit{margin:18px 0 20px; font-family:'NotoSans-Bold'; color:#333; font-size:18px;}
+.welfare2 .listD .list ul{}
+.welfare2 .listD .list ul li{padding-left:6px; text-indent:-6px; line-height:22px; text-align:left;}
+
+
+
+@media (max-width:1280px) {
+	/* 기업소개 */
+	.companyD .ceoD{width:90%;}
+	.companyD .ceoD .greeting{padding:95px 0 135px 530px;}
+	.companyD .ceoD .greeting .tit br{display:none;}
+	.companyD .comIntroD .inforDiv .lineTit:before{display:none;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list{width:40%; margin-right:5%;}	
+	.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(2n){margin-right:0;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(2n+1){clear:both;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(n+3){margin-top:30px;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list .tit br{display:none;}
+	.companyD .comIntroD .inforDiv.two .txtArea .txt br{display:none;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container{width:100%;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide{padding:0 150px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv{width:100%;}
+	/*.companyD .historyD .fixImg{width:45% !important;}*/
+	.companyD .historyD .historyList{padding:65px 0 0 0;}
+	.companyD .historyD .historyList.t3{padding:150px 0 135px 0}
+	.companyD .historyD .historyList.t4{padding:65px 0 120px 0}
+	.companyD .historyD .historyList .inner{padding-left:45%;}
+	.awardDiv .listDiv .list {width:47.5%; margin-right:5%;}
+	.awardDiv.agentAward .listDiv .list{float:left; width:47.5%; margin:0 5% 0 0;}
+	.awardDiv.agentAward .listDiv .list:nth-child(2n){margin:0;}
+	.awardDiv.agentAward .listDiv .list:nth-child(2n+1){clear:both;}
+	.awardDiv.agentAward .listDiv .list:nth-child(n+3){margin-top:120px;}
+	.awardDiv.agentAward .listDiv .list .imgArea{width:100%;}
+	.awardDiv.agentAward .listDiv .list .txtArea{width:100%; padding:30px 0 0 0;}
+	.awardDiv.agentAward .listDiv .list .txtArea .agent{position:static; margin-top:20px;}
+	.visionD .introDiv.vision{padding-top:50px}
+	.visionD .introDiv.vision .inner{padding:0; height:auto}
+	.visionD .listDiv{margin:-300px auto 0; width:100%; padding:0 5%}
+	.visionD .listDiv .list{width:33.33%}
+	.visionD .listDiv .list .img{width:100%; height:auto}
+	.visionD .listDiv .list .img img{width:100%}
+	.visionD .listDiv .list .tit{margin-top:40px; padding-left:30px; font-size:35px}
+	.visionD .listDiv .list .txt1{padding-left:30px; font-size:16px; line-height:26px;}
+	.visionD .listDiv .list .txt2{margin-top:25px; padding-left:30px; font-size:15px; line-height:25px}
+	.introDiv.company1{padding-left:5%;}
+	.introDiv.company1 .listWrap{padding-right:5%;}
+	.photoList{width:auto; padding:0 5%;}
+	.photoList .listWrap{margin-top:40px;}
+	.photoList .listWrap .list{margin:0 3% 0 0; width:31%}
+	.photoList .listWrap .list:last-child{margin-right:0;}
+	.photoList .listWrap .list:nth-child(n+4){margin-top:80px;}
+	.photoList .listWrap .list:nth-child(3n){margin-right:0;}
+	.photoList .listWrap .list:nth-child(4n){margin-right:3%;}
+	.photoList .listWrap .list:nth-child(3n+1){clear:both;}
+	.photoList .listWrap .list:nth-child(4n+1){clear:none;}
+	.photoList .listWrap .list .img{height:auto; overflow:hidden;}
+	.photoList .listWrap .list .img img{width:100%;}
+	.videoList{width:auto; padding:0 5%;}
+	.videoList .listWrap .list{margin:80px 2% 0 0; width:32%; height:auto;}
+	.videoList .listWrap .list .img{height:auto;}
+	.videoList .listWrap .list .img img{width:100%; height:auto;}
+	.printList{width:auto; padding:0 5%;}
+	.printList .listWrap .list{margin:0 2% 0 0; width:23%; height:auto;}
+	.printList .listWrap .list:nth-child(n+5){margin-top:80px;}
+	.printList .listWrap .list:nth-child(4n){margin-right:0;}
+	.printList .listWrap .list:nth-child(4n+1){clear:both;}
+	.printList .listWrap .list .img{height:100%;}
+	.printList .listWrap .list .img img{width:100%;}
+
+	.bizWrap .globalDiv .imgCon{height:auto; background-size:100% auto;}
+	.bizAcoWrap{width:90%;}
+	.bizAcoWrap .textList{margin:25px auto 0; padding:0;}
+	.bizAco .acoBtn .txtArea{width:calc(100% - 240px);}
+
+	.localDiv .txtArea{width:90%;}
+	.localDiv .mapArea{width:90%}
+	.directionsDiv .mapArea{width:90%}
+
+	/* 인재채용 */
+	.recruitTit{width:90%; font-size:55px; line-height:55px}
+	.recruitTxt{width:90%; font-size:28px}
+	.recruitDiv .conceptD{width:90%}
+	.recruitDiv .conceptD .listDiv{width:640px}
+	.recruitDiv .conceptD .listDiv .listD{width:640px; display:table; margin-top:30px}
+	.recruitDiv .conceptD .listDiv .listD:nth-child(2){margin:30px 0 0 0}
+	.recruitDiv .conceptD .listDiv .listD .list{display:table-cell; width:330px}
+	.recruitDiv .conceptD .listDiv .listD .txt{display:table-cell; margin-top:0; padding-top:0; padding-left:110px; vertical-align:middle; text-align:left}
+	.recruitDiv .conceptD .listDiv .listD .txt:before{top:50%; left:30px; width:50px; height:1px}
+	.recruitDiv .systemD .chapD .section1{width:90%}
+	.recruitDiv .systemD .chapD .section2{width:90%}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner{background:none;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner:before{display:none;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step{width:33.3%; margin-right:0; padding:0 20px; margin:0}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(1){width:33.3%; margin-right:0}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(4){width:50%; margin-top:40px;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:last-child{width:50%; margin:40px 0 0 0}
+	.recruitDiv .eduSystemD .listDiv .list{width:100%}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .leftA{margin-right:100px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA{width:calc(100% - 385px);}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li{margin-right:60px} 
+
+	.seniorD{width:auto; padding:0 5%;}
+	.seniorD .listDiv .list{width:100%; margin-top:40px; padding:60px;}
+	.seniorD .listDiv .list:nth-child(2n-1){margin-right:0}
+	.seniorD .listDiv .list:nth-child(n+3){margin-top:40px}
+	.seniorD .listDiv .list:first-child{margin-top:0;}
+	.seniorD .listDiv .list .tit{padding-right:30%;}
+	.seniorD .viewDiv .content .qna .answer{width:100%; margin-top:30px;}
+	.recruitDiv .viewPage{width:auto; padding:0 5%;}
+	.recruitDiv .applyKind .txtArea{width:auto; padding:43px 5% 0;}
+	.welfare1 .listD .list{width:24.25%; height:auto; margin-right:1%;}
+	.welfare1 .listD .list .img img{width:100%;}
+	.welfare2 .listD .list{width:32.8%; margin-right:0.8%;}
+	.welfare2 .listD .list:nth-child(4n){margin-right:0.8%;}
+	.welfare2 .listD .list:nth-child(3n){margin-right:0;}
+	.welfare2 .listD .list:nth-child(n+4){margin-top:8px;}
+	
+}
+
+@media (max-width:981px) {
+	/* 기업소개  */
+	.companyD .comIntroD{margin:25px auto 0;}
+	.companyD .comIntroD .intImg{display:none;}
+	.companyD .comIntroD .inner .introTxt{width:100%; font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv{padding-top:60px;}
+	.companyD .comIntroD .inforDiv .lineTit{font-size:25px;}
+	.companyD .comIntroD .inforDiv .lineTxt1{margin-top:15px; font-size:20px;}
+	.companyD .comIntroD .inforDiv .lineTxt2{font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv .lineTxt2 br{display:none;}
+	.companyD .comIntroD .inforDiv.one{margin-top:0;}
+	.companyD .comIntroD .inforDiv.one .listDiv{margin:30px auto 0;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list{width:40%; margin-right:2%;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list:nth-child(2n){margin-right:0;}	
+	.companyD .comIntroD .inforDiv.one .listDiv .list .tit{/* margin-top:15px; */ width:150px; height:150px; font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list .tit span{font-size:16px;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list ul{margin-top:10px;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list ul li{margin-top:3px; padding-left:6px; font-size:14px; line-height:20px; text-indent:-6px;}
+	.companyD .comIntroD .inforDiv.one .txtArea{margin-top:30px; padding:30px 0 100px;}
+	.companyD .comIntroD .inforDiv.one .txtArea .txt{font-size:17px; line-height:28px;}
+	.companyD .comIntroD .inforDiv.two{padding-top:70px;}
+	.companyD .comIntroD .inforDiv.two .listDiv{margin:30px auto 0;}
+	.companyD .comIntroD .inforDiv.two .listDiv .list{width:32%; margin-right:2%;}
+	.companyD .comIntroD .inforDiv.two .listDiv .list .circle{width:150px; height:150px; margin:auto; padding:50px 0; font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv.two .listDiv .list ul li{font-size:14px; line-height:20px;}
+	.companyD .comIntroD .inforDiv.two .txtArea{margin-top:30px; padding:30px 0 70px; height:auto;}
+	.companyD .comIntroD .inforDiv.two .txtArea .tit{font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv.two .txtArea .txt{margin-top:10px; font-size:17px; line-height:25px;}
+	.companyD .comIntroD .inforDiv.thr{padding:60px 0; height:auto;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container{padding-bottom:75px; height:327px;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .icon{height:60px; margin:auto;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .icon img{width:auto; height:100%;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .tit{margin-top:20px; font-size:25px;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide .txt{margin-top:25px; font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv.thr .swiper-pagination-bullets .swiper-pagination-bullet{width:8px; height:8px;}
+	.companyD .comIntroD .inforDiv.thr .swiper-button-prev, .companyD .comIntroD .inforDiv.thr .swiper-button-next{top:160px; width:30px; height:59px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv{margin:60px auto 0;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line{margin-top:60px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n) .txtArea{padding-left:40px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n-1) .txtArea{padding-right:40px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea{padding-top:0;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea .tit{font-size:25px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea .txt{font-size:15px; line-height:23px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul{margin-top:30px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea ul li{padding:0 0 10px 15px; font-size:14px;}
+	.companyD .ceoImg{position:absolute; top:-105px; left:0; z-index:1; width:832px}
+	.companyD .ceoImg img{width:100%}
+	.companyD .ceoD{margin:150px auto 0; width:auto; padding:0;}
+	.companyD .ceoD .greeting{padding:200px 5% 69px 278px;}
+	.companyD .ceoD.one .greeting:before{left:192px; top:0; width:100%; background:url('../images/ceoD_bg1.jpgg/index.html') no-repeat left top;}
+	.companyD .ceoD.two .greeting:before{left:192px; top:0; width:100%; background:url('../images/ceoD_bg2.jpgg/index.html') no-repeat left top;}
+	.companyD .ceoD .greeting .tit{font-size:25px; line-height:30px; text-indent:-15px;}
+	.companyD .ceoD .greeting .txt{font-size:15px; line-height:23px; margin-top:13px;}
+	.companyD .ceoD .info{font-size:15px;}
+	.companyD .ceoD .info span{font-size:20px; margin-top:10px;}
+	.companyD .historyD .historyList{padding:80px 0 0 0 !important;}
+	.companyD .historyD .historyList .bg{display:none}
+	.companyD .historyD .historyList .list{margin-bottom:40px}
+	.companyD .historyD .historyList .list .year{font-size:30px; line-height:25px}
+	.companyD .historyD .historyList .list dl{margin-top:15px}
+	.companyD .historyD .historyList .list dl dt{font-size:15px; line-height:20px; width:50px}
+	.companyD .historyD .historyList .list dl dd{font-size:14px; line-height:20px; width:calc(100% - 50px); width:-webkit-calc(100% - 50px)}
+	.awardDiv .listDiv{margin-top:20px;}
+	.awardDiv .listDiv .list .txtArea{padding:15px 0 0;}
+	.awardDiv .listDiv .list .txtArea .date{margin-top:10px;}
+	.awardDiv .listDiv .list .txtArea .tit{font-size:25px; line-height:35px;}
+	.awardDiv .listDiv .list:nth-child(n+3){margin-top:60px;}
+	.awardDiv.agentAward{margin-top:70px;}
+	.awardDiv.agentAward .listDiv{margin-top:20px;}
+	.awardDiv.agentAward .listDiv .list .imgArea{float:none;}
+	.awardDiv.agentAward .listDiv .list .txtArea{float:none; padding:15px 0 0; height:auto !important;}
+	.awardDiv.agentAward .listDiv .list .txtArea .txt1{font-size:14px; line-height:20px;}
+	.awardDiv.agentAward .listDiv .list .txtArea .agent .img{width:40%;}
+	.awardDiv.agentAward .listDiv .list .txtArea .agent .img img{width:100%;}
+	.awardDiv.agentAward .listDiv .list:nth-child(n+3){margin-top:30px;}
+	.awardDiv.agentAward .listDiv .list:first-child{margin-top:0;}
+	.introDiv.onlyTxt{height:auto; margin:30px 0 0; padding:60px 0 48px; background-size:cover;}
+	.introDiv.onlyTxt .inner{display:table;}
+	.introDiv.onlyTxt .introD{position:static; display:table-cell; vertical-align:middle; -webkit-transform:translate(0); transform:translate(0);}
+	.introDiv.onlyTxt .introD .txtArea{width:65%;}
+	.introDiv.onlyTxt .tit{font-size:25px; line-height:30px;}
+	.introDiv.onlyTxt .txt{font-size:15px; line-height:23px; margin-top:8px;}
+	.introDiv.onlyTxt .txt br{display:none;}
+	.introDiv.onlyTxt.company1 .inner{padding-right:0;}
+	.introDiv.onlyTxt.company1 .listDiv{/*padding-right:5%;*/}
+	.introDiv.onlyTxt.company2, .introDiv.onlyTxt.company3{height:350px;}
+	.introDiv.onlyTxt.company3:after{content:''; display:block; position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.5);}
+	.introDiv.company1 .introD .listDiv .list{width:235px; height:180px; padding:20px; margin-right:20px;}
+	.introDiv.company1 .introD .listDiv .list .tit{font-size:15px;}
+	.introDiv.company1 .introD .listDiv .list .txt{margin-top:10px; font-size:14px; line-height:20px;}
+	.introDiv.company1 .introD .txtArea .txt{margin-top:15px; padding-right:18%; font-size:14px; line-height:20px;}
+	/*.introDiv.company1 .introD .listWrap{padding-right:5%;}*/
+	.introDiv.company1 .introD .listWrap .mTit{margin:35px 0 15px; font-size:16px;}
+	.introDiv.company1 .introD .listWrap .mTit:before{left:70px;}
+	.introDiv.company1 .inner{display:block;}
+	.introDiv.company1 .inner .introD{display:block;}
+	.visionD .introDiv.vision{padding-top:50px; height:420px; background-size:cover}
+	.visionD .introDiv.vision .inner{padding:0; height:auto}
+	.visionD .introDiv.vision .txtArea .tit{font-size:24px; line-height:32px; letter-spacing:-0.8px; word-break:keep-all}
+	.visionD .introDiv.vision .txtArea .tit br{display:none}
+	.visionD .listDiv{margin:-260px auto 0; width:100%; padding:0 5%}
+	.visionD .listDiv .list{width:33.33%; top:0 !important; opacity:1 !important}
+	.visionD .listDiv .list:nth-child(2){margin-top:50px}
+	.visionD .listDiv .list:nth-child(3){margin-top:25px}
+	.visionD .listDiv .list .img{width:100%; height:auto}
+	.visionD .listDiv .list .img img{width:100%}
+	.visionD .listDiv .list .tit{margin-top:20px; padding-left:10px; font-size:25px}
+	.visionD .listDiv .list .txt1{padding-left:10px; font-size:14px; line-height:22px; margin-top:10px}
+	.visionD .listDiv .list .txt2{margin-top:15px; padding-left:10px; font-size:13px; line-height:20px}
+	.visionD .listDiv .list p br{display:none}
+	.visionD .listDiv .list:hover .img img{-webkit-transform:scale(1); transform:scale(1);}
+	.bizWrap{margin-top:50px;}
+	.bizWrap .inputTableW{margin-top:60px;}
+	.bizWrap .globalDiv .grayBox{padding:25px 0;}
+	.bizWrap .globalDiv .tab a{padding:13px 20px; font-size:14px;}
+	.bizWrap .inputForm .borderBox{border:none; border-right:1px solid #e2e2e2; border-bottom:1px solid #e2e2e2;}
+	.bizWrap .inputForm .list{display:block; border-bottom:none;}
+	.bizWrap .inputForm .list > div{display:table; table-layout:fixed; width:100%; padding:0; border-top:none;}
+	.bizWrap .inputForm .list > div:nth-child(2){padding-left:0;}
+	.bizWrap .inputForm .list .tit{display:table-cell; width:28%; padding:15px 12px; font-size:15px; border-top:1px solid #e2e2e2;}
+	.bizWrap .inputForm .list .tit:first-child{border-top:1px solid #e2e2e2;}
+	.bizWrap .inputForm .list .info{display:table-cell; width:calc(100% - 28%); min-height:45px; padding:11px 12px; font-size:15px; border:none; border-top:1px solid #e2e2e2;}
+	.bizAcoWrap{margin:43px auto 0; padding:0;}	
+	.bizAcoWrap .textList .listWrap{margin:25px auto 0;}
+	.bizAcoWrap .txt{font-size:15px; line-height:23px; margin-top:8px;}
+	.bizAco .acoBtn{padding:15px 0;}
+	.bizAco .acoBtn .thumb{width:200px; height:133px;}
+	.bizAco .acoBtn .thumb img{width:100%; height:auto;}
+	.bizAco .acoBtn .txtArea .tit{margin-top:15px; font-size:18px;}
+	.bizAco .acoBtn .txtArea ul{margin-top:15px;}
+	.bizAco .acoBtn .txtArea ul li{margin-top:10px; font-size:14px;}
+	.bizAco .acoBtn .arrowIcon{right:10px; width:20px; height:11px;}
+	.bizAco .acoBtn .arrowIcon img{width:auto; height:100%;}
+	.bizAco .acoCon{padding:18px 15px;}
+	.bizAco .acoCon .tit{margin:30px 0 10px; font-size:15px;}
+	.bizAco .acoCon .txt1{font-size:14px; line-height:20px;}
+	.bizAco .acoCon .txt2{margin:20px 0 5px; font-size:14px; line-height:14px;}
+	.bizAco .acoCon .mapArea{}
+	.bizAco .acoCon .mapArea > div{height:263px !important;}
+	.bizAco .acoCon .mapArea img{width:100%;}
+	.directionsDiv{margin-top:40px;}
+	.directionsDiv .addressT{margin-top:20px; font-size:14px;}
+	.directionsDiv .mapArea{width:100%; margin:20px 0 50px; height:270px}
+	.directionsDiv .mapArea > div{height:263px !important;}
+	.directionsDiv .mapArea img{width:100%}
+	.directionsDiv .wayDiv .wayList{margin-top:30px;}
+	.directionsDiv .wayDiv .wayList .tit{width:150px; font-size:15px;}
+	.directionsDiv .wayDiv .wayList .tit:before{width:4px; height:13px; margin-right:10px;}
+	.directionsDiv .wayDiv .wayList .rightDiv{font-size:14px; line-height:23px;}
+	.directionsDiv .wayDiv .wayList .rightDiv dl{margin-top:30px;}
+	.directionsDiv .wayDiv .wayList .rightDiv dl dt{font-size:14px;}
+	.directionsDiv .wayDiv .wayList .rightDiv dl dd{font-size:14px; line-height:23px;}
+	.localDiv{margin-top:60px;}
+	.localDiv .txtArea{}
+	.localDiv .txtArea:nth-of-type(1) .midTit{}
+	.localDiv .txtArea .midTit{margin:45px 0 13px;}
+	.localDiv .txtArea .txt{font-size:14px; line-height:20px;}
+	.localDiv .txtArea .telTxt p{font-size:14px;}
+	.localDiv .mapArea{width:100%; margin:25px auto 0; height:270px}
+	.localDiv .mapArea > div{height:263px !important;}
+	.localDiv .mapArea img{width:auto; height:100%; max-width:none}
+
+	/* 인재채용 */
+	.recruitTit{font-size:40px; line-height:40px; padding-bottom:90px}
+	.recruitTit:after{height:75px}
+	.recruitTxt{font-size:24px; line-height:30px}
+	.recruitDiv .conceptD{margin:20px auto 0; padding-top:60px; background-size:150px auto}
+	.recruitDiv .systemD .midTit{margin-bottom:10px}
+	.recruitDiv .systemD .txt1{font-size:14px; line-height:18px}
+	.recruitDiv .systemD .chapD{margin-top:20px}
+	.recruitDiv .systemD .chapD .chapTit{font-size:15px; padding-left:10px; margin:0 0 10px;}
+	.recruitDiv .systemD .chapD .chapTit:before{height:11px; width:3px}
+	.recruitDiv .systemD .chapD .section1{margin:30px auto 0}
+	.recruitDiv .systemD .chapD .section1 .listDiv .list{height:300px}
+	.recruitDiv .systemD .chapD .section1 .listDiv .list .txtArea{width:160px; height:160px}
+	.recruitDiv .systemD .chapD .section1 .listDiv .list .txtArea .tit{font-size:18px}
+	.recruitDiv .systemD .chapD .section1 .listDiv .list .txtArea .txt{font-size:15px; margin-top:10px}
+	.recruitDiv .systemD .chapD .section2{margin:30px auto 0}
+	.recruitDiv .systemD .chapD .section2 .img .pc{display:none}
+	.recruitDiv .systemD .chapD .section2 .img .mobile{display:inline; width:290px}
+	.recruitDiv .systemD .chapD .section3{margin:30px auto 0}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner{background:none;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner:before{display:none;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step{width:50%; height:auto; padding:0 5%; margin-right:0;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:first-child{width:50%; margin-right:0;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(2n+1){clear:both}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(n+3){margin-top:30px;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(4){width:50%;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step:nth-child(5){width:50%;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle{width:130px; height:130px; }
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle span{font-size:20px; line-height:16px}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .circle span b{height:14px; margin:0 2px}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .gTxt{margin-top:15px;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .tit{margin-top:10px; font-size:17px; line-height:22px;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .txt{margin-top:5px; font-size:15px; line-height:23px;}
+	.recruitDiv .systemD .chapD .section3 .stepDiv .inner .step .txt br{display:none;}
+	.recruitDiv .eduSystemD{margin-top:75px}
+	.recruitDiv .eduSystemD .listDiv{margin-top:15px}
+	.recruitDiv .eduSystemD .listDiv .list{padding:30px; height:280px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .leftA{width:100%; float:none}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .leftA .tit{font-size:30px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .leftA .txt{font-size:14px; line-height:20px; margin-top:15px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA{width:100%; margin-top:35px; float:none}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li{width:50%; margin-right:0; font-size:13px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li:nth-child(n+3){margin-top:15px}
+
+	.seniorD .listDiv .list{height:auto; margin-top:30px; padding:50px 40px 70px;}
+	.seniorD .listDiv .list:nth-child(n+3){margin-top:30px}
+	.seniorD .listDiv .list .team{font-size:14px;}
+	.seniorD .listDiv .list .tit{font-size:30px; line-height:40px; margin-top:35px;}
+	.seniorD .listDiv .list .info{font-size:15px;}	
+	.seniorD .listDiv .list .img{right:0; height:90%}
+	.seniorD .listDiv .list .img img{height:100%; width:auto;}
+	.seniorD .viewDiv .content{margin-top:30px;}
+	.seniorD .viewDiv .thumb{height:300px; padding:40px 30px;}
+	.seniorD .viewDiv .thumb .tit{font-size:40px; line-height:50px; padding-right:40%;}
+	.seniorD .viewDiv .thumb .info{font-size:15px;}
+	.seniorD .viewDiv .thumb .img{height:110%;}
+	.seniorD .viewDiv .thumb .img img{height:100%; width:auto;}
+	.seniorD .viewDiv .content .imgArea.two{margin-bottom:50px;}
+	.seniorD .viewDiv .content .qna{margin-bottom:50px;}
+	.seniorD .viewDiv .content .qna .question .txt{font-size:22px; line-height:32px;}
+	.seniorD .viewDiv .content .qna .answer .txt{font-size:15px; line-height:23px;}
+	.introDiv.type2.hireIntro{height:400px; padding:0 5%; background:url('../images/recruitDiv_introDiv_type2_bg.jpgg/index.html') no-repeat; background-position:50% 0; background-size:cover;}
+	.introDiv.type2.hireIntro:after{content:''; display:block; position:absolute; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.5);}
+	.recruitDiv.hasMt{margin-top:50px;}
+	.recruitDiv .agreeStep .pcImg{display:none;}
+	.recruitDiv .agreeStep .mobileImg{display:block; width:280px;}
+	.recruitDiv .viewPage{padding:0 3%;}
+	.recruitDiv .textList.recruitT{}
+	.recruitDiv .textList.recruitT .list{padding:15px 0; overflow:hidden;}
+	.recruitDiv .textList.recruitT .leftArea{left:0;}
+	.recruitDiv .textList.anyTimeHire{margin-top:30px;}
+	.recruitDiv .textList.anyTimeHire .list .leftArea{width:54px;}
+	.recruitDiv .textList.anyTimeHire .list .leftArea span{height:54px; font-size:14px; line-height:54px;}
+	.recruitDiv .textList.hireResult .list > div{height:63px;}
+	.recruitDiv .textList.hireResult .list .leftArea{width:63px;}
+	.recruitDiv .textList.hireResult .list .leftArea span{height:63px; padding-top:15px; font-size:13px; line-height:17px;}
+	.recruitDiv .iconDiv{margin-top:30px;}
+	.recruitDiv .applyKind{height:auto; margin:50px 0 40px;}
+	.recruitDiv .applyKind .txtArea{padding:33px 5%; font-size:22px; line-height:26px;}
+	.hireNotiArea{margin-top:30px;}
+	.hireNotiArea p{line-height:23px;}
+	.welfare1{margin-top:50px; padding-bottom:60px;}
+	.welfare1 .midTit{margin-bottom:10px;}
+	.welfare1 .txt1{font-size:15px; line-height:23px;}
+	.welfare1 .listD{margin-top:15px;}
+	.welfare1 .listD .list .txt{width:100px; height:100px; background-size:cover;}	
+	.welfare1 .listD .list .txt span{font-size:15px;}
+	.welfare2{margin-top:75px;}
+	.welfare2 .listD{margin-top:20px;}
+	.welfare2 .listD .list{padding:30px 20px; height:220px;}
+	.welfare2 .listD .list .tit{margin:10px 0 15px; font-size:15px; line-height:20px;}
+	.welfare2 .listD .list ul li{padding-left:7px; text-indent:-7px; font-size:14px; line-height:20px;}
+}
+
+@media (max-width:758px) {
+	/* 기업소개 */
+	.companyD{margin-top:30px;}
+	.companyD .comIntroD .inforDiv{padding-top:50px;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list{float:none; width:100%; margin:0 0 40px 0;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list .tit{margin:0 auto;}
+	.companyD .comIntroD .inforDiv.one .listDiv .list ul{text-align:center;}
+	.companyD .comIntroD .inforDiv.one .txtArea .txt br{display:none;}	
+	.companyD .comIntroD .inforDiv.two .listDiv .list{float:none; width:100%; margin:0 0 40px 0;}
+	.companyD .comIntroD .inforDiv.two .listDiv .list:last-child{margin-bottom:0;}
+	.companyD .comIntroD .inforDiv.thr .swiper-container .swiper-slide{padding:0 40px;}
+	.companyD .comIntroD .inforDiv.thr .swiper-button-prev{left:0;}
+	.companyD .comIntroD .inforDiv.thr .swiper-button-next{right:0;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv{margin-top:40px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .img{width:100%;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea{width:100%; margin-top:20px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line .txtArea .txt{margin-top:10px;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n) .txtArea{padding-left:0;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n-1) .txtArea{float:none; padding-right:0;}
+	.companyD .comIntroD .inforDiv.fou .lineDiv .line:nth-child(2n-1) .img{float:none;}
+	.companyD .ceoImg{position:static; left:initial; width:100% !important; margin:0 auto;}
+	.companyD .ceoD{margin:0 auto 0; width:auto; padding:25px 5% 70px;}
+	.companyD .ceoD.one{background:url('../images/ceoD_bg1.jpgg/index.html') no-repeat left top; background-size:cover;}
+	.companyD .ceoD.two{background:url('../images/ceoD_bg2.jpgg/index.html') no-repeat left top; background-size:cover;}
+	.companyD .ceoD .greeting{position:relative; padding:0}
+	.companyD .ceoD.one .greeting:before{background:none;}
+	.companyD .ceoD.two .greeting:before{background:none;}
+	.companyD .ceoD .info{position:relative; top:0; left:0; padding-bottom:50px; margin-bottom:25px;}
+	.companyD .ceoD .info:after{content:''; display:block; position:absolute; left:0; bottom:0; width:50px; height:2px; background:#000;}
+	.companyD .historyD .historyList{padding:0 0 80px 0 !important}
+	.companyD .historyD .historyList .inner{padding-left:0}
+	.companyD .historyD .fixImg{position:relative !important; top:auto !important; bottom:auto !important; left:auto; margin-bottom:40px}
+	.awardDiv.agentAward .listDiv .list{float:none; width:100%; margin:0;}
+	.awardDiv.agentAward .listDiv .list:nth-child(n+2){margin-top:50px;}
+	.awardDiv.agentAward .listDiv .list .txtArea .agent .txt2{margin-bottom:10px;}
+	.visionD .introDiv.vision{height:auto; margin:35px 0 0; background:none; padding:0}
+	.visionD .introDiv.vision .txtArea{background:url('../images/vision_introDiv_bg.jpgg/index.html') no-repeat; background-size:cover;}
+	.visionD .introDiv.vision .txtArea .tit{padding:50px 5% 255px}
+	.visionD .introDiv.vision .txtArea .tit br{display:none;}	
+	.visionD .introDiv.vision .inner{padding:0;}
+	.visionD .introDiv .txtArea{background:url('../images/vision_introDiv_bg.jpgg/index.html') no-repeat; background-size:cover;}
+	.visionD .listDiv{margin:-160px auto 0; z-index:1}
+	.visionD .listDiv .list{float:none; width:100%; top:0}
+	.visionD .listDiv .list .tit{padding:0}
+	.visionD .listDiv .list .txt1{padding:0;}
+	.visionD .listDiv .list .txt2{padding:0;}
+	.awardDiv .listDiv .list {float:none; width:100%; margin-right:0; margin-top:50px;}
+	.awardDiv .listDiv .list:nth-of-type(even){float:none;}
+	.awardDiv .listDiv .list .imgArea img{width:100%;}
+	.awardDiv .listDiv .list .txtArea{padding:20px 0 0;}
+	.awardDiv .listDiv .list .txtArea .tit{font-size:20px; line-height:30px;}
+	.awardDiv .listDiv .list .txtArea .date{font-size:14px; margin-top:7px;}
+	.directionsDiv .wayDiv .wayList .tit{float:none; width:auto; margin-bottom:12px;}	
+	.directionsDiv .wayDiv .wayList .rightDiv dl dt{margin-bottom:3px;}
+	.bizAco .acoBtn{padding:15px 0 0;}
+	.bizAco .acoBtn .thumb{width:100%; height:auto;}
+	.bizAco .acoBtn .txtArea{width:100%; padding:20px 0;}
+	.bizAco .acoBtn .txtArea .tit{margin-top:0;}
+	.bizAco .acoBtn .arrowIcon{top:initial; bottom:44px;}
+	.introDiv.onlyTxt{height:auto;}
+	.introDiv.onlyTxt .introD .txtArea{width:100%;}
+	.introDiv.onlyTxt.company2, .introDiv.onlyTxt.company3{height:auto;}
+	.introDiv.onlyTxt.company2 .introD .txtArea{width:70%}
+	.introDiv.onlyTxt.company2 .tit br{display:none;}
+	.introDiv.company1 .introD .txtArea .txt{padding-right:38%;}
+	
+
+	/* 인재채용 */
+	.recruitDiv .conceptD .listDiv{width:360px}
+	.recruitDiv .conceptD .listDiv .listD{width:360px}
+	.recruitDiv .conceptD .listDiv .listD .list{width:180px; height:180px; font-size:18px; line-height:26px; padding-top:38px; margin-top:20px}
+	.recruitDiv .conceptD .listDiv .listD .list span{font-size:22px}
+	.recruitDiv .conceptD .listDiv .listD .txt{padding-left:55px; font-size:14px; line-height:26px}
+	.recruitDiv .conceptD .listDiv .listD .txt:before{width:25px; left:15px}
+	.recruitDiv .systemD .chapD .section1 .listDiv .list{float:none; width:100%}
+	.seniorD .listDiv .list{padding:30px 20px 40px;}
+	.seniorD .listDiv .list .img{right:-30px; height:216px}
+	.seniorD .listDiv .list .tit{font-size:22px; line-height:32px; padding-right:40%;}
+	.seniorD .listDiv .list .info span{display:block; margin:5px 0 0 0;}
+	.seniorD .viewDiv .thumb{height:auto; padding:30px 20px 40px; overflow:hidden;}
+	.seniorD .viewDiv .thumb .tit{font-size:22px; line-height:32px; margin-top:25px; padding-right:45%;}
+	.seniorD .viewDiv .thumb .info{margin-top:18px;}
+	.seniorD .viewDiv .thumb .info span{display:block; margin-top:5px;}
+	.seniorD .viewDiv .thumb .img{height:75%; right:-30px;}
+	.seniorD .viewDiv .content .qna .question{padding-top:30px;}
+	.seniorD .viewDiv .content .qna .question .icon:after{left:40px;}
+	.seniorD .viewDiv .content .qna .question .txt{font-size:18px; line-height:24px;}
+	.seniorD .viewDiv .content .qna .answer{padding-top:30px; margin-top:25px;}
+	.welfare1:before{height:40%;}
+	.welfare1 .listD .list{width:49.25%; margin-right:1.5%;}	
+	.welfare1 .listD .list:nth-child(2n){margin-right:0;}
+	.welfare1 .listD .list:nth-child(n+3){margin-top:1.5%;}
+	.welfare2 .listD .list{width:100%; height:auto; padding:20px 10px; margin-right:0;}
+	.welfare2 .listD .list:nth-child(n+2){margin-top:10px;}
+	.welfare2 .listD .list ul li{word-break:keep-all;}
+}
+
+@media (max-width:450px) {
+	.recruitDiv .conceptD .listDiv{width:288px}
+	.recruitDiv .conceptD .listDiv .listD{width:288px}
+	.recruitDiv .conceptD .listDiv .listD .list{width:125px; height:125px; font-size:13px; line-height:20px; padding-top:26px} 
+	.recruitDiv .conceptD .listDiv .listD .list span{font-size:16px}
+	.recruitDiv .eduSystemD .listDiv .list{height:auto}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA{margin-top:25px}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li{float:none; width:100%}
+	.recruitDiv .eduSystemD .listDiv .list .ovF .rightA li:nth-child(n+2){margin-top:15px}
+}

@@ -1,0 +1,558 @@
+/* 통합검색 */
+.searchDiv{padding:75px 0 0;}
+.searchDiv .inner .inputArea{width:570px; margin:0 auto; height:70px; position:relative; background:#fff; border-radius:50px; border:4px solid #d80c18; }
+.searchDiv .inner .inputArea input{width:570px; height:62px; padding:20px 80px 20px 30px; border:none; background:none; font-size:20px}
+.searchDiv .inner .inputArea .btn{position:absolute; top:16px; right:24px}
+.searchDiv .inner .schTxt {font-family:"NotoSans-Light"; font-size:20px; color:#666; text-align:center; margin-top:30px}
+.searchDiv .inner .schTxt span {font-family:"NotoSans-Regular"; color:#000}
+.searchDiv .noResult{margin-top:100px}
+.schBox {padding:100px 0 0;}
+.schBox .tit .schMore {font-family:"NotoSans-Bold"; font-size:30px; color:#333; background:url(../images/srch_more.jpgg%27/index.html) no-repeat right 4px; padding-right:35px; display:inline-block}
+.schBox .listWrap {margin-top:30px; border-top:3px solid #dddddd}
+.schBox .listWrap .listType1 {padding:30px 20px; border-bottom:1px solid #ededed; display:block}
+.schBox .listWrap .tit {color:#000; font-size:18px;}
+.schBox .listWrap .txt {color:#555; line-height:26px; margin-top:10px}
+.schBox .listTop {margin-top:30px; border-top:3px solid #dddddd; border-bottom:1px solid #ededed; padding:30px 20px; font-family:"NotoSans-Regular"; color:#000; font-size:18px;}
+.schBox .btnArea {margin-top:50px}
+.schBox .textList {margin:0;}
+.schBox .textList .listWrap {margin:0; border-top:0}
+.schBox .textList.accorDiv {margin-top:0}
+.schBox .textList .listWrap .list:first-child{border-top:0}
+.schBox .textList.accorDiv .listWrap{margin-top:0; border:0; }
+.schBox .photoList,.schBox .videoList,.schBox .printList {margin-top:30px; overflow:hidden;}
+.schBox .photoList .listWrap,.schBox .videoList .listWrap,.schBox .printList .listWrap {border:0; margin-top:0}
+.schBox .listWrap.photo {margin-top:30px; border-top:0}
+.schBox .listWrap.photo .list{position:relative; float:left; margin-right:20px; width:281px}
+.schBox .listWrap.photo .list:last-child{margin-right:0;}
+.schBox .listWrap.photo .list:nth-child(n+5){margin-top:80px;}
+.schBox .listWrap.photo .list:nth-child(4n){margin-right:0;}
+.schBox .listWrap.photo .list:nth-child(4n+1){clear:both;}
+.schBox .listWrap.photo .list .img{height:281px;}
+.schBox .listWrap.photo .listDate{margin-top:24px}
+.schBox .listWrap.video{margin-top:30px; border-top:0}
+.schBox .listWrap.video:after{content:''; display:block; clear:both;}
+.schBox .listWrap.video .list{position:relative; float:left; width:380px; height:337px; margin-right:21px;}
+.schBox .listWrap.video .list:nth-child(n+4){margin-top:80px;}
+.schBox .listWrap.video .list:nth-child(3n){margin-right:0;}
+.schBox .listWrap.video .list .img{height:214px;}
+.schBox .listWrap.print {margin-top:30px; border-top:0}
+.schBox .listWrap.print .list{float:left; margin:0 20px 0 0; width:281px; height:536px;}
+.schBox .listWrap.print .list:nth-child(n+5){margin-top:80px;}
+.schBox .listWrap.print .list:nth-child(4n){margin-right:0;}
+.schBox .listWrap.print .list .img{height:421px;}
+.schBox .listWrap.recruit{border-top:0; margin-top:0}
+.schBox .listWrap.recruit .list{padding:20px 30px; border-bottom:1px solid #ededed;}
+.schBox .listWrap.recruit .list > div{display:table; width:100%; overflow:hidden;}
+.schBox .listWrap.recruit .list .leftArea{display:table-cell; position:static; left:0; top:initial; -webkit-transform:translateY(0); transform:translateY(0);}
+.schBox .listWrap.recruit .list .leftArea{left:30px; width:70px;}
+.schBox .listWrap.recruit .list .leftArea span{display:block; width:100%; height:70px; color:#fff; font-size:16px; text-align:center; line-height:69px; background:#d80c18; border-radius:50%;}
+.schBox .listWrap.recruit .list .tit{display:table-cell; padding-left:20px; vertical-align:middle; line-height:25px; font-size:25px}
+.schBox .listWrap.recruit .list .tit span{display:block;}
+.schBox .listWrap.recruit .list .tit:hover {font-family:"NotoSans-Bold";}
+.schBox .listWrap.recruit .list .listDate {margin-top:14px; font-family:"Montserrat-Light"; color:#666; font-size:15px; line-height:15px}
+.schBox .listWrap.invest {border-top:0; margin-top:0}
+.schBox .listWrap.invest .list {display:table; width:100%; table-layout:fixed; border-bottom:1px solid #ededed;}
+.schBox .listWrap.invest .list > div {display:table-cell; padding:30px 0; color:#666; font-size:20px; text-align:center;}
+.schBox .listWrap.invest .list > div:nth-child(1){width:80px}
+.schBox .listWrap.invest .list > div:nth-child(2){width:130px;}
+.schBox .listWrap.invest .list > div:nth-child(3){width:764px;}
+.schBox .listWrap.invest .list > div:nth-child(4){width:210px;}
+.schBox .listWrap.invest .list > div.cellBox{width:974px;}
+.schBox .listWrap.invest .list .cellBox > div{display:table; width:100%;}
+.schBox .listWrap.invest .list .cellBox > div .title{display:table-cell; width:764px; color:#333; text-align:left; padding-left:20px;}
+.schBox .listWrap.invest .list .cellBox > div .date{display:table-cell; width:210px;; text-align:center;}
+.schBox .listWrap.invest .list:hover .cellBox > div .title{font-family:'NotoSans-Bold';}
+.noResult.etc {padding:245px 0 87px 0; background:url(../images/icon_no_result.pngg%27/index.html) center 90px no-repeat;}
+
+/* 지속가능경영 */
+.ethicsDiv{margin-top:70px;}
+.ethicsDiv .grayBgArea{padding:74px 0 80px; text-align:center; background:#f6f6f6;}
+.ethicsDiv .grayBgArea .txt{margin-bottom:30px; font-size:18px; line-height:30px;}
+.ethicsDiv .grayBgArea .txt span{font-family:'NotoSans-Bold';}
+.ethicsDiv .ethicsTerm{margin-top:60px;}
+.ethicsDiv .ethicsTerm .list{margin-bottom:42px;}
+.ethicsDiv .ethicsTerm .list:last-child{margin-bottom:0;}
+.ethicsDiv .ethicsTerm .list .tit{margin-bottom:17px; font-family:'NotoSans-Bold'; font-size:18px; line-height:18px;}
+.ethicsDiv .ethicsTerm .list ul{}
+.ethicsDiv .ethicsTerm .list ul li{margin-bottom:7px; font-size:16px; text-indent:-26px; line-height:22px; padding-left:26px;}
+.ethicsDiv .ethicsTerm .list ul li:last-child{margin-bottom:0;}
+.ethicsDiv .ethicsTerm .list ul li span{font-family:'NotoSans-Bold';}
+.ethicsDiv .ethicsRule{}
+.ethicsDiv .ethicsRule .ruleTit{font-family:'NotoSans-Bold';}
+.ethicsDiv .ethicsRule .pL{padding-left:14px}
+.ethicsDiv .ethicsComp{padding-bottom:40px; border-bottom:1px solid #e2e2e2;}
+.ethicsDiv .ethicsComp .listW{overflow:hidden;}
+.ethicsDiv .ethicsComp .listW .list{padding-left:120px; width:50%; min-height:86px; float:left; font-size:18px;}
+.ethicsDiv .ethicsComp .listW .list:nth-child(1){background:url(../images/ethics_tel_icon.png) left top no-repeat; padding-top:20px;}
+.ethicsDiv .ethicsComp .listW .list:nth-child(2){background:url(../images/ethics_addr_icon.png) left top no-repeat;}
+.ethicsDiv .ethicsComp .listW .list .tit{margin-bottom:9px; font-family:'NotoSans-Bold';}
+.ethicsDiv .ethicsComp .listW .list .txt{line-height:26px;}
+.ethicsDiv .agreeListWrap{margin-bottom:100px;}
+.ethicsDiv.type2{margin-top:60px;}
+.ethicsRule.scrollBox .mCustomScrollBox{padding:0 30px 30px 30px;}
+.ethicsRule.scrollBox .mCustomScrollBox>.mCSB_scrollTools{opacity:1 !important; width:6px; height:96%; right:3px; top:2%;}
+.ethicsRule.scrollBox .mCSB_scrollTools .mCSB_draggerRail{width:100%; border-radius:0; background:#f0f0f0;}
+.ethicsRule.scrollBox .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar{width:6px; background:#9d9d9d; border-radius:0;}
+.ethicsRule.scrollBox .mCSB_scrollTools .mCSB_dragger:hover .mCSB_dragger_bar{background:#d9d9d9;}
+.ethicsRule.scrollBox .mCSB_container{padding-top:30px;}
+.tableStyle2.management .tableW{border-top:0;}
+.tableStyle2.management .tableW table{border:1px solid #e2e2e2;}
+.tableStyle2.management table {width:100%;}
+.tableStyle2.management table thead th{padding:20px; background:#f7f7f7; border-right:1px solid #e2e2e2; font-family:'NotoSans-Bold'; font-size:16px;}
+/* .tableStyle2.management table thead th:last-child, .tableStyle2.management table tbody td:last-child {border-right:0} */
+.tableStyle2.management table tbody tr{border-bottom:none;}
+.tableStyle2.management table tbody th{padding:20px; background:#f7f7f7; border-right:1px solid #e2e2e2; font-family:'NotoSans-Bold';}
+.tableStyle2.management table tbody tr td{padding:20px; border-right:1px solid #e2e2e2; border-top:1px solid #e2e2e2; text-align:center; font-size:16px;}
+.tableStyle2.management table tbody tr td.borT0 {border-top:0}
+.socialArea > div {padding:60px 0; border-bottom:1px solid #eee;}
+.socialArea > div:last-child {padding:60px 0 0; border-bottom:0;}
+.socialArea .boxArea {margin-top:80px;}
+.socialArea .boxArea:nth-child(1) {margin-top:30px;}
+.socialArea .boxArea:after {content:""; display:block; clear:both;}
+.socialArea .boxArea > div{width:50%;}
+.socialArea > div .boxArea .imgArea{float:right}
+.socialArea > div .boxArea .imgArea img{width:100%}
+.socialArea > div .boxArea .txtArea{padding-right:50px; float:left}
+.socialArea > div .boxArea .txtArea .tit {display:inline-block; float:right; position:relative; font-size:24px; font-family:'NotoSans-Bold'; color:#333; margin-bottom:30px;}
+.socialArea > div .boxArea .txtArea .tit:after {content:""; display:block; width:calc(100% + 70px); width:-webkit-calc(100% + 70px); height:2px; background:#333; margin-top:15px;}
+.socialArea > div .boxArea .txtArea .txt {clear:both; font-size:18px; line-height:30px; text-align:left;}
+.socialArea > div .boxArea.left .imgArea{float:left;}
+.socialArea > div .boxArea.left .txtArea{float:left; padding-left:50px;}
+.socialArea > div .boxArea.left .txtArea .tit{float:left;}
+.socialArea > div .boxArea.left .txtArea .tit:after{position:relative; left:-70px;}
+.socialArea > div .boxArea.left .txtArea .txt{text-align:left;}
+.socialArea > div .boxArea table {border:1px solid #e2e2e2; margin-top:30px;}
+.socialArea > div .boxArea table th {background:#f7f7f7; padding:20px 0; font-family:'NotoSans-Bold'; border-left:1px solid #e2e2e2; border-bottom:1px solid #e2e2e2;}
+.socialArea > div .boxArea table th:first-child {border-left:0;}
+.socialArea > div .boxArea table td {padding:20px 0; text-align:center; border-left:1px solid #e2e2e2;}
+.socialArea > div .boxArea table td:first-child {border-left:0;}
+.managementD {padding:20px 0 0; margin-top:0; background:url(../images/managementD_bg.jpgg_/index.html) no-repeat; background-size:cover}
+.managementD .introD {width:100%; position:relative; top:0; left:0; -webkit-transform:none; transform:none;}
+.managementD .txtArea {text-align:center;}
+.managementD .txtArea .txt1 {font-size:26px; color:#333; font-family:'Montserrat-Regular'; margin-bottom:110px;}
+.managementD .txtArea .txt1:before {content:""; display:block; width:2px; height:160px; background:#333; margin:20px auto}
+.managementD .txtArea .txt2 {font-size:40px; color:#333; line-height:52px; font-family:'NotoSans-Regular'; padding-top:130px; background:url(../images/manage_logo.pngg_/index.html) no-repeat center 0;} 
+.managementD .listDiv {margin-top:190px;}
+.managementD .listDiv:after {content:""; display:block; clear:both;}
+.managementD .listDiv .list {width:374px; float:left; margin-right:31px; padding-left:0; position:relative; top:100px; opacity:0}
+.managementD .introD .list:nth-child(3n) {margin-right:0}
+.managementD .introD .list .img {width:374px; height:280px; box-shadow:0px 15px 35px rgba(0,0,0,0.2)}
+.managementD .listDiv .list .tit {font-size:40px; font-family:'NotoSans-Light'; margin-top:60px; color:#000; position:relative}
+/* 품질경영_식품안전 */
+.manageDiv .foodList {margin-top:80px;} 
+.manageDiv .foodList > div {padding:60px 0; border-bottom:1px solid #ddd;}
+.manageDiv .foodList > div:after {content:""; display:block; clear:both;}
+.manageDiv .foodList > div:first-child {padding-top:0;}
+.manageDiv .foodList > div:last-child {padding-bottom:0; border-bottom:0;}
+.manageDiv .foodList > div .txtW {float:left; width:720px;}
+.manageDiv .foodList > div .txtW .smallT {color:#666; margin-bottom:15px;}
+.manageDiv .foodList > div .txtW .tit {font-size:28px; font-family:'NotoSans-Bold'; color:#333; margin-bottom:35px;}
+.manageDiv .foodList > div .txtW .tit .mont {font-family:'Montserrat-Bold'; font-size:30px;}
+.manageDiv .foodList > div .txtW .txt {font-size:18px; line-height:30px; color:#333;}
+.manageDiv .foodList > div .imgW {float:right;}
+.manageDiv .foodImg {text-align:center; margin-top:10px; padding:0 5%;}
+.manageDiv .foodImg img {max-width:100%;}
+.manageDiv .foodImg .mobile{display:none}
+.manageDiv .foodImg .txt {font-size:18px; margin-top:30px;}
+.environmenDiv {} /* 환경경영시스템 */
+.environmenDiv .midTit {padding:80px 0 30px;}
+.environmenDiv .envirDiv1 .midTit:first-child {padding-top:0}
+.environmenDiv .envirDiv1 .borderBox {position:relative; border:1px solid #ddd; border-radius:45px; padding:80px 80px 0;}
+.environmenDiv .envirDiv1 .borderBox .topArea {margin-bottom:60px;}
+.environmenDiv .envirDiv1 .borderBox.t2 .topArea {background:url(../images/envirDiv1_bg.pngg_/index.html) no-repeat center 0;}
+.environmenDiv .envirDiv1 .borderBox .topArea .tit {font-size:28px; font-family:'NotoSans-Bold';color:#333; margin-bottom:34px;}
+.environmenDiv .envirDiv1 .borderBox .topArea .tit .mont {font-family:'Montserrat-Bold'; font-size:28px;}
+.environmenDiv .envirDiv1 .borderBox .topArea .txt {font-size:22px; line-height:32px; color:#333;}
+.environmenDiv .envirDiv1 .borderBox .topArea ul {margin:20px 0;}
+.environmenDiv .envirDiv1 .borderBox .topArea ul li {font-size:18px; line-height:30px; color:#333; margin-top:10px; padding-left:35px; text-indent:-15px;}
+.environmenDiv .envirDiv1 .borderBox .topArea ul li:first-child {margin-top:0;}
+.environmenDiv .envirDiv1 .borderBox .bottArea {border-top:1px solid #eee; padding:50px 0;}
+.environmenDiv .envirDiv1 .borderBox .bottArea:after {content:""; display:block; clear:both;}
+.environmenDiv .envirDiv1 .borderBox .bottArea .logo {float:left;}
+.environmenDiv .envirDiv1 .borderBox .bottArea .nameArea {float:right; line-height:26px;}
+.environmenDiv .envirDiv1 .borderBox .bottArea .nameArea .imgName {padding-right:115px; background:url(../images/envir_name.pngg_/index.html) no-repeat right center;}
+.environmenDiv .envirDiv2 {background:#f6f6f6; margin-top:100px; padding-bottom:100px;}
+.environmenDiv .envirDiv2 .img{text-align:center; margin-top:50px;}
+.environmenDiv .envirDiv2 .img img, .envirDiv3 .img img {max-width:100%;}
+.environmenDiv .envirDiv2 .img .mobile{display:none;}
+.environmenDiv .envirDiv3 .img{text-align:center; margin-top:10px;}
+.environmenDiv .decoBg{position:absolute; z-index:1;}
+.environmenDiv .decoBg.leaf1{top:25px; left:0;}
+.environmenDiv .decoBg.leaf2{bottom:-55px; right:-130px;}
+.environmenDiv .decoBg.leaf3{bottom:-255px; left:-222px;}
+.environmenDiv2 .midTit {margin-bottom:40px;}
+.environmenDiv2 .tit1 {position:relative; font-size:20px; font-family:'NotoSans-Bold'; color:#333; margin-bottom:20px;}
+.environmenDiv2 .tit1:before {content:""; display:inline-block; width:5px; height:15px; background:#333; margin-right:15px}
+.environmenDiv2 .txt {font-size:18px; line-height:28px; color:#333}
+.environmenDiv2 .envirDiv1 {margin-top:60px;}
+.environmenDiv2 .envirDiv1 .listDiv{margin-top:35px}
+.environmenDiv2 .envirDiv1 .listDiv .list{position:relative; background:#f6f6f6; height:350px; margin-top:30px; display:table; width:100%}
+.environmenDiv2 .envirDiv1 .listDiv .list:first-child{margin-top:0}
+.environmenDiv2 .envirDiv1 .listDiv .list:before{content:''; display:block; position:absolute; background:#f6f6f6; width:175px; height:350px; top:0}
+.environmenDiv2 .envirDiv1 .listDiv .list:after{content:''; display:block; position:absolute; background:#f6f6f6; width:100%; height:350px; top:0}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n-1){text-align:right}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n-1):before{border-radius:175px 0 0 175px; left:-175px}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n-1):after{left:100%}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n){padding-left:80px; text-align:left}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n):before{border-radius:0 175px 175px 0; right:-175px}
+.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n):after{right:100%}
+.environmenDiv2 .envirDiv1 .listDiv .list1{background:url(../images/envir2_list1_bg.pngg%27/index.html) no-repeat left 110px bottom #f6f6f6}
+.environmenDiv2 .envirDiv1 .listDiv .list2{background:url(../images/envir2_list2_bg.pngg%27/index.html) no-repeat right 55px bottom #f6f6f6}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW{display:table-cell; vertical-align:middle}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW .logo{margin-bottom:15px}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW .tit {display:inline-block; font-size:36px; font-family:'NotoSans-Black'; color:#333; margin-bottom:25px;}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW .tit.bg {padding:10px 0 15px 120px; margin:45px 0 20px; background:url(../images/envir2_list1_logo.pngg_/index.html) no-repeat 0 center;}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW .txt {font-size:20px; line-height:30px; color:#333;}
+.environmenDiv2 .envirDiv1 .listDiv .list .txtW .txt span{display:block}
+.environmenDiv2 .envirDiv2 {margin-top:100px;}
+.environmenDiv2 .envirDiv2 .roundList {position:relative; width:760px; margin:45px auto 0;}
+.environmenDiv2 .envirDiv2 .roundList:before {content:""; display:block; width:100%; height:2px; background:#ddd; position:absolute; top:79px; left:0; z-index:-1}
+.environmenDiv2 .envirDiv2 .roundList:after {content:""; display:block; clear:both;}
+.environmenDiv2 .envirDiv2 .roundList li {float:left; width:160px; margin-left:40px; text-align:center;}
+.environmenDiv2 .envirDiv2 .roundList li:first-child {margin-left:0}
+.environmenDiv2 .envirDiv2 .roundList li .txt {font-size:18px; line-height:28px; letter-spacing:-1.2px; color:#333; margin-top:20px;}
+.environmenDiv2 .envirDiv3 .tit1 {margin-top:80px;}
+.environmenDiv2 .envirDiv3 .imgList {margin-top:35px;}
+.environmenDiv2 .envirDiv3 .imgList:after {content:""; display:block; clear:both;}
+.environmenDiv2 .envirDiv3 .imgList li {float:left; width:388px; margin-right:10px; margin-top:0; text-align:center;}
+.environmenDiv2 .envirDiv3 .imgList li:nth-child(3n) {margin-right:0}
+.environmenDiv2 .envirDiv3 .imgList li:nth-child(n+4) {margin-top:10px}
+.environmenDiv2 .envirDiv3 .imgList li .txt {margin-top:20px; font-family:'NotoSans-Bold'; color:#555; font-size:16px;}
+.programDiv {margin-top:60px;}
+.programDiv .midTit{margin:60px 0 30px;}
+.programDiv .midTit:first-child{margin-top:0;}
+.programDiv .txt1 {font-size:40px; line-height:50px; color:#666; margin-top:40px;}
+.programDiv .txt2 {font-size:18px; color:#666; margin:20px 0 40px;}
+.programDiv .grayArea {margin-top:80px; padding:60px 0 80px; background:#f7f7f7;}
+.programDiv .grayArea .listDiv {text-align:center; margin-top:30px;}
+.programDiv .grayArea .listDiv li {display:inline-block; vertical-align:top; width:180px; margin-right:110px;}
+.programDiv .grayArea .listDiv li:last-child {margin-right:0}
+.programDiv .grayArea .listDiv li .greenArea {display:table; width:180px; height:180px; border-radius:50%; background:#2fc47c; margin-bottom:30px;}
+.programDiv .grayArea .listDiv li .greenArea span {display:table-cell; vertical-align:middle; font-size:20px; color:#fff; font-family:'NotoSans-Black';}
+.programDiv .grayArea .listDiv li .txtArea {font-size:18px; line-height:28px; color:#333;}
+.programDiv .grayArea .listDiv li .txtArea .icon {margin:10px 0}
+.programDiv .programList li {border:1px solid #e2e2e2; display:table; width:100%; margin-bottom:10px;}
+.programDiv .programList li:last-child {margin-bottom:0}
+.programDiv .programList li:after {content:""; display:block; clear:both;}
+.programDiv .programList li > div {display:table-cell; vertical-align:middle; padding:30px;}
+.programDiv .programList li .leftDiv {width:216px; border-right:1px solid #e2e2e2; background:#f7f7f7; font-family:'NotoSans-Bold'; line-height:26px;}
+.programDiv .programList li .leftDiv .mont {font-family:'Montserrat-Bold'; display:block;}
+.programDiv .programList li .rightDiv {width:calc(100% - 216px); width:-webkit-calc(100% - 216px); line-height:28px;}
+.programDiv .borderBox .topArea .tit {margin-bottom:0 !important;}
+.programDiv .borderBox .topArea .txt1 {font-size:24px; line-height:36px; margin:15px 0 35px}
+.programDiv .borderBox .bottArea .nameArea {line-height:45px !important; padding-right:115px; background:url(../images/envir_name.pngg_/index.html) no-repeat right center;}
+.programDiv .section1 .imgCon {border:1px solid #e2e2e2; margin-top:30px; text-align:center;}
+.programDiv .section1 .imgCon img {max-width:100%;}
+.programDiv .section1 .imgCon .mobile {display:none;}
+.programDiv .section2 {margin-top:100px;}
+.programDiv .section2 .roundList {text-align:center; margin-top:60px;}
+.programDiv .section2 .roundList li {position:relative; display:inline-block; vertical-align:top; width:115px; margin-right:77px; margin-bottom:60px;}
+.programDiv .section2 .roundList li:last-child {margin-right:0}
+.programDiv .section2 .roundList li .icon {display:table; width:115px; height:115px; padding:25px; background:url(../images/program050202_bg1.pngg_/index.html) no-repeat center;}
+.programDiv .section2 .roundList li .icon span {display:table-cell; vertical-align:middle; color:#fff; font-family:'Montserrat-Bold'; line-height:22px;}
+.programDiv .section2 .roundList li .txt {position:absolute; bottom:-60px; left:-50px; width:208px; line-height:24px;}
+.programDiv .section3 {margin-top:100px;}
+.programDiv .section3 .dotTxt {margin:30px 0}
+.programDiv .section3 .dotTxt p {font-size:18px; line-height:30px; padding-left:30px; background:url(../images/dot_4x4.giff_/index.html) no-repeat 0 13px;}
+.programDiv .section3 .tableStyle2.management table tbody tr td:not(.bg){text-align:left;}
+.programDiv.jobInfo .programList li{margin-bottom:0; border-bottom:0;}
+.programDiv.jobInfo .programList li:last-child{border-bottom:1px solid #e2e2e2;}
+.programDiv.jobInfo .programList li .leftDiv{width:120px; text-align:center;}
+.programDiv.jobInfo .programList li > div{padding:20px;}
+.programDiv.jobInfo .programList li.hasTable .rightDiv{padding:0;}
+.programDiv.jobInfo .programList li.hasTable .rightDiv li{border:0; border-bottom:1px solid #e2e2e2;}
+.programDiv.jobInfo .programList li.hasTable .rightDiv li:last-child{border-bottom:0;}
+.programDiv.jobInfo .programList li.hasTable .rightDiv li .left{width:100px; border-right:1px solid #e2e2e2;}
+.tableStyle2.management table td.bg {background:#f7f7f7}
+.tableStyle2.management table td .dotList p {font-size:16px; color:#555; font-family:'NotoSans-Light'; line-height:30px; padding-left:15px; background:url(../images/dot_4x4.giff_/index.html) no-repeat 0 13px; text-align:left;}
+.tableStyle2.management table td dl.dotList {display:table;}
+.tableStyle2.management table td dl.dotList dt {display:table-cell; vertical-align:middle; width:90px; padding-left:10px;}
+.tableStyle2.management table td dl.dotList dd {display:table-cell; width:clac(100% - 80px);}
+.tableStyle2.management table td dl.dotList dd p {font-size:16px; color:#555; font-family:'NotoSans-Light'; line-height:30px; padding-left:15px; background:url(../images/dot_4x4.giff_/index.html) no-repeat 0 13px;}
+
+.errorPage{height:100vh; background:url(../images/error_bg.jpg) 0 0 no-repeat; background-size:cover;}
+.errorPage .errorBox{position:absolute; left:50%; top:50%; -webkit-transform:translate(-50%, -50%); transform:translate(-50%, -50%); text-align:center;}
+.errorPage .errorBox .tit{font-family:'NotoSans-Bold'; color:#222; font-size:34px;}
+.errorPage .errorBox .txt{margin-top:22px; font-family:'NotoSans-Light'; color:#555; font-size:16px; line-height:28px;}
+.errorPage .errorBox .btnArea{margin-top:45px;}
+.errorPage .errorBox .btnArea .roundBtn.gray{border:1px solid #d4d4d4;}
+
+@media (max-width:1280px) {
+	/* 통합검색 */
+	.schBox .textList{padding:0}
+	.schBox .listWrap.photo{margin-top:40px;}
+	.schBox .listWrap.photo .list{margin:0 3% 0 0; width:31%}
+	.schBox .listWrap.photo .list:last-child{margin-right:0;}
+	.schBox .listWrap.photo .list:nth-child(n+4){margin-top:80px;}
+	.schBox .listWrap.photo .list:nth-child(3n){margin-right:0;}
+	.schBox .listWrap.photo .list:nth-child(4n){margin-right:3%;}
+	.schBox .listWrap.photo .list:nth-child(3n+1){clear:both;}
+	.schBox .listWrap.photo .list:nth-child(4n+1){clear:none;}
+	.schBox .listWrap.photo .list .img{height:auto; overflow:hidden;}
+	.schBox .listWrap.photo .list .img img{width:100%;}
+	.schBox .listWrap.video .list{margin:0 2% 0 0; width:32%; height:auto;}
+	.schBox .listWrap.video .list .img{height:auto;}
+	.schBox .listWrap.video .list .img img{width:100%; height:auto;}
+	.schBox .listWrap.print .list{margin:0 2% 0 0; width:23%; height:auto;}
+	.schBox .listWrap.print .list:nth-child(n+5){margin-top:80px;}
+	.schBox .listWrap.print .list:nth-child(4n){margin-right:0;}
+	.schBox .listWrap.print .list:nth-child(4n+1){clear:both;}
+	.schBox .listWrap.print .list .img{height:100%;}
+	.schBox .listWrap.print .list .img img{width:100%;}
+
+	/* 지속가능경영 */
+	.ethicsDiv .textList{padding:0;}
+	.manageDiv .foodList > div .txtW{width:100%; float:none}
+	.manageDiv .foodList > div .imgW{float:none; margin-top:20px}
+	.environmenDiv2 .envirDiv1 .listDiv .list1{background:url(../images/envir2_list1_bg.pngg%27/index.html) no-repeat left 55px bottom #f6f6f6; background-size:350px auto}
+	.environmenDiv2 .envirDiv1 .listDiv .list2{background:url(../images/envir2_list2_bg.pngg%27/index.html) no-repeat right 28px bottom #f6f6f6; background-size:400px auto}
+	.environmenDiv2 .envirDiv3 .imgList li{width:32%; margin-right:2%}
+	.environmenDiv2 .envirDiv3 .imgList li .icon img{width:100%}
+	.managementD .listDiv .list{width:32%; margin-right:2%}
+	.managementD .introD .list .img{width:100%; height:auto}
+	.managementD .introD .list .img img{width:100%}
+	.managementD .introD .listDiv .list .tit{font-size:35px; margin-top:40px}
+	.socialArea .boxArea .imgArea img{width:100%}
+	.programDiv .section2 .roundList{overflow:hidden}
+	.programDiv .section2 .roundList li{display:block; float:left; width:32.33%; margin-right:1%; text-align:center}
+	.programDiv .section2 .roundList li:nth-child(3n){margin-right:0}
+	.programDiv .section2 .roundList li:nth-child(3n+1){clear:both}
+	.programDiv .section2 .roundList li .icon{display:table; text-align:center; margin:0 auto}
+	.programDiv .section2 .roundList li .txt{position:relative; left:auto; bottom:auto; width:100%; margin-top:20px}
+
+}
+
+@media (max-width:981px) {
+	/* 통합검색 */
+	.searchDiv{padding:35px 0}
+	.searchDiv .inner .inputArea{width:100%; height:50px; border:3px solid #d80c18}
+	.searchDiv .inner .inputArea input{width:100%; height:44px; padding:10px 40px 10px 20px; font-size:15px}
+	.searchDiv .inner .inputArea .btn{width:20px; height:20px; top:14px; right:20px}
+	.searchDiv .inner .inputArea .btn img{width:100%}
+	.searchDiv .inner .schTxt{font-size:15px; margin-top:15px}
+	.searchDiv .noResult{margin-top:50px}
+	.schBox{padding:50px 0 25px}
+	.schBox .tit .schMore{font-size:24px; padding-right:30px; background-size:20px; background-position:right 1px top 4px}
+	.schBox .listWrap{margin-top:15px}
+	.schBox .listWrap .listType1{padding:15px 10px}
+	.schBox .listWrap .tit{font-size:14px}
+	.schBox .listWrap .txt{margin-top:7px; font-size:13px; line-height:18px}
+	.schBox .btnArea{margin-top:25px}
+	.schBox .listTop{margin-top:15px; padding:15px 10px; font-size:14px}
+	.schBox .listWrap.photo{margin-top:30px;}
+	.schBox .listWrap.photo .list{margin:0 3% 0 0; width:48.5%}
+	.schBox .listWrap.photo .list:last-child{margin-right:0;}
+	.schBox .listWrap.photo .list:nth-child(n+3){margin-top:40px}
+	.schBox .listWrap.photo .list:nth-child(3n){margin-right:3%; width:48.5%;}
+	.schBox .listWrap.photo .list:nth-child(4n){margin-right:0;}
+	.schBox .listWrap.photo .list:nth-child(2n){margin-right:0;}
+	.schBox .listWrap.photo .list:nth-child(4n+1){clear:none;}
+	.schBox .listWrap.photo .list:nth-child(3n+1){clear:none;}
+	.schBox .listWrap.photo .list:nth-child(2n+1){clear:both;}
+	.schBox .listWrap.photo .list .txtArea .listDate{margin-top:10px;}
+	.schBox .listWrap.video .list{margin:0; width:100%;}
+	.schBox .listWrap.video .list:nth-child(n+2){margin-top:40px;}
+	.schBox .listWrap.video .list:nth-child(3n){margin-right:0;}
+	.schBox .listWrap.video .list:nth-child(2n){margin-right:0;}
+	.schBox .listWrap.video .list:first-child{margin-top:0;}
+	.schBox .listWrap.video .list .img span{background:url(../images/time_icon.pngg%27/index.html) no-repeat 10px center rgba(0, 0, 0, 0.5); padding-left:20px; font-family:'Montserrat-Light'; font-size:13px; color:#fff; width:70px; height:25px; line-height:25px; letter-spacing:0}
+	.schBox .listWrap.print .list{margin:0 3% 0 0; width:48.5%; height:auto;}
+	.schBox .listWrap.print .list:nth-child(n+3){margin-top:40px;}
+	.schBox .listWrap.print .list:nth-child(3n){margin-right:3%;}
+	.schBox .listWrap.print .list:nth-child(3n+1){clear:none;}
+	.schBox .listWrap.print .list:nth-child(2n){margin-right:0;}
+	.schBox .listWrap.print .list:nth-child(2n+1){clear:both;}
+	.schBox .listWrap.recruit{}
+	.schBox .listWrap.recruit .list{padding:15px 0; overflow:hidden;}
+	.schBox .listWrap.recruit .leftArea{left:0;}
+	.schBox .listWrap.recruit{margin-top:0}
+	.schBox .listWrap.recruit .list .leftArea{width:54px;}
+	.schBox .listWrap.recruit .list .leftArea span{height:54px; font-size:14px; line-height:54px;}
+
+
+
+
+	/* 지속가능경영  */
+	.ethicsDiv{margin-top:35px;}	
+	.ethicsDiv .grayBgArea{padding:30px 0;}
+	.ethicsDiv .grayBgArea .txt{margin-bottom:14px; font-size:14px; line-height:25px; word-break:keep-all}
+	.ethicsDiv .grayBgArea .txt br{display:none;}
+	.ethicsDiv .ethicsTerm{margin-top:50px;}
+	.ethicsDiv .ethicsTerm .list{margin-bottom:25px;}
+	.ethicsDiv .ethicsTerm .list .tit{margin-bottom:10px; font-family:'NotoSans-Bold'; font-size:14px; line-height:18px;}	
+	.ethicsDiv .ethicsTerm .list ul li{margin-bottom:4px; font-size:13px; text-indent:-21px; line-height:18px; padding-left:21px;}
+	.ethicsDiv .ethicsTerm .list ul li:last-child{margin-bottom:0;}
+	.ethicsDiv .ethicsTerm .list ul li span{font-family:'NotoSans-Bold';}
+	.ethicsDiv .ethicsRule{}
+	.ethicsDiv .ethicsRule .ruleTit{font-family:'NotoSans-Bold';}
+	.ethicsDiv .ethicsRule .pL{padding-left:14px}
+	.ethicsDiv .ethicsComp{padding-bottom:40px; border-bottom:1px solid #e2e2e2;}
+	.ethicsDiv .ethicsComp .listW{overflow:hidden;}
+	.ethicsDiv .ethicsComp .listW .list{padding-left:120px; width:50%; min-height:86px; float:left; font-size:18px;}
+	.ethicsDiv .ethicsComp .listW .list:nth-child(1){background:url(../images/ethics_tel_icon.png) left top no-repeat; padding-top:20px;}
+	.ethicsDiv .ethicsComp .listW .list:nth-child(2){background:url(../images/ethics_addr_icon.png) left top no-repeat;}
+	.ethicsDiv .ethicsComp .listW .list .tit{margin-bottom:9px; font-family:'NotoSans-Bold';}
+	.ethicsDiv .ethicsComp .listW .list .txt{font-size:15px; line-height:23px;}
+	.ethicsDiv .agreeListWrap{margin-bottom:100px;}	
+	.ethicsDiv.type2{margin-top:60px;}
+
+	.manageDiv .foodList{margin-top:40px}
+	.manageDiv .foodList > div{padding:30px 0}
+	.manageDiv .foodList > div .txtW .smallT{margin-bottom:10px; font-size:13px}
+	.manageDiv .foodList > div .txtW .tit{font-size:20px; margin-bottom:15px}
+	.manageDiv .foodList > div .txtW .tit .mont{font-size:24px}
+	.manageDiv .foodList > div .txtW .txt{font-size:14px; line-height:22px}
+	.managementD .txtArea .txt1{font-size:18px; margin-bottom:50px}
+	.managementD .txtArea .txt1:before{height:60px; margin:0 auto 15px}
+	.managementD .txtArea .txt2{color:#333; font-size:20px; line-height:26px; letter-spacing:-1.2px; padding-top:85px; background-size:120px auto}
+	.managementD .introD .listDiv .list .tit{font-size:20px; margin-top:20px}
+	.managementD .listDiv{margin-top:90px;}
+	
+	.environmenDiv .midTit{padding:40px 0 15px}
+	.environmenDiv .decoBg{display:none}
+	.environmenDiv .envirDiv1 .borderBox{padding:40px 25px 0; border-radius:30px; word-break:keep-all}
+	.environmenDiv .envirDiv1 .borderBox .topArea{margin-bottom:30px}
+	.environmenDiv .envirDiv1 .borderBox .topArea .tit{font-size:20px; margin-bottom:17px; line-height:22px}
+	.environmenDiv .envirDiv1 .borderBox .topArea .txt{font-size:16px; line-height:22px}
+	.environmenDiv .envirDiv1 .borderBox .topArea ul{margin:10px 0}
+	.environmenDiv .envirDiv1 .borderBox .topArea ul li{font-size:14px; line-height:20px; padding-left:25px; text-indent:-14px}
+	.environmenDiv .envirDiv1 .borderBox .bottArea{padding:25px 0}
+	.environmenDiv .envirDiv1 .borderBox .bottArea .logo img{height:30px}
+	.environmenDiv .envirDiv1 .borderBox .bottArea .nameArea{font-size:13px; line-height:18px}
+	.environmenDiv .envirDiv1 .borderBox .bottArea .nameArea .imgName{background-size:auto 30px; padding-right:80px}
+	.environmenDiv .envirDiv2{padding-bottom:50px}
+	.environmenDiv .envirDiv2 .img{margin-top:25px}
+	.environmenDiv .envirDiv2 .img .pc{display:none}
+	.environmenDiv .envirDiv2 .img .mobile{display:block; width:100%}
+	.environmenDiv2 .midTit{margin-bottom:20px}
+	.environmenDiv2 .tit1{font-size:15px; margin-bottom:10px}
+	.environmenDiv2 .tit1:before{margin-right:7px}
+	.environmenDiv2 .txt{font-size:14px; line-height:20px}
+	.environmenDiv2 .envirDiv1 .listDiv .list{height:200px}
+	.environmenDiv2 .envirDiv1 .listDiv .list1{background:url(../images/envir2_list1_bg.pngg%27/index.html) no-repeat left 55px bottom #f6f6f6; background-size:235px auto}
+	.environmenDiv2 .envirDiv1 .listDiv .list2{background:url(../images/envir2_list2_bg.pngg%27/index.html) no-repeat right 28px bottom #f6f6f6; background-size:300px auto}
+	.environmenDiv2 .envirDiv1 .listDiv .list .txtW .logo{height:40px; margin-bottom:8px}
+	.environmenDiv2 .envirDiv1 .listDiv .list .txtW .logo img{height:100%}
+	.environmenDiv2 .envirDiv1 .listDiv .list .txtW .tit{font-size:22px; margin-bottom:12px}
+	.environmenDiv2 .envirDiv1 .listDiv .list .txtW .txt{font-size:15px; line-height:22px}
+	.environmenDiv2 .envirDiv1 .listDiv .list:before{height:200px}
+	.environmenDiv2 .envirDiv1 .listDiv .list:after{height:200px}
+	.environmenDiv2 .envirDiv2{margin-top:50px}
+	.environmenDiv2 .envirDiv2 .roundList{width:100%; margin:25px auto 0}
+	.environmenDiv2 .envirDiv2 .roundList:before{width:1px; height:100%; top:0; left:50px}
+	.environmenDiv2 .envirDiv2 .roundList li{float:none; width:100%; overflow:hidden; margin-left:0; margin-top:20px}
+	.environmenDiv2 .envirDiv2 .roundList li:first-child{margin-top:0}
+	.environmenDiv2 .envirDiv2 .roundList li .icon{display:table-cell; width:100px; vertical-align:middle}
+	.environmenDiv2 .envirDiv2 .roundList li .icon img{width:100%}
+	.environmenDiv2 .envirDiv2 .roundList li .txt{display:table-cell; vertical-align:middle; width:calc(100% - 100px); width:-webkit-calc(100% - 100px); padding-left:20px; text-align:left; word-break:keep-all}
+	.environmenDiv2 .envirDiv2 .roundList li .txt br{display:none}
+	.environmenDiv2 .envirDiv3 .imgList{margin:18px auto 0}
+	.environmenDiv2 .envirDiv3 .imgList li .txt{margin-top:10px; font-size:13px}
+	.environmenDiv2 .envirDiv3 .tit1{margin-top:40px}
+	
+	.socialArea > div{padding:30px 0}
+	.socialArea .boxArea{margin-top:30px}
+	.socialArea > div .boxArea .imgArea{float:none; width:100%; text-align:center}
+	.socialArea > div .boxArea .imgArea img{width:auto; max-width:100%;}
+	.socialArea > div .boxArea .txtArea{float:none; width:100%; margin-top:20px; padding-left:0; padding-right:0;}
+	.socialArea > div .boxArea .txtArea .tit{font-size:16px; margin-bottom:15px; float:none}
+	.socialArea > div .boxArea .txtArea .tit:after{width:calc(100% + 40px); width:-webkit-calc(100% + 40px); margin-top:8px}
+	.socialArea > div .boxArea .txtArea .txt{font-size:14px; line-height:20px; text-align:left}
+	.socialArea > div .boxArea.left .txtArea{padding-left:0}
+	.socialArea > div .boxArea.left .txtArea .tit:after{left:0}
+	.socialArea > div .boxArea table {border:1px solid #e2e2e2; margin-top:15px;}
+	.socialArea > div .boxArea table th {background:#f7f7f7; padding:13px 10px; font-family:'NotoSans-Bold'; border-left:1px solid #e2e2e2; border-bottom:1px solid #e2e2e2; font-size:13px; line-height:16px}
+	.socialArea > div .boxArea table th:first-child {border-left:0;}
+	.socialArea > div .boxArea table td {padding:13px 10px; text-align:center; border-left:1px solid #e2e2e2; font-size:13px; line-height:16px}
+	.socialArea > div .boxArea table td:first-child {border-left:0;}
+	.programDiv{margin-top:30px}
+	.programDiv .txt1{font-size:24px; line-height:30px; margin-top:20px}
+	.programDiv .txt2{font-size:14px; margin:10px 0 20px}
+	.programDiv .grayArea{margin-top:40px; padding:30px 0 40px; width:100%}
+	.programDiv .grayArea .listDiv li{width:180px; margin-right:50px}
+	.programDiv .grayArea .listDiv li .greenArea{margin-bottom:15px}
+	.programDiv .grayArea .listDiv li .greenArea span{font-size:15px}
+	.programDiv .grayArea .listDiv li .txtArea{font-size:14px; line-height:20px}
+	.programDiv .grayArea .listDiv li .txtArea .icon{margin:8px 0}
+	.programDiv .programList li .leftDiv{padding:13px 15px; font-size:13px; line-height:20px; width:150px; word-break:keep-all}
+	.programDiv .programList li .rightDiv{padding:13px 15px; font-size:13px; line-height:20px; width:calc(100% - 150px); width:-webkit-calc(100% - 150px)}
+	.programDiv .borderBox .topArea .txt1{font-size:17px; line-height:24px; margin:8px 0 17px}
+	.programDiv .borderBox .topArea .txt1 br{display:none}
+	.programDiv .borderBox .bottArea .nameArea{background-size:auto 30px; padding-right:80px; line-height:30px !important}
+	.programDiv .section1 .imgCon{margin-top:15px; padding:30px; text-align:center}
+	.programDiv .section1 .imgCon .pc{display:none}
+	.programDiv .section1 .imgCon .mobile{max-width:100%; display:inline}
+	.programDiv .section2 .roundList{margin-top:30px}
+	.programDiv .section2 .roundList li{margin-bottom:30px}
+	.programDiv .section2 .roundList li .icon{background-size:100px; width:100px; height:100px; padding:0}
+	.programDiv .section2 .roundList li .icon span{font-size:13px; line-height:1}
+	.programDiv .section2 .roundList li .txt{font-size:14px; line-height:18px; margin-top:10px}
+	.programDiv .section3{margin-top:50px}
+	.programDiv .section3 .dotTxt{margin:15px 0}
+	.programDiv .section3 .dotTxt p{font-size:13px; line-height:18px; padding-left:10px; background-size:3px; background-position:0 7px}
+	.programDiv.jobInfo .programList li.hasTable .rightDiv li .left{width:90px;}
+
+
+	.tableStyle2.management table thead th{padding:13px 10px; font-size:13px; line-height:18px}
+	.tableStyle2.management table tbody tr td{padding:13px 10px; font-size:13px; line-height:18px}
+	.tableStyle2.management table td dl.dotList dd p{font-size:13px; line-height:18px; padding-left:10px; background:url(../images/dot_4x4.giff%27/index.html) no-repeat 0 7px; background-size:3px}
+	.tableStyle2.management table td .dotList p{font-size:13px; line-height:18px; padding-left:10px; background:url(../images/dot_4x4.giff%27/index.html) no-repeat 0 7px; background-size:3px}
+
+	.errorPage .errorBox{width:90%;}
+	.errorPage .errorBox .img img{max-width:100%;}
+	.errorPage .errorBox .tit{font-size:22px;}
+	.errorPage .errorBox .txt{margin-top:15px; font-size:14px; line-height:18px;}
+	.errorPage .errorBox .btnArea{margin-top:30px;}
+}
+
+@media all and (max-width:758px) {
+	.ethicsDiv .ethicsComp .listW .list{padding-left:80px; width:100%; float:none;}
+	.ethicsDiv .ethicsComp .listW .list:nth-child(1){background:url(../images/ethics_tel_icon.png) left top no-repeat; background-size:60px; padding-top:7px; margin-bottom:15px;}
+	.ethicsDiv .ethicsComp .listW .list:nth-child(2){background:url(../images/ethics_addr_icon.png) left top no-repeat; background-size:60px;}
+	.ethicsDiv .ethicsComp .listW .list .tit{margin-bottom:6px; font-size:16px;}
+	.ethicsDiv .ethicsComp .listW .list .txt{font-size:15px; line-height:23px;}
+	.environmenDiv2 .envirDiv1 .listDiv .list{background:#f6f6f6}
+	.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n-1){text-align:left}
+	.environmenDiv2 .envirDiv1 .listDiv .list:nth-child(2n){padding-left:0}
+	.environmenDiv2 .envirDiv3 .imgList li{width:49%; margin-right:2%}
+	.environmenDiv2 .envirDiv3 .imgList li:nth-child(3n){margin-right:2%}
+	.environmenDiv2 .envirDiv3 .imgList li:nth-child(2n){margin-right:0}
+	.environmenDiv2 .envirDiv3 .imgList li:nth-child(n+3){margin-top:10px}
+	.manageDiv .foodImg{padding:20px 5%; background:#f7f7f7;}
+	.manageDiv .foodImg .txt{font-size:14px; margin-top:15px}
+	.manageDiv .foodImg .pc{display:none}
+	.manageDiv .foodImg .mobile{display:block; width:100%}
+
+	.managementD{}
+	.managementD .listDiv{margin:80px auto 0}
+	.managementD .listDiv .list{display:block; opacity:1 !important; top:0 !important; float:none; width:100%; margin-right:0; margin-top:30px}
+	.managementD .listDiv .list:nth-child(1){margin-top:0}
+
+	.programDiv .grayArea .listDiv li{display:block; width:100%; margin-top:30px}
+	.programDiv .grayArea .listDiv li:first-child{margin-top:0}
+	.programDiv .grayArea .listDiv li .greenArea{margin:0 auto 15px}
+	.programDiv .programList li .leftDiv{width:100%; display:block; border-bottom:1px solid #e2e2e2; border-right:0;}
+	.programDiv .programList li .rightDiv{width:100%; display:block}
+
+	.programDiv .midTit{margin:40px 0 20px;}
+	.programDiv .section2 .roundList li{width:49%; margin-right:2%}
+	.programDiv .section2 .roundList li:nth-child(3n){margin-right:2%}
+	.programDiv .section2 .roundList li:nth-child(3n+1){clear:initial}
+	.programDiv .section2 .roundList li:nth-child(2n){margin-right:0}
+	.programDiv .section2 .roundList li:nth-child(2n+1){clear:both}
+	.programDiv.jobInfo .programList li .leftDiv{width:100%; text-align:left;}
+	
+
+
+}
+
+@media all and (max-width:450px) {
+	.environmenDiv .envirDiv1 .borderBox .bottArea .nameArea .imgName{margin-top:15px}
+	.manageDiv .foodList > div .imgW{text-align:center}
+	.environmenDiv2 .envirDiv3 .imgList li{width:100%; margin-right:0 !important; margin-top:10px !important}
+	.environmenDiv2 .envirDiv3 .imgList li:first-child{margin-top:0 !important}
+	.programDiv .section2 .roundList li{width:100%; margin-right:0 !important}
+	.programDiv .section2 .roundList li:nth-child(3n)
+
+}
+
